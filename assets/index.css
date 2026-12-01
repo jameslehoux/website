@@ -140,3 +140,8 @@
       padding: 0 !important;
     }
 }
+
+/* The caption sits in the text column, so on narrow screens it lands above the image. Hide it there. */
+@media (max-width: 991.98px) {
+  .image-caption { display: none; }
+}
