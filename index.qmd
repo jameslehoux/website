@@ -3,7 +3,7 @@
 title: "BASE Lab"
 pagetitle: "BASE Lab"
 subtitle: "Beamlines for Autonomous Science and Engineering"
-image: assets/xrf_map.png
+image: assets/xrf_map.jpg
 image-alt: "X-ray fluorescence nanoprobe mapping of Vanadium (red) and Zinc (blue) k-edges at 100nm resolution for a next generation Zn-ion battery cathode"
 
 about:
@@ -18,6 +18,7 @@ about:
       aria-label: GitHub
       href: https://github.com/BASE-Laboratory
     - text: "{{< ai orcid >}}"
+      aria-label: "ORCID"
       href: https://orcid.org/0000-0002-1576-0673
     - text: "{{< ai google-scholar >}}"
       aria-label: "Google Scholar"

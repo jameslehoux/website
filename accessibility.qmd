@@ -4,11 +4,11 @@ date: "2025-08-20T12:30:00+01:00"
 title: "Accessibility Commitment"
 ---
 
-Return to the [home page](/index.qmd), explore my [publications](publication/index.qmd), or learn more [about me](about/index.qmd).
+Return to the [home page](/index.qmd), see our [publications](publication/index.qmd), or read [about James](about/index.qmd).
 
 ## Feedback
 
-I am committed to making my website and research materials accessible to everyone. I welcome your feedback on the accessibility of this site—please let me know if you encounter any barriers by using my [contact page](/contact.qmd). I will do my best to respond promptly and address the issue.
+We want this site and our research materials to be accessible to everyone. If you hit a barrier, please tell us through the [contact page](/contact.qmd) and we will fix it.
 
 Thank you for visiting and for taking the time to read this page.
 
@@ -28,10 +28,8 @@ This website is built with the following accessibility features in mind:
 
 ## Continuous Improvement
 
-As a research scientist, not a professional web developer, I am continuously learning how to implement better accessibility practices in the content I create.
-
-My plan is to regularly audit this site for accessibility issues and learn how to remedy them as best I can. I will be using standard evaluation tools to guide this process:
+We are researchers rather than web developers, so we audit the site regularly and fix what we find, using standard tools:
 
 -   [WAVE Web Accessibility Evaluation Tool](https://wave.webaim.org/)
 
-I will document significant accessibility issues and any corrective actions in the [public GitHub repository for this site](https://github.com/jameslehoux/website).
+Significant issues and fixes are recorded in the [public GitHub repository for this site](https://github.com/jameslehoux/website).

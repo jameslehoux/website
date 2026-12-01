@@ -16,6 +16,7 @@ about:
       aria-label: GitHub
       href: https://github.com/BASE-Laboratory
     - text: "{{< ai orcid >}}"
+      aria-label: "ORCID"
       href: https://orcid.org/0000-0002-1576-0673
     - text: "{{< ai google-scholar >}}"
       aria-label: "Google Scholar"

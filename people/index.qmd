@@ -1,6 +1,6 @@
 ---
 title: "People"
-pagetitle: "BASE Lab - People"
+pagetitle: "People"
 page-layout: full
 format:
   html:
@@ -19,7 +19,7 @@ James set up the BASE Lab in 2025. The group works on autonomous experiments at 
 
 He co-leads the UK Battery Imaging BAG at Diamond, sits on the ISIS Science Council and advises GO-Science and DSIT on AI-readiness of UK materials data.
 
-[{{< fa brands linkedin >}}](https://www.linkedin.com/in/jameslehoux/) · [{{< ai orcid >}}](https://orcid.org/0000-0002-1576-0673) · [{{< ai google-scholar >}}](https://scholar.google.com/citations?user=m4oegGQAAAAJ&hl=en) · [{{< fa brands github >}}](https://github.com/BASE-Laboratory)
+[Full biography, funding and roles](/about/) · [{{< fa brands linkedin >}}](https://www.linkedin.com/in/jameslehoux/){aria-label="LinkedIn"} · [{{< ai orcid >}}](https://orcid.org/0000-0002-1576-0673){aria-label="ORCID"} · [{{< ai google-scholar >}}](https://scholar.google.com/citations?user=m4oegGQAAAAJ&hl=en){aria-label="Google Scholar"} · [{{< fa brands github >}}](https://github.com/BASE-Laboratory){aria-label="GitHub"}
 
 ---
 

@@ -2,7 +2,7 @@
 
 Source for the BASE Lab website, [jameslehoux.com](https://jameslehoux.com), built with [Quarto](https://quarto.org/). The design is adapted from [Silvia Canelón](https://silvia.rbind.io/)'s site.
 
-The code is public, so feel free to borrow from it for your own Quarto site. Please don't copy the written content.
+The code is public, so feel free to borrow from it for your own Quarto site. The written content is CC BY 4.0, see the [licence page](https://jameslehoux.com/license.html).
 
 ## Running locally
 

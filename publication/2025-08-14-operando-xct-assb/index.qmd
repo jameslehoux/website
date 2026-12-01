@@ -33,7 +33,7 @@ links:
 - icon: file-richtext-fill
   name: Preprint
   url: https://doi.org/10.26434/chemrxiv-2025-k4wd7
-- icon: doi
+- icon: database
   name: Dataset
   url: https://doi.org/10.5281/zenodo.15807466
 ---
