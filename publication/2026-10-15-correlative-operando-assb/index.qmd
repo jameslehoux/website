@@ -1,0 +1,32 @@
+---
+title: "Correlative Operando X-Ray Imaging and Diffraction Revealing Mechanical Failure Pathways in Lithium Metal Sulfide-Based All-Solid-State Batteries"
+author:
+- Linfeng Xu
+- name: <b>James Le Houx</b>
+  orcid: 0000-0002-1576-0673
+- T. Manchester
+- Jinsong Zhang
+- Robin Norbert Wullich
+- V. A. Gomez
+- J. Ihli
+- ...
+- Mario El Kazzi
+date: '2026-10-15'
+slug: correlative-operando-assb
+image: ../featured.jpg
+css-class: publication-page
+categories:
+  - Solid-state batteries
+  - Operando analysis
+  - X-ray tomography (XCT)
+  - X-ray diffraction (XRD)
+journal:
+  title: "Small"
+  url: "https://doi.org/10.1002/smll.76550"
+  status: Published
+description: 'Simultaneous operando X-ray tomography and diffraction on the same solid-state cell, following cracking and lithium infiltration in a Li6PS5Cl separator.'
+links:
+- icon: file-richtext-fill
+  name: Article
+  url: https://doi.org/10.1002/smll.76550
+---

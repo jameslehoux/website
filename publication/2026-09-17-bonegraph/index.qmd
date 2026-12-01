@@ -1,0 +1,26 @@
+---
+title: "BoneGraph: A Domain-Specialised, Self-Correcting Reasoning System for Bone Science Retrieval, Grounded Inference, and Image Mechanics"
+author:
+- Jon Valijonov
+- Peter Soar
+- name: <b>James Le Houx</b>
+  orcid: 0000-0002-1576-0673
+- Gianluca Tozzi
+date: '2026-09-17'
+slug: bonegraph
+image: ../featured.jpg
+css-class: publication-page
+categories:
+  - Machine learning (ML)
+  - Large language models
+  - Bone mechanics
+journal:
+  title: "bioRxiv"
+  url: "https://doi.org/10.64898/2026.09.17.752482"
+  status: Preprint
+description: 'A retrieval and reasoning system for bone science, with a physics check that can veto answers, running locally.'
+links:
+- icon: file-richtext-fill
+  name: Preprint
+  url: https://doi.org/10.64898/2026.09.17.752482
+---

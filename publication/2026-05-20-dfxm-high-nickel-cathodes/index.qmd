@@ -1,0 +1,30 @@
+---
+title: "The topographic origin of chemomechanical failure in high-nickel cathodes revealed by operando dark-field X-ray microscopy"
+author:
+- name: <b>James Le Houx</b>
+  orcid: 0000-0002-1576-0673
+- Jaimini Jessica Mistry
+- Yaozhu Li
+- L. Lesage
+- S. Staeck
+- Robert Bird
+- Dominic Spencer-Jolly
+date: '2026-05-20'
+slug: dfxm-high-nickel-cathodes
+image: ../featured.jpg
+css-class: publication-page
+categories:
+  - Dark-field X-ray microscopy (DFXM)
+  - Operando analysis
+  - Cathodes
+  - Degradation
+journal:
+  title: "ChemRxiv"
+  url: "https://doi.org/10.26434/chemrxiv.15002900/v3"
+  status: Preprint
+description: 'Operando dark-field X-ray microscopy of single NMC811 particles, showing that a surface groove sets where a dislocation wall forms during charging.'
+links:
+- icon: file-richtext-fill
+  name: Preprint
+  url: https://doi.org/10.26434/chemrxiv.15002900/v3
+---

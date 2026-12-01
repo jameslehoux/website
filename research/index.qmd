@@ -27,9 +27,9 @@ The first fully closed-loop run is on DIAD at Diamond in February 2027. We'll be
 
 We run operando experiments at Diamond, ISIS and the Central Laser Facility, and at Sirius, ESRF and ILL abroad, often combining X-ray tomography with diffraction on the same sample at the same time. Batteries are the main application, but the same methods have been used on planetary ices, bone, soil and carbon capture materials.
 
-At ESRF ID03 we ran the first operando dark-field X-ray microscopy of a battery cathode. At Diamond we co-lead the UK Battery Imaging block allocation on I13-2, including robotic sample handling for unattended runs.
+At ESRF ID03 we ran the first [operando dark-field X-ray microscopy of a battery cathode](/publication/2026-05-20-dfxm-high-nickel-cathodes/). At Diamond we co-lead the UK Battery Imaging block allocation on I13-2, including robotic sample handling for unattended runs.
 
-**Key papers:** [Fluid inclusions in natron (Communications Earth & Environment, 2026)](/publication/2026-02-19-natron-fluid-inclusions-enceladus/) · [Operando XCT of zero-excess solid-state batteries (Small, 2026)](/publication/2025-08-14-operando-xct-assb/) · [Coupled X-ray imaging and diffraction of soil mechanics (npj Biol. Phys. Mech., 2025)](/publication/2025-07-03-xray-soil-mechanics/)
+**Key papers:** [Correlative operando imaging and diffraction (Small, 2026)](/publication/2026-10-15-correlative-operando-assb/) · [Cathode stress and dendrites (Chem. Mater., 2026)](/publication/2026-11-20-cathode-stress-dendrites/) · [Fluid inclusions in natron (Communications Earth & Environment, 2026)](/publication/2026-02-19-natron-fluid-inclusions-enceladus/) · [Operando XCT of zero-excess solid-state batteries (Small, 2026)](/publication/2025-08-14-operando-xct-assb/) · [Coupled X-ray imaging and diffraction of soil mechanics (npj Biol. Phys. Mech., 2025)](/publication/2025-07-03-xray-soil-mechanics/)
 
 ---
 

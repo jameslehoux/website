@@ -1,0 +1,27 @@
+---
+title: "Quantum kernel support vector machines for trabecular bone classification: comparing feature reduction strategies on synthetic micro-CT data"
+author:
+- Isabella Florez
+- A. Farhat
+- name: <b>James Le Houx</b>
+  orcid: 0000-0002-1576-0673
+- E. Altamura
+- Gianluca Tozzi
+date: '2026-05-04'
+slug: quantum-kernel-bone
+image: ../featured.jpg
+css-class: publication-page
+categories:
+  - Quantum machine learning
+  - Bone
+  - X-ray tomography (XCT)
+journal:
+  title: "bioRxiv"
+  url: "https://doi.org/10.64898/2026.05.04.722627"
+  status: Preprint
+description: 'Compares feature reduction strategies for quantum kernel support vector machines classifying synthetic micro-CT of trabecular bone.'
+links:
+- icon: file-richtext-fill
+  name: Preprint
+  url: https://doi.org/10.64898/2026.05.04.722627
+---

@@ -1,0 +1,32 @@
+---
+title: "Cathode-Induced Stress Can Suppress Dendritic Failure in Thin Solid Electrolyte Separators"
+author:
+- Dominic Spencer-Jolly
+- Guanchen Li
+- Bingkun Hu
+- S. Zhang
+- Jaimini Jessica Mistry
+- M. Juelsholt
+- ...
+- name: <b>James Le Houx</b>
+  orcid: 0000-0002-1576-0673
+- ...
+- Peter G. Bruce
+date: '2026-11-20'
+slug: cathode-stress-dendrites
+image: ../featured.jpg
+css-class: publication-page
+categories:
+  - Solid-state batteries
+  - Degradation
+  - Mechanics
+journal:
+  title: "Chemistry of Materials"
+  url: "https://doi.org/10.1021/acs.chemmater.6c02340"
+  status: Published
+description: 'How stress from the cathode can suppress dendritic failure in thin solid electrolyte separators.'
+links:
+- icon: file-richtext-fill
+  name: Article
+  url: https://doi.org/10.1021/acs.chemmater.6c02340
+---

@@ -1,0 +1,35 @@
+---
+title: "Standardizing Operando Diffraction Studies for Battery Systems"
+author:
+- Hwee Jien Tan
+- Matthew A. Powell
+- name: <b>James Le Houx</b>
+  orcid: 0000-0002-1576-0673
+- T. A. Bird
+- S. J. Day
+- G. C. Pandey
+- D. Walker
+- S. Huband
+- Price
+- Pérez
+- Piper
+- Ashok S. Menon
+date: '2026-08-15'
+slug: operando-diffraction-standards
+image: ../featured.jpg
+css-class: publication-page
+categories:
+  - Data standards
+  - Operando analysis
+  - X-ray diffraction (XRD)
+  - Neutron diffraction
+journal:
+  title: "ACS Energy Letters"
+  url: "https://doi.org/10.1021/acsenergylett.6c01791"
+  status: Published
+description: 'NeXus application definitions for operando battery diffraction, and the OperaXN tool for writing conformant files.'
+links:
+- icon: file-richtext-fill
+  name: Article
+  url: https://doi.org/10.1021/acsenergylett.6c01791
+---

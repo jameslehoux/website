@@ -43,7 +43,7 @@ University of Greenwich · Co-supervised with Prof. Gianluca Tozzi and Dr Peter 
 
 Jon develops D2IM, a deep learning approach that predicts how bone deforms under load from a single unloaded CT scan. In his first paper he showed that predicting strain directly, rather than differentiating predicted displacements, is more accurate before yield and gives far fewer false high-strain predictions. He is now extending it to other hard and soft tissues using Greenwich's InCiTe phase-contrast X-ray microscope.
 
-**First paper:** D2IM-Strain, *Journal of the Mechanical Behavior of Biomedical Materials* (2026). [Preprint](https://doi.org/10.64898/2026.03.31.715417)
+**First paper:** [D2IM-Strain](https://doi.org/10.1016/j.jmbbm.2026.107731), *Journal of the Mechanical Behavior of Biomedical Materials* (2026). Also co-author of [BoneGraph](/publication/2026-09-17-bonegraph/) (bioRxiv, 2026).
 
 ---
 
@@ -53,7 +53,7 @@ Jon develops D2IM, a deep learning approach that predicts how bone deforms under
 
 University of Greenwich · Co-supervised with Prof. Gianluca Tozzi and Dr Peter Soar
 
-Isabella is looking at whether quantum and hybrid quantum-classical methods can help with classifying, segmenting and correlating 3D images of biological tissue. Her first preprint compares feature-reduction strategies for quantum kernel support vector machines on synthetic micro-CT of trabecular bone (bioRxiv, 2026).
+Isabella is looking at whether quantum and hybrid quantum-classical methods can help with classifying, segmenting and correlating 3D images of biological tissue. Her first preprint compares feature-reduction strategies for quantum kernel support vector machines on synthetic micro-CT of trabecular bone ([bioRxiv, 2026](/publication/2026-05-04-quantum-kernel-bone/)).
 
 ---
 
