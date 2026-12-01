@@ -1,0 +1,20 @@
+---
+title: "Science superpower, or science client state?"
+author:
+- name: <b>James Le Houx</b>
+  orcid: 0000-0002-1576-0673
+date: '2026-08-01'
+css-class: publication-page
+categories:
+  - Science policy
+  - Facilities
+description: 'My piece for Research Professional News on the STFC prioritisation outcomes: the AI investment and the facilities being cut are one pipeline.'
+---
+
+That's the choice I think the UK made with the STFC prioritisation outcomes. I wrote an article for *Research Professional News* on it, "Science facilities cuts are incompatible with the UK's AI plan".
+
+My argument is that the £1.6bn AI investment and the facilities being cut are not separate budget lines, they are one pipeline. AlphaFold exists because synchrotron beamlines filled the Protein Data Bank. Digital twins of gigafactories need characterisation to see inside the physical prototype. And the least noticed cut, to in-house detector and technology teams, is a false economy: the work doesn't disappear, it gets bought back from commercial vendors at a premium, while the UK loses the teams that created spinouts like Dipole Systems.
+
+Facilities took decades to build. They can be hollowed out in one spending review.
+
+I'm grateful for the support from across the community, including the open letter coordinated by Andrew McCluskey, the effect on the industrial sector highlighted in the FT, and Nik Reeves-McLaren's data-integrity argument in *ACS Omega*.

@@ -1,0 +1,30 @@
+---
+title: "\"Autonomous\" means everything and nothing"
+author:
+- name: <b>James Le Houx</b>
+  orcid: 0000-0002-1576-0673
+date: '2026-01-20'
+css-class: publication-page
+categories:
+  - Autonomous experimentation
+  - Taxonomy
+description: 'A six-level taxonomy for experimental agency at user facilities, built around the inference barrier and the liability threshold.'
+image: /publication/2025-12-29-base-scale-autonomous-facilities/figure.jpg
+links:
+- icon: file-richtext-fill
+  name: Preprint
+  url: /publication/2025-12-29-base-scale-autonomous-facilities/
+---
+
+Autonomous has become a catch-all term that means everything and nothing.
+
+![](/publication/2025-12-29-base-scale-autonomous-facilities/figure.jpg){fig-alt="Figure from the paper" .lightbox}
+
+While writing our work on [heuristic operando research](/publication/2025-12-29-autonomous-battery-operando/), we kept hitting a wall. We didn't have the words to distinguish between a deterministic script (predictable) and a probabilistic AI agent (stochastic).
+
+So I've written the engineering constraints up as a [standalone taxonomy](/publication/2025-12-29-base-scale-autonomous-facilities/). It breaks experimental agency into six levels based on the hard constraints we face at user facilities:
+
+- **The inference barrier.** Can you interpret raw detector data fast enough to make a decision?
+- **The liability threshold.** Who is to blame when the robot drives the sample stage into the detector?
+
+I'd argue we don't want the machine to replace the scientist. We want to move the researcher from machine operator to experimental architect.

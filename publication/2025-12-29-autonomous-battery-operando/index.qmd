@@ -1,7 +1,7 @@
 ---
 title: "Autonomous battery research: Principles of heuristic operando experimentation"
 author:
-- Emily Lu
+- name: <b>Emily Lu</b>
 - Gabriel Perez
 - Peter Baker
 - Daniel Irving
@@ -11,7 +11,7 @@ author:
 - Thomas F. Headen
 - Miguel Gomez-Gonzalez
 - Connor Wright
-- Calum Green
+- name: <b>Calum Green</b>
 - Robert Scott Young
 - Oleg Kirichek
 - Ali Mortazavi
@@ -28,7 +28,7 @@ author:
   orcid: 0000-0002-1576-0673
 date: '2025-12-29'
 slug: autonomous-battery-operando
-image: ../featured.jpg
+image: figure.jpg
 css-class: publication-page
 categories:
   - Autonomous experimentation
@@ -48,6 +48,8 @@ links:
 ---
 
 ## Summary
+
+![Conventional operando measures on a fixed schedule and misses the failure precursor. In heuristic operando, an inference engine trained on digital twins predicts it and triggers tomography.](figure.jpg){fig-alt="Two voltage traces comparing pre-programmed tomography, which misses a failure precursor, with AI-triggered tomography that captures it" .lightbox}
 
 Operando battery experiments usually run on fixed schedules, so they tend to miss rare, fast events like dendrite initiation. Using the operando toolkit at the Rutherford Appleton Laboratory as a case study, this paper looks at why, in terms of reliability, representativeness and reproducibility.
 

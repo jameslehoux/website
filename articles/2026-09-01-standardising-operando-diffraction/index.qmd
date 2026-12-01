@@ -1,0 +1,24 @@
+---
+title: "Standardising operando battery diffraction"
+author:
+- name: <b>James Le Houx</b>
+  orcid: 0000-0002-1576-0673
+date: '2026-09-01'
+css-class: publication-page
+categories:
+  - Data standards
+  - Operando analysis
+description: 'New perspective in ACS Energy Letters (Editors'' Choice) on NeXus definitions for operando battery diffraction.'
+links:
+- icon: file-richtext-fill
+  name: Paper
+  url: /publication/2026-08-15-operando-diffraction-standards/
+---
+
+[New paper out in *ACS Energy Letters*](/publication/2026-08-15-operando-diffraction-standards/) (Editors' Choice) on standardising operando battery diffraction.
+
+Autonomous experiments need data that's consistent across instruments and properly synchronised with the cell's electrochemical state. Right now it isn't, so a model driving a beamline would be working from unreliable inputs.
+
+We propose NeXus application definitions that hold electrochemical and diffraction data in one self-describing file, and OperaXN, which generates them from potentiostat and diffractometer outputs.
+
+Led by Ashok Menon, Hwee Jien Tan and Louis Piper at WMG, University of Warwick, with Diamond Light Source, ISIS, the Faraday Institution, STFC, the University of Greenwich and Finden. Open access.

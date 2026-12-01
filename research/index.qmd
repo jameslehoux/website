@@ -15,11 +15,11 @@ We work on autonomous experiments at the UK's national facilities. Some of the e
 
 ## Autonomous experiments
 
-There are three parts to this. The first is analysis fast enough to use during beamtime, so the results are available before the next measurement starts. The second is fast offline loops, using simulators, generative models and existing imaging data, so ideas can be tested before beamtime is spent on them. The third is a way of saying how autonomous an experiment actually is, which we set out in a [taxonomy for large-scale facilities](/publication/2025-12-29-base-scale-autonomous-facilities/) and in the [heuristic operando](/publication/2025-12-29-autonomous-battery-operando/) framework.
+There are three parts to this. The first is analysis fast enough to use during beamtime, so the results are available before the next measurement starts. The second is fast offline loops, using simulators, generative models and existing imaging data, so ideas can be tested before beamtime is spent on them. The third is a way of saying how autonomous an experiment actually is, which we set out in [Facility Autonomy Levels](/publication/2025-12-29-base-scale-autonomous-facilities/), a taxonomy for large-scale facilities, and in the [heuristic operando](/publication/2025-12-29-autonomous-battery-operando/) framework.
 
 The first fully closed-loop run is on DIAD at Diamond in February 2027. We'll be watching lithium grow through cracks in a solid electrolyte, with a model deciding where to measure next and when to switch between imaging and diffraction.
 
-**Key papers:** [Autonomy taxonomy (arXiv, 2026)](/publication/2025-12-29-base-scale-autonomous-facilities/) · [Heuristic Operando Experimentation (arXiv, 2025)](/publication/2025-12-29-autonomous-battery-operando/) · [Live analysis at DIAD (Transport in Porous Media, 2023)](/publication/2023-07-26-effective-diffusivity-porous-media/)
+**Key papers:** [Facility Autonomy Levels (arXiv, 2026)](/publication/2025-12-29-base-scale-autonomous-facilities/) · [Heuristic Operando Experimentation (arXiv, 2025)](/publication/2025-12-29-autonomous-battery-operando/) · [Live analysis at DIAD (Transport in Porous Media, 2023)](/publication/2023-07-26-effective-diffusivity-porous-media/)
 
 ---
 
@@ -53,17 +53,4 @@ A smaller, exploratory line of work on whether quantum and hybrid quantum-classi
 
 ## Software and data
 
-Our code is open source and lives in the [BASE-Laboratory GitHub organisation](https://github.com/BASE-Laboratory). The tools share a common data layer and pass calibrated volumes to each other as OME-Zarr.
-
-| Repository | Role | Description |
-| :--- | :--- | :--- |
-| [**basecoat**](https://github.com/BASE-Laboratory/basecoat) | Core | Calibrated volume containers, I/O for OME-Zarr, HDF5 and TIFF, 3D transforms and artefact filters. |
-| [**OpenImpala**](https://github.com/BASE-Laboratory/OpenImpala) | Solver | Parallel solver for diffusive transport and tortuosity in 3D images (AMReX, HYPRE). [*SoftwareX*, 2021](/publication/2021-07-01-openimpala-solver/) |
-| [**OpenImpala Hub**](https://github.com/BASE-Laboratory/OpenImpala-Hub) | Service | Browser workbench that ties OpenImpala, PorousDiff and the SMS mechanics solver together. Generate or upload a 3D microstructure, compute tortuosity, diffusivity and stress, and export PyBaMM/BPX parameters. [Try it in the browser](https://base-laboratory.github.io/OpenImpala-Hub/). |
-| [**PorousDiff**](https://github.com/BASE-Laboratory/PorousDiff) | Tool | Conditional 3D diffusion models for battery electrode microstructures. |
-| [**X-FUSE**](https://github.com/BASE-Laboratory/X-FUSE) | Tool | Correlative fusion of XCT with XRD-CT or SEM-EDS, with uncertainty bounds on phase maps. |
-| [**OpenLSR-X**](https://github.com/BASE-Laboratory/OpenLSR-X) | Tool | Super-resolution for synchrotron XCT, with an uncertainty estimate. |
-| [**BraggTrack**](https://github.com/BASE-Laboratory/BraggTrack) | Tool | Segmentation and tracking of Bragg reflections in 4D operando diffraction. |
-| [**MultimodalBenchmark**](https://github.com/BASE-Laboratory/MultimodalBenchmark) | Data | Code for our multimodal synchrotron benchmark. [*Sci. Data*, 2025](/publication/2025-02-24-multimodal-synchrotron-ml/) |
-| [**OperandoCellLibrary**](https://github.com/BASE-Laboratory/OperandoCellLibrary) | Resource | Registry of operando sample environments for battery experiments. |
-| [**LiionDB**](https://zenodo.org/records/5574514) | Data | Parameter database for physics-based Li-ion battery models. [*Progress in Energy*, 2022](/publication/2022-05-30-liiondb-dfn-model/) |
+Our code is open source and lives in the [BASE-Laboratory GitHub organisation](https://github.com/BASE-Laboratory). The [Software page](/software/) has the full list, including the [OpenImpala Hub](https://base-laboratory.github.io/OpenImpala-Hub/), which you can try in the browser.

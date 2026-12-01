@@ -13,8 +13,8 @@ author:
 - Thomas J. Schmidt
 - Mario El Kazzi
 date: '2026-10-15'
+image: figure.jpg
 slug: correlative-operando-assb
-image: ../featured.jpg
 css-class: publication-page
 categories:
   - Solid-state batteries
@@ -36,6 +36,8 @@ links:
 ---
 
 ## Summary
+
+![Operando XCT of the NCM811 composite cathode, with density maps of the particles before cycling, after the first charge and after discharge, and the volume change over the cycle. From Xu, Le Houx et al., *Small* (2026), CC BY 4.0.](figure.jpg){fig-alt="Tomography cross-section of the cell layers, segmented cathode particles, colour density maps at three states of charge and a plot of volume change" .lightbox}
 
 Sulfide solid electrolytes with lithium metal anodes are a promising route to safer, higher-energy batteries, but they tend to fail mechanically. This study follows NMC811 | Li6PS5Cl | Li cells with operando X-ray tomography and diffraction at the same time, while monitoring stack pressure.
 

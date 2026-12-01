@@ -1,0 +1,32 @@
+---
+title: "Measuring insight, not terabytes"
+author:
+- name: <b>James Le Houx</b>
+  orcid: 0000-0002-1576-0673
+date: '2026-01-12'
+css-class: publication-page
+categories:
+  - Autonomous experimentation
+  - Operando analysis
+description: 'Heuristic operando experiments, and a metric for information gained per photon, neutron or muon.'
+image: /publication/2025-12-29-autonomous-battery-operando/figure.jpg
+links:
+- icon: file-richtext-fill
+  name: Preprint
+  url: /publication/2025-12-29-autonomous-battery-operando/
+- icon: box-arrow-up-right
+  name: Sample environment registry
+  url: https://github.com/BASE-Laboratory/OperandoCellLibrary
+---
+
+We need to stop measuring experimental success by data volume (TB/hour) and start measuring it by scientific insight.
+
+![](/publication/2025-12-29-autonomous-battery-operando/figure.jpg){fig-alt="Figure from the paper" .lightbox}
+
+Battery degradation is unpredictable. Conventional operando experiments are often passive, collecting terabytes of data while statistically missing the event that matters, like the split-second dendrite nucleation that actually kills the cell.
+
+In [our new preprint](/publication/2025-12-29-autonomous-battery-operando/), answering the call from Jakub Drnec and Sandrine Lyonnard on the 3Rs, we take a critical look at the multi-modal toolkit at the Rutherford Appleton Laboratory. We find systemic problems, and using Shannon's information theory we introduce ESME (entropy-scaled measurement efficiency), the rate of information gained per unit of experimental cost.
+
+ESME could be used as the control logic for an AI pilot, calculating the value of every potential measurement in real time and using physics-based digital twins to predict and capture transient failure events. Active learning tells you what and where to measure. Heuristic experiments tell you when.
+
+A huge acknowledgment to our first author, Emily Lu. As a FUSE intern she did the hardware review and benchmarking that underpins the study. With her, we also built an open, machine-readable [registry of operando sample environments](https://github.com/BASE-Laboratory/OperandoCellLibrary) across UK facilities, searchable by technique, beamline, cell configuration and temperature and pressure control.

@@ -5,7 +5,7 @@ author:
   orcid: 0000-0002-1576-0673
 date: '2025-12-29'
 slug: base-scale-autonomous-facilities
-image: ../featured.jpg
+image: figure.jpg
 css-class: publication-page
 categories:
   - Autonomous experimentation
@@ -17,7 +17,7 @@ journal:
   title: "arXiv"
   url: "https://doi.org/10.48550/arXiv.2601.06978"
   status: Preprint
-description: 'A 6-level taxonomy (BASE Scale) for benchmarking autonomy in scientific experiments, specifically adapted for the unique constraints of Large-Scale User Facilities.'
+description: 'A six-level taxonomy for how autonomous an experiment at a large-scale user facility is. Called the BASE Scale in this preprint and Facility Autonomy Levels (FAL) in the revised version.'
 links:
 - icon: file-richtext-fill
   name: Preprint
@@ -26,6 +26,8 @@ links:
 
 ## Summary
 
+![The six levels, from manual operation to autonomous generative physics. The inference barrier sits between Level 2 and Level 3.](figure.jpg){fig-alt="Staircase diagram of autonomy levels 0 to 5 plotted as machine agency against cognitive complexity, with the inference barrier between levels 2 and 3" .lightbox}
+
 Autonomy scales for self-driving labs mostly assume the people running the lab own the equipment and the samples. At a user facility the agent has to work on someone else's experiment from the first shot, with no time to learn on the job.
 
-This paper proposes the BASE Scale, six levels from 0 to 5 adapted to that setting. Level 3, the inference barrier, is where decisions move from simple scalar feedback to semantic digital twins, and where latency becomes the limiting factor. The scale is meant to give facilities and funders a common way to describe how autonomous a workflow is and what risk comes with it.
+This paper proposes a six-level scale, from 0 to 5, adapted to that setting. The preprint calls it the BASE Scale. In the revised version it is renamed Facility Autonomy Levels (FAL). Level 3, the inference barrier, is where decisions move from simple scalar feedback to semantic digital twins, and where latency becomes the limiting factor. The scale is meant to give facilities and funders a common way to describe how autonomous a workflow is and what risk comes with it.

@@ -1,0 +1,29 @@
+---
+title: "BoneGraph: a small, local AI for bone science"
+author:
+- name: <b>James Le Houx</b>
+  orcid: 0000-0002-1576-0673
+date: '2026-10-01'
+css-class: publication-page
+categories:
+  - Machine learning (ML)
+  - Bone mechanics
+description: 'Most AI tools for science are big general models behind an API. With BoneGraph we went the other way.'
+links:
+- icon: box-arrow-up-right
+  name: Try BoneGraph
+  url: https://bonegraph.org
+- icon: file-richtext-fill
+  name: Preprint
+  url: /publication/2026-09-17-bonegraph/
+---
+
+Most AI tools for science are big general models behind an API. With [BoneGraph](https://bonegraph.org) we've gone the other way.
+
+It's a small, locally run model built specifically for bone science, trained on a knowledge graph of bone literature, with everything traceable back to the original paper or textbook, and its reasoning is constrained by physical laws that are well established in the field. You can also give it your own rules and knowledge, and it'll reason with them and correct itself.
+
+It can see too, there's a vision transformer for identifying and reasoning about medical scans (X-ray, CT, MRI and more), and a predictive tab that uses our recent [D2IM model](/publication/2026-03-31-d2im-strain-bone/) to predict full strain fields from a single micro-CT slice. It all runs on one local machine with open-weight models, so nothing you upload ever leaves the device.
+
+Hugely impressed with Jon Valijonov, who has led this so diligently and has only just finished the first year of his PhD. Thanks also to Gianluca Tozzi and Peter Soar. All made in Greenwich.
+
+Next stop batteries, advanced materials, and a synchrotron agent to help plan your beamtime.

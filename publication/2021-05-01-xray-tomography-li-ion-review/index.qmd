@@ -6,7 +6,6 @@ author:
 - Denis Kramer
 date: '2021-05-01'
 slug: xray-tomography-li-ion-review
-image: ../featured.jpg
 css-class: publication-page
 categories:
   - X-ray tomography (XCT)
@@ -18,7 +17,6 @@ journal:
   url: "https://doi.org/10.1016/j.egyr.2021.02.063"
   status: Published
 description: 'A review of studies using X-ray tomography to characterize lithium-ion battery electrode structures at both the cell and microstructure scales.'
-subtitle: 'This paper reviews the use of X-ray tomography to investigate macroscopic design parameters and structural defects in Li-ion cells, as well as for quantitative analysis of microstructural properties like particle size, tortuosity, and volume fraction, covering various techniques from ex-situ to multimodal imaging.'
 links:
 - icon: file-richtext-fill
   name: Publication

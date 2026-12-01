@@ -1,0 +1,23 @@
+---
+title: "Teaching beamlines how to think"
+author:
+- name: <b>James Le Houx</b>
+  orcid: 0000-0002-1576-0673
+date: '2025-12-15'
+css-class: publication-page
+categories:
+  - Lab news
+description: 'Launching the BASE Laboratory at the University of Greenwich.'
+---
+
+A bit of news. I'm starting a new chapter as a senior lecturer at the University of Greenwich, launching the BASE Laboratory (Beamlines for Autonomous Science and Engineering).
+
+We are building a group dedicated to teaching beamlines how to think. It is part of the £9M M34Impact expansion, establishing a new institute for materials science and engineering.
+
+We will be developing a self-driving microscope, an autonomous platform that uses AI to pilot synchrotron beamlines in real time, hunting for the fleeting precursors to battery failure that standard tests miss.
+
+I'm continuing my Emerging Leader Fellowship with the Faraday Institution at RAL, and staying fully active at Harwell, only now with a computational team backing up the experiments. So keep reaching out for beamtime strategy and support.
+
+The infrastructure is already here: lab-based X-ray CT for validation, the HPC we need, and colleagues driving the national agenda on AI in imaging. I'm looking forward to working closely with Gianluca Tozzi, Sam Tomlinson, Mikhail Poluektov, Christopher Beckwith, Andrew Kao, Catherine Tonry, Koulis Pericleous and Peter Soar.
+
+On a personal note, very excited to be back in London and catching up with old friends.

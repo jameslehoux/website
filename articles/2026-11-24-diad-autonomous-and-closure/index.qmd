@@ -1,0 +1,27 @@
+---
+title: "An autonomous experiment on DIAD, and then DIAD closes"
+author:
+- name: <b>James Le Houx</b>
+  orcid: 0000-0002-1576-0673
+date: '2026-11-24'
+css-class: publication-page
+categories:
+  - Facilities
+  - Science policy
+  - Autonomous experimentation
+description: 'In February 2027 we run one of the UK''s first autonomous X-ray experiments. A month later the instrument is mothballed.'
+---
+
+In February 2027 we'll be running one of the UK's first autonomous, AI-driven X-ray experiments. One month later, that instrument is being shut down because of the government's financial settlement for STFC.
+
+The experiment is on DIAD at Diamond Light Source. We're looking at solid-state batteries, which could make EVs safer and give them much longer range, but they fail when lithium grows through cracks in the electrolyte. An AI agent will spot the lithium as it grows and decide where to measure next, switching between imaging and diffraction without us having to step in.
+
+I've been working on DIAD since 2022, and this experiment builds on everything we've done there since, starting with our [2023 paper on automated image analysis](/publication/2023-07-26-effective-diffusivity-porous-media/) and then the [correlative imaging and diffraction work](/publication/2026-10-15-correlative-operando-assb/).
+
+A month later DIAD goes, one of seven instruments at Diamond being mothballed, with another six beamlines being merged.
+
+I worked at Diamond as a beamline scientist and I'm still at Harwell most weeks. A lot of the cost of running a facility like this is fixed, the accelerator still has to run and the buildings still need powering whatever the budget is. So when the budget is cut, it comes almost entirely out of the instruments and the people who run them, and the effect on the science is much bigger than the headline number suggests.
+
+It took years to build these instruments and the teams around them. That isn't something you can switch back on in a few years' time.
+
+If your research uses Diamond, ISIS or CLF, please write to your MP.

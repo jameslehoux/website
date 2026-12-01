@@ -16,7 +16,6 @@ author:
 - Ashok S. Menon
 date: '2026-08-15'
 slug: operando-diffraction-standards
-image: ../featured.jpg
 css-class: publication-page
 categories:
   - Data standards

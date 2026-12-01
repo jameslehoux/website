@@ -6,7 +6,6 @@ author:
 - Denis Kramer
 date: '2021-07-01'
 slug: openimpala-solver
-image: ../featured.jpg
 css-class: publication-page
 categories:
   - Software
@@ -18,7 +17,6 @@ journal:
   url: "https://doi.org/10.1016/j.softx.2021.100729"
   status: Published
 description: 'Development of OpenImpala, a data-driven, fully parallelisable, image-based modelling framework for analyzing large 3D tomography datasets of porous electrodes.'
-subtitle: 'This paper introduces OpenImpala, a high-performance computing framework that solves physical equations directly on CT datasets to calculate homogenised transport coefficients, bridging the gap between microstructural imaging and continuum battery models like PyBamm and DandeLiion.'
 links:
 - icon: file-richtext-fill
   name: Publication

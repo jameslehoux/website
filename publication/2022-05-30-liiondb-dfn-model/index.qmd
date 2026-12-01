@@ -14,7 +14,6 @@ author:
 - D A Howey
 date: '2022-05-30'
 slug: liiondb-dfn-model
-image: ../featured.jpg
 css-class: publication-page
 categories:
   - Batteries
@@ -26,7 +25,6 @@ journal:
   url: "https://doi.org/10.1088/2516-1083/ac692c"
   status: Published
 description: 'A critical review of methods for parameterising the Doyle–Fuller–Newman (DFN) framework for Li-ion battery models, accompanied by a new searchable parameter database, LiionDB.'
-subtitle: 'This article reviews techniques for measuring and inferring parameters for the isothermal DFN model, discussing their advantages and limitations, and introduces LiionDB, a comprehensive, open database of literature-reported parameters.'
 links:
 - icon: file-richtext-fill
   name: Publication

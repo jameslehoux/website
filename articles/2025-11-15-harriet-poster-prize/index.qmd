@@ -1,0 +1,20 @@
+---
+title: "Best poster at IBSim-4i 2025"
+author:
+- name: <b>James Le Houx</b>
+  orcid: 0000-0002-1576-0673
+date: '2025-11-15'
+css-class: publication-page
+categories:
+  - Lab news
+  - Simulation
+description: 'Harriet Jones won best poster for on-the-fly meshing and simulation from tomography with code_saturne.'
+---
+
+Big congratulations to Harriet Jones for winning the best poster presentation at the Image-Based Simulation for Industry (IBSim-4i) 2025 conference at the Institute of Physics.
+
+Harriet has been leading a project with Stefano Rolfo, Charles Moulinec and myself, adapting code_saturne and neptune_cfd for on-the-fly meshing and simulation. The aim is to support synchrotron, lab X-ray and neutron tomography by interfacing a multi-physics solver for fast, highly parallel computation.
+
+It feeds directly into our wider goal of autonomous, AI-driven workflows, connecting high-throughput experiments (like robotic sample changers) with high-throughput understanding, and going from pretty pictures to quantitative simulation across a wide range of porous materials.
+
+Thanks to the judges, Luisa Silva, Stepan Lomov and Nicola Wadeson, to Franck Vidal for presenting it, and to 3Dmagination for sponsoring the prize.

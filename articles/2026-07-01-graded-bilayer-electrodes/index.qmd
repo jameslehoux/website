@@ -1,0 +1,24 @@
+---
+title: "Thick electrodes without the transport penalty"
+author:
+- name: <b>James Le Houx</b>
+  orcid: 0000-0002-1576-0673
+date: '2026-07-01'
+css-class: publication-page
+categories:
+  - Battery electrodes
+  - Operando analysis
+description: 'Coating standard NMC111 in two layers graded by particle size keeps the whole electrode active.'
+links:
+- icon: file-richtext-fill
+  name: Paper
+  url: /publication/2026-06-15-bilayer-electrodes/
+---
+
+Thick electrodes are the usual route to higher battery energy density, but at high cycling rates they hit a wall: mass transport limitations that reduce power.
+
+In [our latest paper](/publication/2026-06-15-bilayer-electrodes/) we asked whether you can fix this without complex or expensive manufacturing changes.
+
+By coating standard NMC111 in two layers, smaller particles near the separator and larger ones near the current collector, we improved ion transport and capacity utilisation. Using depth-resolved operando synchrotron X-ray diffraction, we mapped the lithiation dynamics and found the graded structure keeps the whole electrode active. It smooths out reaction heterogeneity and avoids the progressive inactivation near the current collector that usually plagues thick electrodes.
+
+A practical, scalable route to better power performance, using standard manufacturing. Brilliant work led by Hwee Jien Tan, with Clare Grey and Michael De Volder.

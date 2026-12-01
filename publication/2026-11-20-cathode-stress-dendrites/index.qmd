@@ -15,8 +15,8 @@ author:
 - Dominic L. R. Melvin
 - Peter G. Bruce
 date: '2026-11-01'
+image: figure.jpg
 slug: cathode-stress-dendrites
-image: ../featured.jpg
 css-class: publication-page
 categories:
   - Solid-state batteries
@@ -34,6 +34,8 @@ links:
 ---
 
 ## Summary
+
+![In situ X-ray CT cross-sections of the thin Li6PS5Cl separator as charge is passed. The cracks run sideways, parallel to the electrodes, rather than across the separator. From Spencer-Jolly et al., *Chem. Mater.* (2026), CC BY 4.0.](figure.jpg){fig-alt="Six stacked X-ray CT cross-sections of a solid electrolyte at increasing charge, showing spallations and then lateral cracks" .lightbox}
 
 Most studies of dendrites in solid electrolytes use thick pellets, but practical cells will need separators thinner than 100 μm. In situ synchrotron X-ray tomography of a thin Li6PS5Cl separator shows that as the NMC cathode contracts on charge, it squeezes the separator sideways.
 

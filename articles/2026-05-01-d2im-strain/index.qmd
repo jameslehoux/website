@@ -1,0 +1,25 @@
+---
+title: "Predicting strain directly from X-ray CT"
+author:
+- name: <b>James Le Houx</b>
+  orcid: 0000-0002-1576-0673
+date: '2026-05-01'
+css-class: publication-page
+categories:
+  - Machine learning (ML)
+  - Bone mechanics
+description: 'D2IM-Strain skips the numerical differentiation step that adds noise in digital volume correlation.'
+image: /publication/2026-03-31-d2im-strain-bone/figure.jpg
+links:
+- icon: file-richtext-fill
+  name: Paper
+  url: /publication/2026-03-31-d2im-strain-bone/
+---
+
+Numerical differentiation often introduces noise when calculating strain from displacement data in digital volume correlation (DVC).
+
+![](/publication/2026-03-31-d2im-strain-bone/figure.jpg){fig-alt="Figure from the paper" .lightbox}
+
+Our new [D2IM-Strain](/publication/2026-03-31-d2im-strain-bone/) model removes that step by predicting strain fields directly from XCT images. This improved accuracy for sub-yield strains and cut false-positive classifications by 75% without adding computational weight. We think it is a more robust approach for volume correlation in complex materials, but would welcome discussion from the community.
+
+Great work by Jon Valijonov, with Gianluca Tozzi and Peter Soar. It has since been published in the *Journal of the Mechanical Behavior of Biomedical Materials*.

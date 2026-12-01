@@ -1,0 +1,75 @@
+---
+title: "Projects"
+pagetitle: "Projects"
+page-layout: full
+format:
+  html:
+    grid:
+      margin-width: 0px
+      sidebar-width: 0px
+---
+
+What we're working on now, who with, and who funds it. For the wider picture see [Research](/research/).
+
+## Current projects
+
+### The self-driving microscope
+
+Predicting failure in solid-state batteries with physics-informed AI, and using those predictions to steer the experiment. The first closed-loop run is on DIAD at Diamond in February 2027, with cells from Dominic Spencer-Jolly's group in Birmingham. An agent will detect lithium growing into cracks in the electrolyte and decide where to measure next.
+
+*Mizanur Rahman (PhD). Funded by M34Impact, University of Greenwich.*
+
+### Autonomous operando characterisation
+
+The Faraday Institution Emerging Leader Fellowship, hosted at the ISIS Neutron and Muon Source. It covers [heuristic operando experiments](/publication/2025-12-29-autonomous-battery-operando/), [Facility Autonomy Levels](/publication/2025-12-29-base-scale-autonomous-facilities/), the [operando sample environment registry](https://github.com/BASE-Laboratory/OperandoCellLibrary) and [data standards](/publication/2026-08-15-operando-diffraction-standards/) for operando diffraction.
+
+*Faraday Institution and STFC, 2024 to 2027.*
+
+### Dark-field X-ray microscopy of battery materials
+
+Mapping strain and defects inside single grains while a cell cycles, at ESRF ID03. So far this has covered [high-nickel cathodes](/publication/2026-05-20-dfxm-high-nickel-cathodes/) and argyrodite solid electrolytes, with [BraggTrack](https://github.com/BASE-Laboratory/BraggTrack) for the analysis.
+
+*With Dominic Spencer-Jolly (Birmingham).*
+
+### AI surrogates for electrode slurry mixing
+
+Fast surrogate models of battery slurry mixing, as a step towards manufacturing digital twins. The team is Ivars Krastins, Sam Tomlinson, Mikhail Poluektov and Andrew Kao at Greenwich, with UKBIC as the industrial partner.
+
+*Faraday Institution, 2026 to 2027.*
+
+### Image-based simulation at scale
+
+Bringing code_saturne into image-based modelling, so that meshes and flow simulations can be generated straight from tomography data.
+
+*Harriet Jones, with Charles Moulinec and Stefano Rolfo. Funded by STFC Daresbury Laboratory, 2025 to 2027.*
+
+### Generative microstructures
+
+3D diffusion models that generate electrode microstructures under compression ([PorousDiff](https://github.com/BASE-Laboratory/PorousDiff)), checked against synchrotron scans and OpenImpala.
+
+*Asif Ali. Compute from Isambard-AI.*
+
+### Imaging and AI for bone
+
+[Strain prediction from CT](/publication/2026-03-31-d2im-strain-bone/), [BoneGraph](https://bonegraph.org) and [quantum machine learning](/publication/2026-05-04-quantum-kernel-bone/) for micro-CT, with Gianluca Tozzi's group at Greenwich.
+
+*Jon Valijonov and Isabella Florez (PhD).*
+
+### Roots and soil mechanics
+
+How plant roots push through compacted soil, using synchrotron tomography, diffraction and digital volume correlation.
+
+*Conor Wright (PhD, University of Southampton), with Siul Ruiz.*
+
+## Funders and partners
+
+Faraday Institution · STFC · Diamond Light Source · ISIS Neutron and Muon Source · ESRF · University of Greenwich (M34Impact) · Isambard-AI · UKBIC
+
+## Work with us
+
+- **Planning beamtime.** We help groups plan and run experiments at Diamond and ISIS, from choosing techniques and sample environments to analysis. We co-lead the UK Battery Imaging block allocation (BAG) at Diamond I13-2, which battery groups can join for imaging time.
+- **Analysis and software.** Our [tools](/software/) cover transport from images, super-resolution, data fusion and diffraction tracking. If you have tomography or diffraction data and a question it should answer, talk to us.
+- **Industry.** We work with industry on characterisation and modelling, so far mostly through Faraday Institution projects like the slurry-mixing work with UKBIC.
+- **Students and visitors.** We host placements and visiting researchers, at Greenwich and at Harwell.
+
+[Get in touch](/contact.qmd).

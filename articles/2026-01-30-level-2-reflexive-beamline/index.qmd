@@ -1,0 +1,26 @@
+---
+title: "A Level 2 beamline at I13-2"
+author:
+- name: <b>James Le Houx</b>
+  orcid: 0000-0002-1576-0673
+date: '2026-01-30'
+css-class: publication-page
+categories:
+  - Autonomous experimentation
+  - Facilities
+description: 'Back on the I13-2 robot. It auto-centres and triggers tomography, but it has no idea what it is measuring.'
+links:
+- icon: file-richtext-fill
+  name: Taxonomy
+  url: /publication/2025-12-29-base-scale-autonomous-facilities/
+---
+
+First beamtime of the year, and we're back using the robot at I13-2 with Dominic Spencer-Jolly, Jessica Mistry and Mohammad Eizeddin.
+
+Using the [autonomy taxonomy](/publication/2025-12-29-base-scale-autonomous-facilities/) we just published, I'd argue this is a Level 2, reflexive beamline. The robot arm has an optical sensor that detects the centre of mass of the sample, auto-centres the sample stage and triggers a tomography.
+
+But it still has no idea what it is measuring. In this case it is handling a mix of NMC, LFP and silicon blended anodes, but to the automation script they are just objects to be moved.
+
+What I really want to do next is move the automation to Level 3, where the robot has a heuristic understanding of the experiment.
+
+This beamtime is a collaboration between Greenwich, Birmingham, Sheffield and Queen Mary University of London. Thanks to the Faraday Institution and Diamond for the support, and to Shashi Marathe for making it possible.

@@ -1,0 +1,24 @@
+---
+title: "Standing room only: AI at Faraday 2026"
+author:
+- name: <b>James Le Houx</b>
+  orcid: 0000-0002-1576-0673
+date: '2026-09-25'
+css-class: publication-page
+categories:
+  - Autonomous experimentation
+  - Data standards
+description: 'We ran an AI session at the Faraday Institution conference for the first time. The hard part of connecting labs is semantic, not technical.'
+---
+
+We ran an AI session at the Faraday Institution conference for the first time this year, and it was standing room only for most of it, with good questions from across the room.
+
+The talks were across the battery space from cell to factory to lab. Knee point prediction from Haijun Ruan and Yongzhi Zhang, manufacturing digital twins from Mona Faraji Niri, generative microstructure models from Sam Cooper and federated self-driving labs from Tejs Vegge.
+
+One theme was agentic systems running the loop rather than analysing what came out of it afterwards.
+
+Which is what makes the next part urgent. Connecting the virtual domain to the physical one is straightforward inside a single lab and hard across institutions, and the difficulty is semantic rather than technical. Interoperable standards, shared metadata, agreement on what a measurement actually means.
+
+Which leaves the question of who writes those standards. There was real appetite in the room for Europe to lead on that, and it is worth taking seriously while the standards are still being written.
+
+Later the same day I presented our [dark-field X-ray microscopy work](/publication/2026-05-20-dfxm-high-nickel-cathodes/) with Dominic Spencer-Jolly on the main stage, and Asif Ali presented a poster on diffusion models for electrode microstructures.

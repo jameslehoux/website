@@ -12,7 +12,6 @@ author:
 - Tiina Roose
 date: '2023-11-27'
 slug: xct-xylella-resistance
-image: ../featured.jpg
 css-class: publication-page
 categories:
   - X-ray tomography (XCT)
@@ -24,7 +23,6 @@ journal:
   url: "https://doi.org/10.1111/ppa.13835"
   status: Published
 description: 'An analysis of high-resolution synchrotron X-ray CT images to investigate how xylem structure influences cultivar susceptibility to *Xylella fastidiosa* in citrus and olive plants.'
-subtitle: 'Using synchrotron X-ray computed tomography, this study compares the vasculature of susceptible and resistant citrus and olive cultivars to identify structural traits, such as vessel count and connectivity, that contribute to different physiological resistance mechanisms against *Xylella fastidiosa*.'
 links:
 - icon: file-richtext-fill
   name: Publication

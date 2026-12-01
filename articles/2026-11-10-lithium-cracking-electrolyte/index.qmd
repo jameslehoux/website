@@ -1,0 +1,25 @@
+---
+title: "Watching lithium crack a solid electrolyte"
+author:
+- name: <b>James Le Houx</b>
+  orcid: 0000-0002-1576-0673
+date: '2026-11-10'
+css-class: publication-page
+categories:
+  - Solid-state batteries
+  - Operando analysis
+description: 'Tomography and diffraction on the same operating solid-state cell, at the same time. New paper in Small with PSI.'
+image: /publication/2026-10-15-correlative-operando-assb/figure.jpg
+links:
+- icon: file-richtext-fill
+  name: Paper
+  url: /publication/2026-10-15-correlative-operando-assb/
+---
+
+Tomography and diffraction on the same operating solid-state cell, at the same time, watching lithium crack the electrolyte. [New paper out in *Small*](/publication/2026-10-15-correlative-operando-assb/) with Mario El Kazzi's group at the Paul Scherrer Institut, led by Linfeng Xu.
+
+![](/publication/2026-10-15-correlative-operando-assb/figure.jpg){fig-alt="Figure from the paper" .lightbox}
+
+The measurements were done at DIAD, Diamond Light Source. As lithium plates, a crack opens in the Li6PS5Cl separator and lithium pushes into it. Some of the damage heals during stripping, but at higher currents it ends in a short.
+
+Next year Mizanur Rahman and I go back to DIAD to run this autonomously, with the beamline deciding where to look next.

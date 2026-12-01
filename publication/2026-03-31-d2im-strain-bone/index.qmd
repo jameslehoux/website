@@ -1,14 +1,14 @@
 ---
 title: "Evaluation of direct strain field prediction in bone with data-driven image mechanics (D2IM-Strain)"
 author:
-- Jon Valijonov
+- name: <b>Jon Valijonov</b>
 - Peter Soar
 - name: <b>James Le Houx</b>
   orcid: 0000-0002-1576-0673
 - Gianluca Tozzi
 date: '2026-11-15'
+image: figure.jpg
 slug: d2im-strain-bone
-image: ../featured.jpg
 css-class: publication-page
 categories:
   - Machine learning (ML)
@@ -31,6 +31,8 @@ links:
 ---
 
 ## Summary
+
+![The D2IM-Strain workflow. Measured strain from digital volume correlation of loaded and unloaded scans is used to train a network that predicts strain from the unloaded scan alone. From Valijonov et al., bioRxiv (2026), CC BY 4.0.](figure.jpg){fig-alt="Workflow diagram from bone tomograms and DVC strain fields to a CNN that predicts strain, with a sample scan, mask and training loss" .lightbox}
 
 D2IM predicts how bone deforms directly from an undeformed X-ray CT image. The original version predicted displacement, so strain had to be calculated by differentiating it, which amplifies noise.
 

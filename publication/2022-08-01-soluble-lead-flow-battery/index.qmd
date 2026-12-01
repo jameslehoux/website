@@ -9,7 +9,6 @@ author:
 - R.G.A. Wills
 date: '2022-08-01'
 slug: soluble-lead-flow-battery
-image: ../featured.jpg
 css-class: publication-page
 categories:
   - Image-based modelling
@@ -21,7 +20,6 @@ journal:
   url: "https://doi.org/10.1016/j.est.2022.104791"
   status: Published
 description: 'A novel numerical modelling framework using image-based parameters to simulate the behavior of the soluble lead flow battery with reticulated vitreous carbon electrodes.'
-subtitle: 'This study develops and validates a physics-based model for the soluble lead flow battery, using computed tomography scans of reticulated vitreous carbon to predict macro-homogeneous properties and optimize electrode design for improved performance.'
 links:
 - icon: file-richtext-fill
   name: Publication

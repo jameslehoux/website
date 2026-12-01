@@ -1,0 +1,24 @@
+---
+title: "A town hall on the 3Rs at ACS Spring 2026"
+author:
+- name: <b>James Le Houx</b>
+  orcid: 0000-0002-1576-0673
+date: '2026-03-26'
+css-class: publication-page
+categories:
+  - Facilities
+  - Operando analysis
+description: 'A cancellation in our Large-Scale Facilities symposium turned into an open discussion on reliability, representativeness and reproducibility.'
+---
+
+I co-chaired a new symposium on large-scale facilities for energy materials at ACS Spring 2026 in Atlanta, with Sandrine Lyonnard and Maha Yusuf, covering X-rays, electrons, neutrons and muons from atomic structure up to the full device.
+
+When we had an unexpected cancellation in the afternoon, we didn't let the time go to waste. We took advantage of the concentration of UK talent in the room and turned it into an open town hall.
+
+The question was a critical open challenge for the field: how do we meaningfully solve the 3Rs (reliability, representativeness and reproducibility) in operando battery characterisation?
+
+We talked about benchmark testing, standardising sample preparation, and multi-modal hierarchical characterisation. That led us to the idea of a federated beamline. By using AI to network facilities like Diamond and ISIS, could we move hypotheses across the Harwell campus in real time, rather than just physical samples?
+
+The speakers that day covered a lot of ground. Huw Parks on high-speed X-ray CT to watch for transient cracking in polycrystalline NMC811, Santosh Kumar Biradar on XPS and NEXAFS at liquid-solid interfaces, Peter Baker on positive and negative muons for ion dynamics, Maha Yusuf on correlating X-ray and neutron imaging with spatially resolved XRD, Ashok Menon on standardising on unmodified pilot-line pouch cells, Francesco Carla on X-ray reflectometry and grazing incidence diffraction, Tom Wood on neutron scattering and catalysis for ammonia synthesis, and Sarah Tolbert on TXM of SbSn anodes. In the morning Liam Bird, Isabel Antony and Dominic Spencer-Jolly covered rate testing standards, neutron imaging of electrolyte motion and ten years of the hunt to understand dendritic fracture.
+
+There was enough momentum in the room that we're planning to write it up as a Perspective, mapping out what a multi-modal, gold-standard dataset could look like using large-scale infrastructure, and how that might serve as a blueprint for wider international integration.
