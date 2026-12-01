@@ -24,3 +24,9 @@ links:
   name: Article
   url: https://doi.org/10.1149/1945-7111/ae6f4e
 ---
+
+## Summary
+
+Thick electrodes store more energy but lose capacity at high rates because ions cannot move through them fast enough. This work makes bilayer NMC111 cathodes from two particle sizes, coated one layer after the other using standard methods.
+
+An impedance-based finite element model, checked against impedance spectroscopy and rate tests, and operando synchrotron diffraction both show that putting the small particles next to the separator and the large ones next to the current collector gives a more even state of charge and better use of the capacity.

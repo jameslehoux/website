@@ -33,3 +33,9 @@ links:
   name: Article
   url: https://doi.org/10.1021/acsenergylett.6c01791
 ---
+
+## Summary
+
+Operando diffraction can now be run on standard cell formats with good time and spatial resolution, and it produces large multimodal datasets. Using machine learning on them needs open, machine-readable data, but cell designs, protocols and processing workflows all differ from group to group.
+
+This perspective sets out those problems and proposes a NeXus application definition for exchanging operando battery diffraction metadata and results, along with OperaXN for writing files that follow it.

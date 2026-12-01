@@ -23,4 +23,13 @@ links:
 - icon: file-richtext-fill
   name: Preprint
   url: https://doi.org/10.64898/2026.09.17.752482
+- icon: box-arrow-up-right
+  name: Try BoneGraph
+  url: https://bonegraph.org
 ---
+
+## Summary
+
+BoneGraph is a reasoning system for bone science. It answers questions from a curated library of full-text bone papers, cites the passages it used, and draws on a knowledge graph of causal relations between bone concepts.
+
+Its answers are checked against the retrieved literature, the knowledge graph and fracture-mechanics rules, which can veto a conclusion. It runs on open-weight models on a single device with no third-party API calls, so anything a researcher uploads stays local. A public beta is at [bonegraph.org](https://bonegraph.org).
