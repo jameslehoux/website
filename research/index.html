@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>BASE Lab - Research – ![BASE Lab](/assets/logo.png){height=50px} BASE LAB</title>
+<title>Research – BASE Lab</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -36,7 +36,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
-<link href="..//assets/logo.svg" rel="icon" type="image/svg+xml">
+<link href="..//assets/favicon.png" rel="icon" type="image/png">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
@@ -49,9 +49,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-a75afc85fb585d9fba9d0adf5201d392.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-b5273fe5e1253f38e480d12c9bd13c69.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-5b03fc37faa772083f8e0bb7726ad7c4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-b5273fe5e1253f38e480d12c9bd13c69.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-b427abde251d8e648e4ace21508a6100.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-972a9d6b9e4fd36788d051ca2d166ca9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-b427abde251d8e648e4ace21508a6100.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../site_libs/quarto-contrib/fontawesome6-1.2.0/all.min.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/fontawesome6-1.2.0/latex-fontsize.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/academicons-1.9.2/all.css" rel="stylesheet">
@@ -88,6 +88,16 @@ ul.task-list li input[type="checkbox"] {
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;400;500;700&amp;family=Raleway:wght@200;400;500;700&amp;display=swap" rel="stylesheet">
 
 
+<meta property="og:title" content="Research">
+<meta property="og:description" content="Beamlines for Autonomous Science and Engineering. Autonomous experiments at Diamond Light Source and ISIS, mostly on batteries.">
+<meta property="og:image" content="https://jameslehoux.com/assets/xrf_map.jpg">
+<meta property="og:site_name" content="BASE Lab">
+<meta property="og:image:height" content="800">
+<meta property="og:image:width" content="799">
+<meta name="twitter:title" content="Research">
+<meta name="twitter:description" content="Beamlines for Autonomous Science and Engineering. Autonomous experiments at Diamond Light Source and ISIS, mostly on batteries.">
+<meta name="twitter:image" content="https://jameslehoux.com/assets/xrf_map.jpg">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 
 <body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
@@ -267,8 +277,12 @@ ul.task-list li input[type="checkbox"] {
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
+    <a href="../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../assets/logo.png" alt="BASE Lab logo" class="navbar-logo light-content">
+    <img src="../assets/logo.png" alt="BASE Lab logo" class="navbar-logo dark-content">
+    </a>
     <a class="navbar-brand" href="../index.html">
-    <span class="navbar-title"><img src="../assets/logo.png" height="50" alt="BASE Lab"> BASE LAB</span>
+    <span class="navbar-title">BASE LAB</span>
     </a>
   </div>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
@@ -359,7 +373,7 @@ ul.task-list li input[type="checkbox"] {
 <ul>
 <li><strong>Super-resolution.</strong> Generative models (<a href="https://github.com/BASE-Laboratory/OpenLSR-X">OpenLSR-X</a>) that ease the usual trade-off between resolution and field of view in X-ray tomography, with an uncertainty estimate.</li>
 <li><strong>Data fusion.</strong> Combining XCT with XRD-CT or SEM-EDS into single 3D maps of structure and chemistry (<a href="https://github.com/BASE-Laboratory/X-FUSE">X-FUSE</a>).</li>
-<li><strong>Image-based simulation.</strong> <a href="https://github.com/BASE-Laboratory/OpenImpala">OpenImpala</a>, a parallel solver for transport properties computed directly from 3D images, about 100 times faster than commercial solvers.</li>
+<li><strong>Image-based simulation.</strong> <a href="https://github.com/BASE-Laboratory/OpenImpala">OpenImpala</a>, a parallel solver for transport properties computed directly from 3D images, about 100 times faster than commercial solvers. The <a href="https://base-laboratory.github.io/OpenImpala-Hub/">OpenImpala Hub</a> runs it in the browser on example synchrotron scans or your own data.</li>
 <li><strong>Data-driven mechanics.</strong> D2IM-Strain, with the Tozzi group at Greenwich, which predicts strain fields in bone from a single undeformed CT scan.</li>
 <li><strong>Generative microstructures.</strong> Conditional 3D diffusion models (<a href="https://github.com/BASE-Laboratory/PorousDiff">PorousDiff</a>) for synthetic battery electrode microstructures.</li>
 </ul>
@@ -394,36 +408,41 @@ ul.task-list li input[type="checkbox"] {
 <td style="text-align: left;">Parallel solver for diffusive transport and tortuosity in 3D images (AMReX, HYPRE). <a href="../publication/2021-07-01-openimpala-solver/"><em>SoftwareX</em>, 2021</a></td>
 </tr>
 <tr class="odd">
+<td style="text-align: left;"><a href="https://github.com/BASE-Laboratory/OpenImpala-Hub"><strong>OpenImpala Hub</strong></a></td>
+<td style="text-align: left;">Service</td>
+<td style="text-align: left;">Browser workbench that ties OpenImpala, PorousDiff and the SMS mechanics solver together. Generate or upload a 3D microstructure, compute tortuosity, diffusivity and stress, and export PyBaMM/BPX parameters. <a href="https://base-laboratory.github.io/OpenImpala-Hub/">Try it in the browser</a>.</td>
+</tr>
+<tr class="even">
 <td style="text-align: left;"><a href="https://github.com/BASE-Laboratory/PorousDiff"><strong>PorousDiff</strong></a></td>
 <td style="text-align: left;">Tool</td>
 <td style="text-align: left;">Conditional 3D diffusion models for battery electrode microstructures.</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><a href="https://github.com/BASE-Laboratory/X-FUSE"><strong>X-FUSE</strong></a></td>
 <td style="text-align: left;">Tool</td>
 <td style="text-align: left;">Correlative fusion of XCT with XRD-CT or SEM-EDS, with uncertainty bounds on phase maps.</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><a href="https://github.com/BASE-Laboratory/OpenLSR-X"><strong>OpenLSR-X</strong></a></td>
 <td style="text-align: left;">Tool</td>
 <td style="text-align: left;">Super-resolution for synchrotron XCT, with an uncertainty estimate.</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><a href="https://github.com/BASE-Laboratory/BraggTrack"><strong>BraggTrack</strong></a></td>
 <td style="text-align: left;">Tool</td>
 <td style="text-align: left;">Segmentation and tracking of Bragg reflections in 4D operando diffraction.</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><a href="https://github.com/BASE-Laboratory/MultimodalBenchmark"><strong>MultimodalBenchmark</strong></a></td>
 <td style="text-align: left;">Data</td>
 <td style="text-align: left;">Code for our multimodal synchrotron benchmark. <a href="../publication/2025-02-24-multimodal-synchrotron-ml/"><em>Sci. Data</em>, 2025</a></td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td style="text-align: left;"><a href="https://github.com/BASE-Laboratory/OperandoCellLibrary"><strong>OperandoCellLibrary</strong></a></td>
 <td style="text-align: left;">Resource</td>
 <td style="text-align: left;">Registry of operando sample environments for battery experiments.</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td style="text-align: left;"><a href="https://zenodo.org/records/5574514"><strong>LiionDB</strong></a></td>
 <td style="text-align: left;">Data</td>
 <td style="text-align: left;">Parameter database for physics-based Li-ion battery models. <a href="../publication/2022-05-30-liiondb-dfn-model/"><em>Progress in Energy</em>, 2022</a></td>

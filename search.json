@@ -25,7 +25,7 @@
     "href": "research/index.html#computational-imaging-and-machine-learning",
     "title": "Research",
     "section": "Computational imaging and machine learning",
-    "text": "Computational imaging and machine learning\n\nSuper-resolution. Generative models (OpenLSR-X) that ease the usual trade-off between resolution and field of view in X-ray tomography, with an uncertainty estimate.\nData fusion. Combining XCT with XRD-CT or SEM-EDS into single 3D maps of structure and chemistry (X-FUSE).\nImage-based simulation. OpenImpala, a parallel solver for transport properties computed directly from 3D images, about 100 times faster than commercial solvers.\nData-driven mechanics. D2IM-Strain, with the Tozzi group at Greenwich, which predicts strain fields in bone from a single undeformed CT scan.\nGenerative microstructures. Conditional 3D diffusion models (PorousDiff) for synthetic battery electrode microstructures.\n\nKey papers: Multimodal synchrotron data for ML (Scientific Data, 2025) · D2IM-Strain (J. Mech. Behav. Biomed. Mater., 2026) · OpenImpala (SoftwareX, 2021)"
+    "text": "Computational imaging and machine learning\n\nSuper-resolution. Generative models (OpenLSR-X) that ease the usual trade-off between resolution and field of view in X-ray tomography, with an uncertainty estimate.\nData fusion. Combining XCT with XRD-CT or SEM-EDS into single 3D maps of structure and chemistry (X-FUSE).\nImage-based simulation. OpenImpala, a parallel solver for transport properties computed directly from 3D images, about 100 times faster than commercial solvers. The OpenImpala Hub runs it in the browser on example synchrotron scans or your own data.\nData-driven mechanics. D2IM-Strain, with the Tozzi group at Greenwich, which predicts strain fields in bone from a single undeformed CT scan.\nGenerative microstructures. Conditional 3D diffusion models (PorousDiff) for synthetic battery electrode microstructures.\n\nKey papers: Multimodal synchrotron data for ML (Scientific Data, 2025) · D2IM-Strain (J. Mech. Behav. Biomed. Mater., 2026) · OpenImpala (SoftwareX, 2021)"
   },
   {
     "objectID": "research/index.html#quantum-methods-for-imaging",
@@ -39,7 +39,7 @@
     "href": "research/index.html#software-and-data",
     "title": "Research",
     "section": "Software and data",
-    "text": "Software and data\nOur code is open source and lives in the BASE-Laboratory GitHub organisation. The tools share a common data layer and pass calibrated volumes to each other as OME-Zarr.\n\n\n\nRepository\nRole\nDescription\n\n\n\n\nbasecoat\nCore\nCalibrated volume containers, I/O for OME-Zarr, HDF5 and TIFF, 3D transforms and artefact filters.\n\n\nOpenImpala\nSolver\nParallel solver for diffusive transport and tortuosity in 3D images (AMReX, HYPRE). SoftwareX, 2021\n\n\nPorousDiff\nTool\nConditional 3D diffusion models for battery electrode microstructures.\n\n\nX-FUSE\nTool\nCorrelative fusion of XCT with XRD-CT or SEM-EDS, with uncertainty bounds on phase maps.\n\n\nOpenLSR-X\nTool\nSuper-resolution for synchrotron XCT, with an uncertainty estimate.\n\n\nBraggTrack\nTool\nSegmentation and tracking of Bragg reflections in 4D operando diffraction.\n\n\nMultimodalBenchmark\nData\nCode for our multimodal synchrotron benchmark. Sci. Data, 2025\n\n\nOperandoCellLibrary\nResource\nRegistry of operando sample environments for battery experiments.\n\n\nLiionDB\nData\nParameter database for physics-based Li-ion battery models. Progress in Energy, 2022"
+    "text": "Software and data\nOur code is open source and lives in the BASE-Laboratory GitHub organisation. The tools share a common data layer and pass calibrated volumes to each other as OME-Zarr.\n\n\n\nRepository\nRole\nDescription\n\n\n\n\nbasecoat\nCore\nCalibrated volume containers, I/O for OME-Zarr, HDF5 and TIFF, 3D transforms and artefact filters.\n\n\nOpenImpala\nSolver\nParallel solver for diffusive transport and tortuosity in 3D images (AMReX, HYPRE). SoftwareX, 2021\n\n\nOpenImpala Hub\nService\nBrowser workbench that ties OpenImpala, PorousDiff and the SMS mechanics solver together. Generate or upload a 3D microstructure, compute tortuosity, diffusivity and stress, and export PyBaMM/BPX parameters. Try it in the browser.\n\n\nPorousDiff\nTool\nConditional 3D diffusion models for battery electrode microstructures.\n\n\nX-FUSE\nTool\nCorrelative fusion of XCT with XRD-CT or SEM-EDS, with uncertainty bounds on phase maps.\n\n\nOpenLSR-X\nTool\nSuper-resolution for synchrotron XCT, with an uncertainty estimate.\n\n\nBraggTrack\nTool\nSegmentation and tracking of Bragg reflections in 4D operando diffraction.\n\n\nMultimodalBenchmark\nData\nCode for our multimodal synchrotron benchmark. Sci. Data, 2025\n\n\nOperandoCellLibrary\nResource\nRegistry of operando sample environments for battery experiments.\n\n\nLiionDB\nData\nParameter database for physics-based Li-ion battery models. Progress in Energy, 2022"
   },
   {
     "objectID": "publication/2025-02-24-multimodal-synchrotron-ml/index.html",
@@ -60,7 +60,14 @@
     "href": "publication/2025-12-29-autonomous-battery-operando/index.html",
     "title": "Autonomous battery research: Principles of heuristic operando experimentation",
     "section": "",
-    "text": "Back to top"
+    "text": "Operando battery experiments usually run on fixed schedules, so they tend to miss rare, fast events like dendrite initiation. Using the operando toolkit at the Rutherford Appleton Laboratory as a case study, this paper looks at why, in terms of reliability, representativeness and reproducibility.\nIt proposes heuristic operando experiments, where an AI pilot uses physics-based digital twins to predict where and when failure will start and steers the instrument there, rather than reacting to what it has already seen. It also proposes an entropy-based measure of how much is learned per photon, neutron or muon, so that measurements are made at the moments that matter, with less beam damage and less redundant data."
+  },
+  {
+    "objectID": "publication/2025-12-29-autonomous-battery-operando/index.html#summary",
+    "href": "publication/2025-12-29-autonomous-battery-operando/index.html#summary",
+    "title": "Autonomous battery research: Principles of heuristic operando experimentation",
+    "section": "",
+    "text": "Operando battery experiments usually run on fixed schedules, so they tend to miss rare, fast events like dendrite initiation. Using the operando toolkit at the Rutherford Appleton Laboratory as a case study, this paper looks at why, in terms of reliability, representativeness and reproducibility.\nIt proposes heuristic operando experiments, where an AI pilot uses physics-based digital twins to predict where and when failure will start and steers the instrument there, rather than reacting to what it has already seen. It also proposes an entropy-based measure of how much is learned per photon, neutron or muon, so that measurements are made at the moments that matter, with less beam damage and less redundant data."
   },
   {
     "objectID": "publication/2020-05-01-porous-li-ion-electrode-review/index.html",
@@ -116,14 +123,28 @@
     "href": "publication/2026-05-20-dfxm-high-nickel-cathodes/index.html",
     "title": "The topographic origin of chemomechanical failure in high-nickel cathodes revealed by operando dark-field X-ray microscopy",
     "section": "",
-    "text": "Back to top"
+    "text": "High-nickel cathodes like NMC811 change volume unevenly as they charge, and the strain this causes limits their life. Here operando dark-field X-ray microscopy is used on a battery material for the first time, imaging strain and defects inside a single NMC811 primary particle while it cycles.\nA dislocation wall formed at a groove that was already on the particle surface. The local stress there reached about 100 MPa, above the yield strength, while the rest of the particle stayed elastic. Failure started from the surface topography rather than at random, which points to smooth, flaw-free particle surfaces as a design target alongside chemical stability."
+  },
+  {
+    "objectID": "publication/2026-05-20-dfxm-high-nickel-cathodes/index.html#summary",
+    "href": "publication/2026-05-20-dfxm-high-nickel-cathodes/index.html#summary",
+    "title": "The topographic origin of chemomechanical failure in high-nickel cathodes revealed by operando dark-field X-ray microscopy",
+    "section": "",
+    "text": "High-nickel cathodes like NMC811 change volume unevenly as they charge, and the strain this causes limits their life. Here operando dark-field X-ray microscopy is used on a battery material for the first time, imaging strain and defects inside a single NMC811 primary particle while it cycles.\nA dislocation wall formed at a groove that was already on the particle surface. The local stress there reached about 100 MPa, above the yield strength, while the rest of the particle stayed elastic. Failure started from the surface topography rather than at random, which points to smooth, flaw-free particle surfaces as a design target alongside chemical stability."
   },
   {
     "objectID": "publication/2026-08-15-operando-diffraction-standards/index.html",
     "href": "publication/2026-08-15-operando-diffraction-standards/index.html",
     "title": "Standardizing Operando Diffraction Studies for Battery Systems",
     "section": "",
-    "text": "Back to top"
+    "text": "Operando diffraction can now be run on standard cell formats with good time and spatial resolution, and it produces large multimodal datasets. Using machine learning on them needs open, machine-readable data, but cell designs, protocols and processing workflows all differ from group to group.\nThis perspective sets out those problems and proposes a NeXus application definition for exchanging operando battery diffraction metadata and results, along with OperaXN for writing files that follow it."
+  },
+  {
+    "objectID": "publication/2026-08-15-operando-diffraction-standards/index.html#summary",
+    "href": "publication/2026-08-15-operando-diffraction-standards/index.html#summary",
+    "title": "Standardizing Operando Diffraction Studies for Battery Systems",
+    "section": "",
+    "text": "Operando diffraction can now be run on standard cell formats with good time and spatial resolution, and it produces large multimodal datasets. Using machine learning on them needs open, machine-readable data, but cell designs, protocols and processing workflows all differ from group to group.\nThis perspective sets out those problems and proposes a NeXus application definition for exchanging operando battery diffraction metadata and results, along with OperaXN for writing files that follow it."
   },
   {
     "objectID": "publication/2020-01-01-tomography-resolution-microstructure/index.html",
@@ -144,14 +165,28 @@
     "href": "publication/2026-10-15-correlative-operando-assb/index.html",
     "title": "Correlative Operando X-Ray Imaging and Diffraction Revealing Mechanical Failure Pathways in Lithium Metal Sulfide-Based All-Solid-State Batteries",
     "section": "",
-    "text": "Back to top"
+    "text": "Sulfide solid electrolytes with lithium metal anodes are a promising route to safer, higher-energy batteries, but they tend to fail mechanically. This study follows NMC811 | Li6PS5Cl | Li cells with operando X-ray tomography and diffraction at the same time, while monitoring stack pressure.\nThe cathode particles change volume by about 6% and recover it, lithiation varies with depth through the cathode, and strain at the cathode interface partly relaxes, which is linked to the electrolyte decomposing. On the lithium side, plating at 0.45 mA cm⁻² to 4.17 mAh cm⁻² cracks the electrolyte, lithium fills the cracks and contact is gradually lost, leading to short circuit at higher currents. Some of the damage partly recovers on stripping."
+  },
+  {
+    "objectID": "publication/2026-10-15-correlative-operando-assb/index.html#summary",
+    "href": "publication/2026-10-15-correlative-operando-assb/index.html#summary",
+    "title": "Correlative Operando X-Ray Imaging and Diffraction Revealing Mechanical Failure Pathways in Lithium Metal Sulfide-Based All-Solid-State Batteries",
+    "section": "",
+    "text": "Sulfide solid electrolytes with lithium metal anodes are a promising route to safer, higher-energy batteries, but they tend to fail mechanically. This study follows NMC811 | Li6PS5Cl | Li cells with operando X-ray tomography and diffraction at the same time, while monitoring stack pressure.\nThe cathode particles change volume by about 6% and recover it, lithiation varies with depth through the cathode, and strain at the cathode interface partly relaxes, which is linked to the electrolyte decomposing. On the lithium side, plating at 0.45 mA cm⁻² to 4.17 mAh cm⁻² cracks the electrolyte, lithium fills the cracks and contact is gradually lost, leading to short circuit at higher currents. Some of the damage partly recovers on stripping."
   },
   {
     "objectID": "publication/2026-05-04-quantum-kernel-bone/index.html",
     "href": "publication/2026-05-04-quantum-kernel-bone/index.html",
     "title": "Quantum kernel support vector machines for trabecular bone classification: comparing feature reduction strategies on synthetic micro-CT data",
     "section": "",
-    "text": "Back to top"
+    "text": "Quantum kernel methods could help with classification in high-dimensional feature spaces, but how the input features are prepared makes a large difference. This study generated 500 synthetic trabecular bone volumes with controlled bone volume fraction, trabecular thickness, number and spacing, extracted texture features from the slices, and compared feature reduction methods ahead of a quantum kernel support vector machine.\nUMAP was the only reduction method where the quantum kernel stayed competitive with the classical baseline. An apparent quantum advantage under repeated cross-validation (+0.032 accuracy) reversed to −0.030 when tested on ten fully independent datasets, so it was most likely inflated by fold dependence."
+  },
+  {
+    "objectID": "publication/2026-05-04-quantum-kernel-bone/index.html#summary",
+    "href": "publication/2026-05-04-quantum-kernel-bone/index.html#summary",
+    "title": "Quantum kernel support vector machines for trabecular bone classification: comparing feature reduction strategies on synthetic micro-CT data",
+    "section": "",
+    "text": "Quantum kernel methods could help with classification in high-dimensional feature spaces, but how the input features are prepared makes a large difference. This study generated 500 synthetic trabecular bone volumes with controlled bone volume fraction, trabecular thickness, number and spacing, extracted texture features from the slices, and compared feature reduction methods ahead of a quantum kernel support vector machine.\nUMAP was the only reduction method where the quantum kernel stayed competitive with the classical baseline. An apparent quantum advantage under repeated cross-validation (+0.032 accuracy) reversed to −0.030 when tested on ten fully independent datasets, so it was most likely inflated by fold dependence."
   },
   {
     "objectID": "publication/2021-05-01-xray-tomography-li-ion-review/index.html",
@@ -172,14 +207,14 @@
     "href": "accessibility.html",
     "title": "Accessibility Commitment",
     "section": "",
-    "text": "Return to the home page, explore my publications, or learn more about me."
+    "text": "Return to the home page, see our publications, or read about James."
   },
   {
     "objectID": "accessibility.html#feedback",
     "href": "accessibility.html#feedback",
     "title": "Accessibility Commitment",
     "section": "Feedback",
-    "text": "Feedback\nI am committed to making my website and research materials accessible to everyone. I welcome your feedback on the accessibility of this site—please let me know if you encounter any barriers by using my contact page. I will do my best to respond promptly and address the issue.\nThank you for visiting and for taking the time to read this page."
+    "text": "Feedback\nWe want this site and our research materials to be accessible to everyone. If you hit a barrier, please tell us through the contact page and we will fix it.\nThank you for visiting and for taking the time to read this page."
   },
   {
     "objectID": "accessibility.html#accessibility-practices",
@@ -193,7 +228,7 @@
     "href": "accessibility.html#continuous-improvement",
     "title": "Accessibility Commitment",
     "section": "Continuous Improvement",
-    "text": "Continuous Improvement\nAs a research scientist, not a professional web developer, I am continuously learning how to implement better accessibility practices in the content I create.\nMy plan is to regularly audit this site for accessibility issues and learn how to remedy them as best I can. I will be using standard evaluation tools to guide this process:\n\nWAVE Web Accessibility Evaluation Tool\n\nI will document significant accessibility issues and any corrective actions in the public GitHub repository for this site."
+    "text": "Continuous Improvement\nWe are researchers rather than web developers, so we audit the site regularly and fix what we find, using standard tools:\n\nWAVE Web Accessibility Evaluation Tool\n\nSignificant issues and fixes are recorded in the public GitHub repository for this site."
   },
   {
     "objectID": "articles/index.html",
@@ -298,14 +333,14 @@
     "href": "people/index.html",
     "title": "People",
     "section": "",
-    "text": "Senior Lecturer, University of Greenwich · Faraday Institution / STFC Emerging Leader Fellow\nJames set up the BASE Lab in 2025. The group works on autonomous experiments at Diamond and ISIS, combining synchrotron and neutron measurements with machine learning and simulation. Before Greenwich he was a beamline scientist at Diamond, and before that a design engineer at Xtrac working on LMP1 gearboxes. He did his PhD at the University of Southampton and is a Chartered Engineer.\nHe co-leads the UK Battery Imaging BAG at Diamond, sits on the ISIS Science Council and advises GO-Science and DSIT on AI-readiness of UK materials data.\n ·  ·  ·"
+    "text": "Senior Lecturer, University of Greenwich · Faraday Institution / STFC Emerging Leader Fellow\nJames set up the BASE Lab in 2025. The group works on autonomous experiments at Diamond and ISIS, combining synchrotron and neutron measurements with machine learning and simulation. Before Greenwich he was a beamline scientist at Diamond, and before that a design engineer at Xtrac working on LMP1 gearboxes. He did his PhD at the University of Southampton and is a Chartered Engineer.\nHe co-leads the UK Battery Imaging BAG at Diamond, sits on the ISIS Science Council and advises GO-Science and DSIT on AI-readiness of UK materials data.\nFull biography, funding and roles ·  ·  ·  ·"
   },
   {
     "objectID": "people/index.html#principal-investigator",
     "href": "people/index.html#principal-investigator",
     "title": "People",
     "section": "",
-    "text": "Senior Lecturer, University of Greenwich · Faraday Institution / STFC Emerging Leader Fellow\nJames set up the BASE Lab in 2025. The group works on autonomous experiments at Diamond and ISIS, combining synchrotron and neutron measurements with machine learning and simulation. Before Greenwich he was a beamline scientist at Diamond, and before that a design engineer at Xtrac working on LMP1 gearboxes. He did his PhD at the University of Southampton and is a Chartered Engineer.\nHe co-leads the UK Battery Imaging BAG at Diamond, sits on the ISIS Science Council and advises GO-Science and DSIT on AI-readiness of UK materials data.\n ·  ·  ·"
+    "text": "Senior Lecturer, University of Greenwich · Faraday Institution / STFC Emerging Leader Fellow\nJames set up the BASE Lab in 2025. The group works on autonomous experiments at Diamond and ISIS, combining synchrotron and neutron measurements with machine learning and simulation. Before Greenwich he was a beamline scientist at Diamond, and before that a design engineer at Xtrac working on LMP1 gearboxes. He did his PhD at the University of Southampton and is a Chartered Engineer.\nHe co-leads the UK Battery Imaging BAG at Diamond, sits on the ISIS Science Council and advises GO-Science and DSIT on AI-readiness of UK materials data.\nFull biography, funding and roles ·  ·  ·  ·"
   },
   {
     "objectID": "people/index.html#phd-students",
@@ -361,14 +396,28 @@
     "href": "publication/2026-11-20-cathode-stress-dendrites/index.html",
     "title": "Cathode-Induced Stress Can Suppress Dendritic Failure in Thin Solid Electrolyte Separators",
     "section": "",
-    "text": "Back to top"
+    "text": "Most studies of dendrites in solid electrolytes use thick pellets, but practical cells will need separators thinner than 100 μm. In situ synchrotron X-ray tomography of a thin Li6PS5Cl separator shows that as the NMC cathode contracts on charge, it squeezes the separator sideways.\nDendritic cracks then run parallel to the electrodes instead of across the separator, and the cell resisted short circuit even after 3 mAh cm⁻² was passed at 3 mA cm⁻². With a zero-strain Li4Ti5O12 cathode the stress was absent and cells failed quickly. Modelling supports this, and suggests cathode volume change can be used as a design parameter."
+  },
+  {
+    "objectID": "publication/2026-11-20-cathode-stress-dendrites/index.html#summary",
+    "href": "publication/2026-11-20-cathode-stress-dendrites/index.html#summary",
+    "title": "Cathode-Induced Stress Can Suppress Dendritic Failure in Thin Solid Electrolyte Separators",
+    "section": "",
+    "text": "Most studies of dendrites in solid electrolytes use thick pellets, but practical cells will need separators thinner than 100 μm. In situ synchrotron X-ray tomography of a thin Li6PS5Cl separator shows that as the NMC cathode contracts on charge, it squeezes the separator sideways.\nDendritic cracks then run parallel to the electrodes instead of across the separator, and the cell resisted short circuit even after 3 mAh cm⁻² was passed at 3 mA cm⁻². With a zero-strain Li4Ti5O12 cathode the stress was absent and cells failed quickly. Modelling supports this, and suggests cathode volume change can be used as a design parameter."
   },
   {
     "objectID": "publication/2026-02-19-natron-fluid-inclusions-enceladus/index.html",
     "href": "publication/2026-02-19-natron-fluid-inclusions-enceladus/index.html",
     "title": "Fluid inclusions establish natron as a key astrobiological target on Enceladus",
     "section": "",
-    "text": "Back to top"
+    "text": "Natron (Na2CO3·10H2O) is predicted to form as the salty water from Enceladus’s subsurface ocean freezes. We froze an Enceladus-like Na-Cl-CO3 solution and followed it with combined synchrotron X-ray tomography and diffraction on DIAD at Diamond.\nThis is the first observation of fluid inclusions in cryogenic natron. Because the inclusions can trap and hold the original fluid, the paper argues that surface natron deposits should be a priority target for future missions looking for signs of life."
+  },
+  {
+    "objectID": "publication/2026-02-19-natron-fluid-inclusions-enceladus/index.html#summary",
+    "href": "publication/2026-02-19-natron-fluid-inclusions-enceladus/index.html#summary",
+    "title": "Fluid inclusions establish natron as a key astrobiological target on Enceladus",
+    "section": "",
+    "text": "Natron (Na2CO3·10H2O) is predicted to form as the salty water from Enceladus’s subsurface ocean freezes. We froze an Enceladus-like Na-Cl-CO3 solution and followed it with combined synchrotron X-ray tomography and diffraction on DIAD at Diamond.\nThis is the first observation of fluid inclusions in cryogenic natron. Because the inclusions can trap and hold the original fluid, the paper argues that surface natron deposits should be a priority target for future missions looking for signs of life."
   },
   {
     "objectID": "publication/2019-06-20-lto-cnt-supercapacitor/index.html",
@@ -417,14 +466,28 @@
     "href": "publication/2026-06-15-bilayer-electrodes/index.html",
     "title": "Particle Size-Graded Bilayer Electrodes for Enhanced Transport in Layered Transition Metal Oxide Cathodes",
     "section": "",
-    "text": "Back to top"
+    "text": "Thick electrodes store more energy but lose capacity at high rates because ions cannot move through them fast enough. This work makes bilayer NMC111 cathodes from two particle sizes, coated one layer after the other using standard methods.\nAn impedance-based finite element model, checked against impedance spectroscopy and rate tests, and operando synchrotron diffraction both show that putting the small particles next to the separator and the large ones next to the current collector gives a more even state of charge and better use of the capacity."
+  },
+  {
+    "objectID": "publication/2026-06-15-bilayer-electrodes/index.html#summary",
+    "href": "publication/2026-06-15-bilayer-electrodes/index.html#summary",
+    "title": "Particle Size-Graded Bilayer Electrodes for Enhanced Transport in Layered Transition Metal Oxide Cathodes",
+    "section": "",
+    "text": "Thick electrodes store more energy but lose capacity at high rates because ions cannot move through them fast enough. This work makes bilayer NMC111 cathodes from two particle sizes, coated one layer after the other using standard methods.\nAn impedance-based finite element model, checked against impedance spectroscopy and rate tests, and operando synchrotron diffraction both show that putting the small particles next to the separator and the large ones next to the current collector gives a more even state of charge and better use of the capacity."
   },
   {
     "objectID": "publication/2025-12-29-base-scale-autonomous-facilities/index.html",
     "href": "publication/2025-12-29-base-scale-autonomous-facilities/index.html",
     "title": "Benchmarking Autonomy in Scientific Experiments: A Hierarchical Taxonomy for Autonomous Large-Scale Facilities",
     "section": "",
-    "text": "Back to top"
+    "text": "Autonomy scales for self-driving labs mostly assume the people running the lab own the equipment and the samples. At a user facility the agent has to work on someone else’s experiment from the first shot, with no time to learn on the job.\nThis paper proposes the BASE Scale, six levels from 0 to 5 adapted to that setting. Level 3, the inference barrier, is where decisions move from simple scalar feedback to semantic digital twins, and where latency becomes the limiting factor. The scale is meant to give facilities and funders a common way to describe how autonomous a workflow is and what risk comes with it."
+  },
+  {
+    "objectID": "publication/2025-12-29-base-scale-autonomous-facilities/index.html#summary",
+    "href": "publication/2025-12-29-base-scale-autonomous-facilities/index.html#summary",
+    "title": "Benchmarking Autonomy in Scientific Experiments: A Hierarchical Taxonomy for Autonomous Large-Scale Facilities",
+    "section": "",
+    "text": "Autonomy scales for self-driving labs mostly assume the people running the lab own the equipment and the samples. At a user facility the agent has to work on someone else’s experiment from the first shot, with no time to learn on the job.\nThis paper proposes the BASE Scale, six levels from 0 to 5 adapted to that setting. Level 3, the inference barrier, is where decisions move from simple scalar feedback to semantic digital twins, and where latency becomes the limiting factor. The scale is meant to give facilities and funders a common way to describe how autonomous a workflow is and what risk comes with it."
   },
   {
     "objectID": "publication/2023-11-27-xct-xylella-resistance/index.html",
@@ -473,14 +536,28 @@
     "href": "publication/2026-03-31-d2im-strain-bone/index.html",
     "title": "Evaluation of direct strain field prediction in bone with data-driven image mechanics (D2IM-Strain)",
     "section": "",
-    "text": "Back to top"
+    "text": "D2IM predicts how bone deforms directly from an undeformed X-ray CT image. The original version predicted displacement, so strain had to be calculated by differentiating it, which amplifies noise.\nD2IM-Strain predicts the strain field directly. Checked against digital volume correlation, it was more accurate below 10,000 microstrain and cut false-positive high-strain predictions by 75%, which matters when the aim is to find tissue at risk of damage."
+  },
+  {
+    "objectID": "publication/2026-03-31-d2im-strain-bone/index.html#summary",
+    "href": "publication/2026-03-31-d2im-strain-bone/index.html#summary",
+    "title": "Evaluation of direct strain field prediction in bone with data-driven image mechanics (D2IM-Strain)",
+    "section": "",
+    "text": "D2IM predicts how bone deforms directly from an undeformed X-ray CT image. The original version predicted displacement, so strain had to be calculated by differentiating it, which amplifies noise.\nD2IM-Strain predicts the strain field directly. Checked against digital volume correlation, it was more accurate below 10,000 microstrain and cut false-positive high-strain predictions by 75%, which matters when the aim is to find tissue at risk of damage."
   },
   {
     "objectID": "publication/2026-09-17-bonegraph/index.html",
     "href": "publication/2026-09-17-bonegraph/index.html",
     "title": "BoneGraph: A Domain-Specialised, Self-Correcting Reasoning System for Bone Science Retrieval, Grounded Inference, and Image Mechanics",
     "section": "",
-    "text": "Back to top"
+    "text": "BoneGraph is a reasoning system for bone science. It answers questions from a curated library of full-text bone papers, cites the passages it used, and draws on a knowledge graph of causal relations between bone concepts.\nIts answers are checked against the retrieved literature, the knowledge graph and fracture-mechanics rules, which can veto a conclusion. It runs on open-weight models on a single device with no third-party API calls, so anything a researcher uploads stays local. A public beta is at bonegraph.org."
+  },
+  {
+    "objectID": "publication/2026-09-17-bonegraph/index.html#summary",
+    "href": "publication/2026-09-17-bonegraph/index.html#summary",
+    "title": "BoneGraph: A Domain-Specialised, Self-Correcting Reasoning System for Bone Science Retrieval, Grounded Inference, and Image Mechanics",
+    "section": "",
+    "text": "BoneGraph is a reasoning system for bone science. It answers questions from a curated library of full-text bone papers, cites the passages it used, and draws on a knowledge graph of causal relations between bone concepts.\nIts answers are checked against the retrieved literature, the knowledge graph and fracture-mechanics rules, which can veto a conclusion. It runs on open-weight models on a single device with no third-party API calls, so anything a researcher uploads stays local. A public beta is at bonegraph.org."
   },
   {
     "objectID": "opportunities/index.html",

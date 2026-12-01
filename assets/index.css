@@ -41,7 +41,7 @@
   box-sizing: border-box;     /* <-- Add this line to maintain alignment */
   font-size: 0.8rem;
   font-style: italic;
-  color: #6c757d;
+  color: #4A555E;
   line-height: 1.4;
 }
 
@@ -71,8 +71,10 @@
 
 /* Container for the image and border */
 .about-image {
-  width: 400px;
-  height: 400px;
+  width: min(400px, 80vw) !important;
+  height: auto !important;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
   border: 6px solid black;
   border-radius: 50% !important;
 }
@@ -135,6 +137,6 @@
     /* move image up, adjust padding */
     .about-image {
       order: 1 !important;
-      padding: 0 2em 0 2em !important;
+      padding: 0 !important;
     }
 }
