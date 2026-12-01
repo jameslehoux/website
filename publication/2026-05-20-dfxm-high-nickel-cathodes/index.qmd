@@ -28,3 +28,9 @@ links:
   name: Preprint
   url: https://doi.org/10.26434/chemrxiv.15002900/v3
 ---
+
+## Summary
+
+High-nickel cathodes like NMC811 change volume unevenly as they charge, and the strain this causes limits their life. Here operando dark-field X-ray microscopy is used on a battery material for the first time, imaging strain and defects inside a single NMC811 primary particle while it cycles.
+
+A dislocation wall formed at a groove that was already on the particle surface. The local stress there reached about 100 MPa, above the yield strength, while the rest of the particle stayed elastic. Failure started from the surface topography rather than at random, which points to smooth, flaw-free particle surfaces as a design target alongside chemical stability.

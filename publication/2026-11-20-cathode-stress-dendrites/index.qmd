@@ -32,3 +32,9 @@ links:
   name: Article
   url: https://doi.org/10.1021/acs.chemmater.6c02340
 ---
+
+## Summary
+
+Most studies of dendrites in solid electrolytes use thick pellets, but practical cells will need separators thinner than 100 μm. In situ synchrotron X-ray tomography of a thin Li6PS5Cl separator shows that as the NMC cathode contracts on charge, it squeezes the separator sideways.
+
+Dendritic cracks then run parallel to the electrodes instead of across the separator, and the cell resisted short circuit even after 3 mAh cm⁻² was passed at 3 mA cm⁻². With a zero-strain Li4Ti5O12 cathode the stress was absent and cells failed quickly. Modelling supports this, and suggests cathode volume change can be used as a design parameter.

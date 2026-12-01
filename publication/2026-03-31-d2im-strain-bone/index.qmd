@@ -21,7 +21,6 @@ journal:
   url: "https://doi.org/10.1016/j.jmbbm.2026.107731"
   status: Published
 description: 'A data-driven image mechanics approach (D2IM-Strain) that predicts strain fields directly from XCT images of bone, eliminating noise from numerical differentiation of displacement fields.'
-subtitle: 'This work proposes D2IM-Strain, an upgrade to the data-driven image mechanics framework that predicts strain fields directly from undeformed X-ray computed tomography images of bone. The direct strain prediction model significantly improved accuracy for strain magnitudes below 10000 microstrain and reduced false-positive high-strain classifications by 75%, representing a critical step toward robust data-driven volume correlation methods for hierarchical materials.'
 links:
 - icon: file-richtext-fill
   name: Article
@@ -30,3 +29,9 @@ links:
   name: Preprint
   url: https://doi.org/10.64898/2026.03.31.715417
 ---
+
+## Summary
+
+D2IM predicts how bone deforms directly from an undeformed X-ray CT image. The original version predicted displacement, so strain had to be calculated by differentiating it, which amplifies noise.
+
+D2IM-Strain predicts the strain field directly. Checked against digital volume correlation, it was more accurate below 10,000 microstrain and cut false-positive high-strain predictions by 75%, which matters when the aim is to find tissue at risk of damage.

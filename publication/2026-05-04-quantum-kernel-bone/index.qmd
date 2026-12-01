@@ -25,3 +25,9 @@ links:
   name: Preprint
   url: https://doi.org/10.64898/2026.05.04.722627
 ---
+
+## Summary
+
+Quantum kernel methods could help with classification in high-dimensional feature spaces, but how the input features are prepared makes a large difference. This study generated 500 synthetic trabecular bone volumes with controlled bone volume fraction, trabecular thickness, number and spacing, extracted texture features from the slices, and compared feature reduction methods ahead of a quantum kernel support vector machine.
+
+UMAP was the only reduction method where the quantum kernel stayed competitive with the classical baseline. An apparent quantum advantage under repeated cross-validation (+0.032 accuracy) reversed to −0.030 when tested on ten fully independent datasets, so it was most likely inflated by fold dependence.
