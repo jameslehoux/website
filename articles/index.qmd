@@ -1,6 +1,6 @@
 ---
 title: "Articles"
-pagetitle: "BASE Lab - Articles"
+pagetitle: "Articles"
 description: "Writing on science, engineering, and the future of autonomous experimentation."
 listing:
   contents:

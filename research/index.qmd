@@ -1,6 +1,6 @@
 ---
 title: "Research"
-pagetitle: "BASE Lab - Research"
+pagetitle: "Research"
 page-layout: full
 format:
   html:

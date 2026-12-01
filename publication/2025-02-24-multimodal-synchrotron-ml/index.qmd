@@ -29,7 +29,7 @@ links:
 - icon: file-richtext-fill
   name: Publication
   url: https://doi.org/10.1038/s41597-025-04605-9
-- icon: doi
+- icon: database
   name: Dataset
   url: https://doi.org/10.5281/zenodo.13329639
 ---

@@ -48,7 +48,7 @@ $secondary:                  $spc-secondary;
 $heading-color:              $spc-primary-light;
 $body-color:                 $primary-dark;
 $body-bg:                    $spc-bg-0;
-$body-secondary:             #6C757D;
+$body-secondary:             #4A555E;
 $link-color:                 $secondary;
 $link-decoration:            underline;
 $link-hover-color:           $secondary-light;
@@ -363,3 +363,10 @@ p code:not(.sourceCode), li code:not(.sourceCode), td code:not(.sourceCode) {
   }
 }
 
+
+// Navbar logo
+.navbar-brand .navbar-logo {
+  max-height: 50px;
+  height: 50px;
+  width: auto;
+}

@@ -4,14 +4,20 @@ project:
     - CNAME
 
 website:
-  title: "![BASE Lab](/assets/logo.png){height=50px} BASE LAB"
+  title: "BASE Lab"
   site-url: https://jameslehoux.com
   description: "Beamlines for Autonomous Science and Engineering. Autonomous experiments at Diamond Light Source and ISIS, mostly on batteries."
-  favicon: /assets/logo.svg
+  favicon: /assets/favicon.png
+  image: /assets/xrf_map.jpg
+  open-graph: true
+  twitter-card: true
   page-navigation: true
   back-to-top-navigation: true
 
   navbar:
+    logo: /assets/logo.png
+    logo-alt: "BASE Lab logo"
+    title: "BASE LAB"
     tools:
     - icon: github
       href: https://github.com/BASE-Laboratory

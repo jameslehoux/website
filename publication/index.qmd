@@ -1,8 +1,7 @@
 ---
 title: "Publications" 
 description: |
-  My portfolio of peer-reviewed research publications and preprints,<br>
-  with accompanying posters, presentations and/or news pieces.
+  Papers and preprints from the BASE Lab and earlier work.
 listing: 
   contents: 
     - "**/index.qmd"
@@ -12,7 +11,7 @@ listing:
   type: default
   categories: false
   sort-ui: false
-  filter-ui: false
+  filter-ui: true
   fields: [title, author, categories, date, journal.title]
   image-align: left
   # image-height: 10em
