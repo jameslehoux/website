@@ -39,7 +39,6 @@ We supervise MSc projects at Greenwich each year, usually in data science or com
 - Thursdays are group days, with group meetings, journal club and the occasional hackathon, usually at Greenwich and sometimes at RAL.
 - You'll go on beamtimes. Diamond, ISIS and ESRF cover travel for accepted experiments.
 - Code is open by default and lives in the [BASE-Laboratory GitHub organisation](https://github.com/BASE-Laboratory).
-- We have a lab manifesto, a code of conduct and an authorship policy, and every PhD student has an individual development plan. Beamline scientists who help with the work are usually co-authors.
 - You'll have access to the Greenwich HPC cluster and lab X-ray CT, and to compute at the facilities.
 
 ## How to apply
