@@ -1,6 +1,6 @@
 ---
 title: "James Le Houx"
-subtitle: "Principal Investigator · BASE Lab · Beamline Tinkerer"
+subtitle: "Senior Lecturer, University of Greenwich · Lead, BASE Lab"
 image: sidebar/avatar.jpg
 image-alt: "James Le Houx"
 about:
@@ -14,7 +14,7 @@ about:
       href: https://www.linkedin.com/in/jameslehoux/
     - icon: github
       aria-label: GitHub
-      href: https://github.com/jameslehoux
+      href: https://github.com/BASE-Laboratory
     - text: "{{< ai orcid >}}"
       href: https://orcid.org/0000-0002-1576-0673
     - text: "{{< ai google-scholar >}}"
@@ -33,9 +33,9 @@ format:
 
 ::: {#hero-heading}
 
-I lead the BASE Lab at the University of Greenwich, where we develop autonomous X-ray imaging platforms for materials science. I am a Faraday Institution / STFC Emerging Leader Fellow, based jointly at Greenwich and the Rutherford Appleton Laboratory.
+I lead the BASE Lab, a joint group between the University of Greenwich and the Rutherford Appleton Laboratory, and hold a Faraday Institution Emerging Leader Fellowship at the ISIS Neutron and Muon Source.
 
-My research combines operando synchrotron experiments with AI and high-performance simulation. The current focus is on building self-driving microscopes that use physics-based digital twins to capture stochastic failure in batteries.
+We work on autonomous experiments at Diamond and ISIS, getting the analysis fast enough to use during beamtime and then letting a model decide what to measure next. Most of the science is batteries, using X-ray tomography, diffraction and dark-field X-ray microscopy. Before research I designed LMP1 gearboxes at Xtrac.
 
 :::
 
@@ -43,15 +43,17 @@ My research combines operando synchrotron experiments with AI and high-performan
 
 **Senior Lecturer & BASE Lab Lead** · University of Greenwich · 2025--present
 
-**Emerging Leader Fellow** (£407k) · RAL / Faraday Institution · 2024--2027
+**Emerging Leader Fellow** · ISIS Neutron and Muon Source / Faraday Institution · 2024--2027
 
-**Visiting Scientist** · Diamond Light Source / University of Southampton · 2024--present
+**Visiting Scientist** · Diamond Light Source · 2024--present
+
+**Visiting Fellow** · University of Southampton · 2023--present
 
 **Beamline Scientist** · Diamond Light Source / NXCT · 2023--2024
 
-**Postdoctoral Researcher** · Diamond Light Source / Imperial College · 2021--2023
+**Postdoctoral Researcher** · Diamond Light Source / Imperial College London · 2021--2023
 
-**Postdoctoral Researcher, Ada Lovelace Centre** · Diamond Light Source · 2021--2022
+**Founder & Director** · Le Houx Ltd. (energy storage consultancy) · 2017--2022
 
 **Design Engineer** · Xtrac Ltd. (LMP1 motorsport) · 2014--2016
 
@@ -65,28 +67,33 @@ My research combines operando synchrotron experiments with AI and high-performan
 
 ## Facility Access
 
-Principal Investigator on 9 experiments (~£1.7M in-kind value) at Diamond, ISIS, and Sirius, including the UK Battery Imaging BAG. Co-Investigator on 22 further experiments.
+PI or Co-I on more than 30 experiments at Diamond, ISIS, ESRF, ILL, PSI and Sirius, over £1.7M in-kind as PI. Co-lead of the UK Battery Imaging block allocation (BAG) at Diamond I13-2.
 
-Invited to commission flagship instruments internationally: first external user of the MOGNO beamline (Sirius, Brazil), second external user of the dark-field X-ray microscope (ID03, ESRF), and second external user of the high-resolution neutron imaging beamline (PorTo, ILL).
+First external user of the MOGNO beamline (Sirius, Brazil), and second external user of the dark-field X-ray microscope at ESRF ID03 and the PorTo neutron imaging beamline at ILL.
 
 ## Funding
 
-- Faraday Institution / STFC Emerging Leader Fellowship — £407k (2024--2027)
-- STFC Ada Lovelace Centre Grant (CANVAS-nxTOMO) — £147k (2021--2022)
-- Faraday Undergraduate Summer Experience (FUSE) — PI (2025)
+- Faraday Institution / STFC Emerging Leader Fellowship, £407k (2024--2027)
+- STFC Ada Lovelace Centre, live analysis pipeline at DIAD, £147k (2021--2022)
+- Faraday Institution, ML surrogates for battery manufacturing with UKBIC, £140k (2026)
+- Battery Degradation Atlas PhD studentship, £120k (2026)
+- STFC Daresbury, image-based modelling, £100k (2025--2027)
+- Two Isambard-AI compute allocations
+- Faraday Undergraduate Summer Experience (FUSE) (2025)
 
 ## Strategy & Policy
 
-- Lead author, **Faraday Focus** ten-year research strategy for UK National Facilities (Diamond, ISIS, CLF)
-- Lead, STFC / Faraday / Google taskforce on emerging AI research capabilities
-- Advisor to **DSIT** on AI data standards for materials science
-- Selected by **Stanford / SLAC** as one of 30 UK leaders for US-UK energy storage initiative
-- Member, **ISIS Science Council**, advising on science direction for the £100M spallation source
-- Invited reviewer for **€7.5M ERC Synergy Grant**
+- Member, **ISIS Science Council**
+- Member, **STFC AI Working Group**
+- Adviser to **GO-Science** and **DSIT** on AI-readiness of UK materials data
+- Lead author, **Faraday Focus** ten-year research strategy for UK national facilities
+- Lead, STFC / Faraday / Google taskforce on AI research capabilities
+- Selected by **Stanford / SLAC** for the US--UK energy storage research agenda
+- Invited reviewer, **€7.5M ERC Synergy Grant**
 - Secretary, Diamond Light Source Imaging Peer Review Panel (2021--2024)
-- Committee Member, Faraday Institution ECR group; Scientific Programme Board Member
 
 ## Teaching & Public Engagement
 
-- Conceived and lead the **Faraday Institution Masterclass** series — national curriculum on advanced characterisation, 1000+ attendees
+- Lead the **Faraday Institution Masterclass** series on battery characterisation, 1,000+ attendees
 - Session Chair, **ACS National Meeting**; Co-chair, **IBSIM-4i** (IoP) and **Microscience Microscopy Congress** (RMS)
+- Chaired the **Royal Institution** public lecture on AI and batteries (2026)

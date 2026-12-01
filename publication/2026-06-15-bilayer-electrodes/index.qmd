@@ -1,0 +1,26 @@
+---
+title: "Particle Size-Graded Bilayer Electrodes for Enhanced Transport in Layered Transition Metal Oxide Cathodes"
+author:
+- Hwee Jien Tan
+- name: <b>James Le Houx</b>
+  orcid: 0000-0002-1576-0673
+- Clare P. Grey
+- Michael De Volder
+date: '2026-06-15'
+slug: bilayer-electrodes
+image: ../featured.jpg
+css-class: publication-page
+categories:
+  - Li-ion batteries
+  - Electrode design
+  - X-ray diffraction (XRD)
+journal:
+  title: "Journal of The Electrochemical Society"
+  url: "https://doi.org/10.1149/1945-7111/ae6f4e"
+  status: Published
+description: 'Bilayer cathodes graded by particle size to improve transport through thick electrodes.'
+links:
+- icon: file-richtext-fill
+  name: Article
+  url: https://doi.org/10.1149/1945-7111/ae6f4e
+---

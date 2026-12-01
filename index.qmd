@@ -16,7 +16,7 @@ about:
       href: https://www.linkedin.com/in/jameslehoux/
     - icon: github
       aria-label: GitHub
-      href: https://github.com/jameslehoux
+      href: https://github.com/BASE-Laboratory
     - text: "{{< ai orcid >}}"
       href: https://orcid.org/0000-0002-1576-0673
     - text: "{{< ai google-scholar >}}"
@@ -47,7 +47,7 @@ resources:
 
 ::: {#hero-heading}
 
-We build the software infrastructure to hardwire UK Exascale computing directly to beamlines. We replace deterministic testing schedules with autonomous, AI-driven control loops that navigate the search space of material degradation in real-time.
+We work on autonomous experiments at the UK's national facilities, mainly Diamond Light Source and ISIS. That means getting analysis fast enough to use during beamtime, and then letting a model decide what to measure next. Most of our work is on batteries, but the methods carry over to other materials.
 
 [X-ray fluorescence map of a Zn-ion battery cathode (V K-edge in red, Zn K-edge in blue), 100 nm pixel size.]{.image-caption}
 
@@ -58,13 +58,25 @@ A joint research group between the [University of Greenwich](https://www.gre.ac.
 
 ## News
 
-**Apr 2026** — [PhD position open](/opportunities/#phd-sdm): *The Self-Driving Microscope*. Applications close 17 April.
+**Nov 2026** — Calum Green passed his PhD viva.
 
-**Mar 2026** — Jon Valijonov's first preprint: [D2IM-Strain](/publication/2026-03-31-d2im-strain-bone/) on direct strain field prediction in bone.
+**Nov 2026** — Jon Valijonov's first paper, [D2IM-Strain](/publication/2026-03-31-d2im-strain-bone/), published in the *Journal of the Mechanical Behavior of Biomedical Materials*.
 
-**Feb 2026** — [Fluid inclusions in natron](/publication/2026-02-19-natron-fluid-inclusions-enceladus/) submitted to Nature Portfolio — first observation of fluid inclusions in a mineral predicted on Enceladus.
+**Nov 2026** — [Cathode-induced stress can suppress dendritic failure](/publication/2026-11-20-cathode-stress-dendrites/) in thin solid electrolytes, with Dom Spencer-Jolly and Peter Bruce, published in *Chemistry of Materials*.
 
-**Jan 2026** — Two arXiv preprints: the [BASE Scale](/publication/2025-12-29-base-scale-autonomous-facilities/) taxonomy for autonomous facilities and [Heuristic Operando Experimentation](/publication/2025-12-29-autonomous-battery-operando/).
+**Nov 2026** — New Faraday Institution project with UKBIC on machine-learning surrogates for battery slurry mixing.
+
+**Oct 2026** — [Correlative operando imaging and diffraction](/publication/2026-10-15-correlative-operando-assb/) of lithium cracking a solid electrolyte, with Mario El Kazzi's group at PSI, published in *Small*.
+
+**Oct 2026** — Mizanur Rahman joins the lab as a PhD student on the self-driving microscope project.
+
+**Oct 2026** — [Fluid inclusions in natron](/publication/2026-02-19-natron-fluid-inclusions-enceladus/), a possible target for finding signs of life on Enceladus, published in *Communications Earth & Environment*.
+
+**Sep 2026** — [BoneGraph](/publication/2026-09-17-bonegraph/), a retrieval and reasoning system for bone science, on bioRxiv.
+
+**Aug 2026** — [NeXus definitions for operando battery diffraction](/publication/2026-08-15-operando-diffraction-standards/) published in *ACS Energy Letters*.
+
+**Jan 2026** — Two arXiv preprints, the [autonomy taxonomy](/publication/2025-12-29-base-scale-autonomous-facilities/) for large-scale facilities and [Heuristic Operando Experimentation](/publication/2025-12-29-autonomous-battery-operando/).
 
 **Sep 2025** — BASE Lab launched at the University of Greenwich as part of M34Impact.
 

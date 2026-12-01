@@ -32,9 +32,9 @@ University of Greenwich · Rutherford Appleton Laboratory
 <a class="link-dark me-1" href="/accessibility.html" title="Accessibility Commitment" target="_blank" rel="noopener">{{< fa universal-access >}}</a>
 <a class="link-dark me-1" href="https://bsky.app/profile/thebeamline.bsky.social" title="Bluesky" target="_blank" rel="noopener">{{< fa brands bluesky >}}</a>
 <a class="link-dark me-1" href="https://www.linkedin.com/in/jameslehoux/" title="LinkedIn" target="_blank" rel="noopener">{{< fa brands linkedin >}}</a>
-<a class="link-dark me-1" href="https://github.com/jameslehoux" title="GitHub" target="_blank" rel="noopener">{{< fa brands github >}}</a>
+<a class="link-dark me-1" href="https://github.com/BASE-Laboratory" title="GitHub" target="_blank" rel="noopener">{{< fa brands github >}}</a>
 <a class="link-dark me-1" href="https://orcid.org/0000-0002-1576-0673" title="ORCID" target="_blank" rel="noopener">{{< ai orcid >}}</a>
-<a class="link-dark me-1" href="https://scholar.google.com/citations?user=m4oegGQAAAAJ&hl=en" title="Google Scholar" target="_blank"rel="noopener">{{< ai google-scholar >}}</a>
+<a class="link-dark me-1" href="https://scholar.google.com/citations?user=m4oegGQAAAAJ&hl=en" title="Google Scholar" target="_blank" rel="noopener">{{< ai google-scholar >}}</a>
 
 :::
 

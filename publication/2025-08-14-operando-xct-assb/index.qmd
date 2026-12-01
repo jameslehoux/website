@@ -7,9 +7,11 @@ author:
 - Vyacheslav Kachkanov
 - Jinsong Zhang
 - Robin Norbert Wullich
+- Matthias Fankhauser
+- Kaspar Löffel
 - Thomas J. Schmidt
 - Mario El Kazzi
-date: '2025-08-14'
+date: '2026-01-08'
 slug: operando-xct-assb
 image: ../featured.jpg
 css-class: publication-page
@@ -18,13 +20,16 @@ categories:
   - Operando analysis
   - Degradation
   - X-ray tomography (XCT)
-journal: 
-  title: "ChemRxiv"
-  url: "https://doi.org/10.26434/chemrxiv-2025-k4wd7"
-  status: Preprint
-description: 'An operando X-ray computed tomography study on failure mechanisms in solid-state batteries.'
+journal:
+  title: "Small"
+  url: "https://doi.org/10.1002/smll.202512284"
+  status: Published
+.
 subtitle: 'An operando XCT study investigating failure mechanisms in solid-state batteries, highlighting the role of silver nucleation layers in suppressing mechanical failure and improving battery performance.'
 links:
+- icon: file-richtext-fill
+  name: Article
+  url: https://doi.org/10.1002/smll.202512284
 - icon: file-richtext-fill
   name: Preprint
   url: https://doi.org/10.26434/chemrxiv-2025-k4wd7
