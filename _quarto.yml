@@ -5,7 +5,7 @@ project:
 
 website:
   title: "BASE Lab"
-  site-url: https://jameslehoux.com
+  site-url: https://beamline.science
   description: "Beamlines for Autonomous Science and Engineering. Autonomous experiments at Diamond Light Source and ISIS, mostly on batteries."
   favicon: /assets/favicon.png
   image: /assets/xrf_map.jpg
