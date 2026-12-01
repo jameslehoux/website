@@ -49,9 +49,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-a75afc85fb585d9fba9d0adf5201d392.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-f4fdc062ea97e6419222424873d2d5c6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-0fc9600992f3fb9321baad358ee08dde.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-f4fdc062ea97e6419222424873d2d5c6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-c40858ea5112405dc5daf630883bc076.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-eda275a106d1ee0f42303668f832d255.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-c40858ea5112405dc5daf630883bc076.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../site_libs/quarto-contrib/fontawesome6-1.2.0/all.min.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/fontawesome6-1.2.0/latex-fontsize.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/academicons-1.9.2/all.css" rel="stylesheet">
@@ -386,6 +386,11 @@ ul.task-list li input[type="checkbox"] {
 <p>A reasoning system for bone science, built by Jon Valijonov with Gianluca Tozzi and Peter Soar. It answers questions from a curated library of bone papers, cites the passages it used, and checks its conclusions against a knowledge graph and fracture-mechanics rules. It runs on open-weight models on a single device.</p>
 <p><a href="https://bonegraph.org" class="btn-site solid">Try BoneGraph</a> <a href="../publication/2026-09-17-bonegraph/" class="btn-site">Preprint</a></p>
 </section>
+<section id="operando-library" class="level3 tool-card">
+<h3 class="anchored" data-anchor-id="operando-library">Operando Library</h3>
+<p>A searchable registry of the operando battery cells and sample environments available at UK facilities, by technique, beamline, cell format and temperature or pressure control. Built by Emily Lu as a FUSE intern. Useful before writing a beamtime proposal.</p>
+<p><a href="https://operando-library.streamlit.app/" class="btn-site solid">Open the library</a> <a href="https://github.com/BASE-Laboratory/OperandoCellLibrary" class="btn-site">Code</a></p>
+</section>
 </section>
 <section id="solvers-and-tools" class="level2">
 <h2 class="anchored" data-anchor-id="solvers-and-tools">Solvers and tools</h2>
@@ -426,17 +431,22 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div>
 <div class="grid small-tools">
-<section id="porousdiff" class="level3 g-col-12 g-col-md-4 tool-card">
+<section id="porousdiff" class="level3 g-col-12 g-col-md-6 tool-card">
 <h3 class="anchored" data-anchor-id="porousdiff">PorousDiff</h3>
 <p>A conditional 3D diffusion model that acts as a virtual compression rig, generating fibrous electrode microstructures at a chosen compression ratio. Developed for aqueous Al-ion battery electrodes and trained on Isambard-AI.</p>
 <p><a href="https://github.com/BASE-Laboratory/PorousDiff" class="btn-site">Code</a></p>
 </section>
-<section id="x-fuse" class="level3 g-col-12 g-col-md-4 tool-card">
+<section id="x-fuse" class="level3 g-col-12 g-col-md-6 tool-card">
 <h3 class="anchored" data-anchor-id="x-fuse">X-FUSE</h3>
 <p>Correlative fusion of X-ray tomography with XRD-CT or SEM-EDS, giving phase maps with uncertainty bounds.</p>
 <p><a href="https://github.com/BASE-Laboratory/X-FUSE" class="btn-site">Code</a></p>
 </section>
-<section id="basecoat" class="level3 g-col-12 g-col-md-4 tool-card">
+<section id="operaxn" class="level3 g-col-12 g-col-md-6 tool-card">
+<h3 class="anchored" data-anchor-id="operaxn">OperaXN</h3>
+<p>Writes NeXus files for operando battery diffraction, combining potentiostat and diffractometer outputs into one self-describing file. Developed by Matthew Powell alongside our <a href="../publication/2026-08-15-operando-diffraction-standards/"><em>ACS Energy Letters</em> perspective</a>.</p>
+<p><a href="https://github.com/matthewarlopowell/OperaXN" class="btn-site">Code</a></p>
+</section>
+<section id="basecoat" class="level3 g-col-12 g-col-md-6 tool-card">
 <h3 class="anchored" data-anchor-id="basecoat">basecoat</h3>
 <p>The shared core: calibrated volume containers, OME-Zarr, HDF5 and TIFF input and output, 3D transforms and artefact filters.</p>
 <p><a href="https://github.com/BASE-Laboratory/basecoat" class="btn-site">Code</a></p>
@@ -447,7 +457,6 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="data-and-resources">Data and resources</h2>
 <ul>
 <li><a href="https://github.com/BASE-Laboratory/MultimodalBenchmark"><strong>MultimodalBenchmark</strong></a>. Code and data for our multimodal synchrotron benchmark, <a href="../publication/2025-02-24-multimodal-synchrotron-ml/"><em>Sci. Data</em>, 2025</a>.</li>
-<li><a href="https://github.com/BASE-Laboratory/OperandoCellLibrary"><strong>OperandoCellLibrary</strong></a>. Searchable registry of operando sample environments for battery experiments across UK facilities, built with FUSE intern Emily Lu.</li>
 <li><a href="https://zenodo.org/records/5574514"><strong>LiionDB</strong></a>. Parameter database for physics-based Li-ion battery models, <a href="../publication/2022-05-30-liiondb-dfn-model/"><em>Progress in Energy</em>, 2022</a>.</li>
 </ul>
 

@@ -1,0 +1,657 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>BASE Lab</title>
+<link>https://beamline.science/articles/</link>
+<atom:link href="https://beamline.science/articles/index.xml" rel="self" type="application/rss+xml"/>
+<description>Notes on our papers, the lab and the facilities we depend on.</description>
+<image>
+<url>https://beamline.science/assets/xrf_map.jpg</url>
+<title>BASE Lab</title>
+<link>https://beamline.science/articles/</link>
+<height>144</height>
+<width>144</width>
+</image>
+<generator>quarto-1.11.9</generator>
+<lastBuildDate>Tue, 24 Nov 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>An autonomous experiment on DIAD, and then DIAD closes</title>
+  <dc:creator>&lt;b&gt;James Le Houx&lt;/b&gt;</dc:creator>
+  <link>https://beamline.science/articles/2026-11-24-diad-autonomous-and-closure/</link>
+  <description><![CDATA[ 
+
+
+<!-- source: https://github.com/gadenbuie/garrickadenbuie-com/blob/main/_partials/title-block-link-buttons/title-block.html -->
+<!-- 
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title"> 
+-->
+<!-- <header id="title-block-header" class="quarto-title-block default page-columns"> -->
+<!-- <div class="quarto-title page-columns page-full featured-image p-4" > -->
+
+
+
+<p>In February 2027 we’ll be running one of the UK’s first autonomous, AI-driven X-ray experiments. One month later, that instrument is being shut down because of the government’s financial settlement for STFC.</p>
+<p>The experiment is on DIAD at Diamond Light Source. We’re looking at solid-state batteries, which could make EVs safer and give them much longer range, but they fail when lithium grows through cracks in the electrolyte. An AI agent will spot the lithium as it grows and decide where to measure next, switching between imaging and diffraction without us having to step in.</p>
+<p>I’ve been working on DIAD since 2022, and this experiment builds on everything we’ve done there since, starting with our <a href="../../publication/2023-07-26-effective-diffusivity-porous-media/">2023 paper on automated image analysis</a> and then the <a href="../../publication/2026-10-15-correlative-operando-assb/">correlative imaging and diffraction work</a>.</p>
+<p>A month later DIAD goes, one of seven instruments at Diamond being mothballed, with another six beamlines being merged.</p>
+<p>I worked at Diamond as a beamline scientist and I’m still at Harwell most weeks. A lot of the cost of running a facility like this is fixed, the accelerator still has to run and the buildings still need powering whatever the budget is. So when the budget is cut, it comes almost entirely out of the instruments and the people who run them, and the effect on the science is much bigger than the headline number suggests.</p>
+<p>It took years to build these instruments and the teams around them. That isn’t something you can switch back on in a few years’ time.</p>
+<p>If your research uses Diamond, ISIS or CLF, please write to your MP.</p>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>Facilities</category>
+  <category>Science policy</category>
+  <category>Autonomous experimentation</category>
+  <guid>https://beamline.science/articles/2026-11-24-diad-autonomous-and-closure/</guid>
+  <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Watching lithium crack a solid electrolyte</title>
+  <dc:creator>&lt;b&gt;James Le Houx&lt;/b&gt;</dc:creator>
+  <link>https://beamline.science/articles/2026-11-10-lithium-cracking-electrolyte/</link>
+  <description><![CDATA[ 
+
+
+<!-- source: https://github.com/gadenbuie/garrickadenbuie-com/blob/main/_partials/title-block-link-buttons/title-block.html -->
+<!-- 
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title"> 
+-->
+<!-- <header id="title-block-header" class="quarto-title-block default page-columns"> -->
+<!-- <div class="quarto-title page-columns page-full featured-image p-4" > -->
+
+
+
+<p>Tomography and diffraction on the same operating solid-state cell, at the same time, watching lithium crack the electrolyte. <a href="../../publication/2026-10-15-correlative-operando-assb/">New paper out in <em>Small</em></a> with Mario El Kazzi’s group at the Paul Scherrer Institut, led by Linfeng Xu.</p>
+<p><a href="../../publication/2026-10-15-correlative-operando-assb/figure.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="https://beamline.science/publication/2026-10-15-correlative-operando-assb/figure.jpg" class="img-fluid" alt="Figure from the paper"></a></p>
+<p>The measurements were done at DIAD, Diamond Light Source. As lithium plates, a crack opens in the Li6PS5Cl separator and lithium pushes into it. Some of the damage heals during stripping, but at higher currents it ends in a short.</p>
+<p>Next year Mizanur Rahman and I go back to DIAD to run this autonomously, with the beamline deciding where to look next.</p>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>Solid-state batteries</category>
+  <category>Operando analysis</category>
+  <guid>https://beamline.science/articles/2026-11-10-lithium-cracking-electrolyte/</guid>
+  <pubDate>Tue, 10 Nov 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://beamline.science/publication/2026-10-15-correlative-operando-assb/figure.jpg" medium="image" type="image/jpeg" height="84" width="144"/>
+</item>
+<item>
+  <title>Natron as a target on Enceladus</title>
+  <dc:creator>&lt;b&gt;James Le Houx&lt;/b&gt;</dc:creator>
+  <link>https://beamline.science/articles/2026-10-27-natron-enceladus/</link>
+  <description><![CDATA[ 
+
+
+<!-- source: https://github.com/gadenbuie/garrickadenbuie-com/blob/main/_partials/title-block-link-buttons/title-block.html -->
+<!-- 
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title"> 
+-->
+<!-- <header id="title-block-header" class="quarto-title-block default page-columns"> -->
+<!-- <div class="quarto-title page-columns page-full featured-image p-4" > -->
+
+
+
+<p>The race to find life within our solar system is on, with NASA and ESA planning missions to Enceladus.</p>
+<p><a href="../../publication/2026-02-19-natron-fluid-inclusions-enceladus/figure.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="https://beamline.science/publication/2026-02-19-natron-fluid-inclusions-enceladus/figure.jpg" class="img-fluid" alt="Figure from the paper"></a></p>
+<p>In <a href="../../publication/2026-02-19-natron-fluid-inclusions-enceladus/">our latest paper</a> we show that natron could play a key role in trapping, ejecting and protecting primary ocean fluid from the subsurface ocean. Awesome work led by Liam Perera.</p>
+<p>When the preprint came out I wrote a bit more about it. Enceladus is venting plumes of subsurface ocean fluid into space, which makes it arguably the most promising target in the search for life in the solar system. We used combined synchrotron X-ray tomography and diffraction to map how Enceladean brine analogues freeze, emulating the rapid cooling these fluids go through as they are ejected through the plumes.</p>
+<p>Natron is the first material to precipitate, and as it crystallises it forms widespread fluid inclusions, trapping pockets of the original ocean fluid inside the solid. To our knowledge this is the first time fluid inclusions have been seen in a cryogenic salt. Microorganisms are known to be trapped and preserved in salt-hosted fluid inclusions on Earth, so if there is life in Enceladus’s ocean, natron could trap it, carry it up through the plumes and deposit it near the vents.</p>
+<p>So future missions shouldn’t just target any surface ice. They need the instruments to find surface mineralogy and probe natron deposits close to the vents.</p>
+<p>With Alberto Leonardi, Sarah Day and Stephen Thompson.</p>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>Astrobiology</category>
+  <category>X-ray tomography (XCT)</category>
+  <guid>https://beamline.science/articles/2026-10-27-natron-enceladus/</guid>
+  <pubDate>Tue, 27 Oct 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://beamline.science/publication/2026-02-19-natron-fluid-inclusions-enceladus/figure.jpg" medium="image" type="image/jpeg" height="78" width="144"/>
+</item>
+<item>
+  <title>BoneGraph: a small, local AI for bone science</title>
+  <dc:creator>&lt;b&gt;James Le Houx&lt;/b&gt;</dc:creator>
+  <link>https://beamline.science/articles/2026-10-01-bonegraph/</link>
+  <description><![CDATA[ 
+
+
+<!-- source: https://github.com/gadenbuie/garrickadenbuie-com/blob/main/_partials/title-block-link-buttons/title-block.html -->
+<!-- 
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title"> 
+-->
+<!-- <header id="title-block-header" class="quarto-title-block default page-columns"> -->
+<!-- <div class="quarto-title page-columns page-full featured-image p-4" > -->
+
+
+
+<p>Most AI tools for science are big general models behind an API. With <a href="https://bonegraph.org">BoneGraph</a> we’ve gone the other way.</p>
+<p>It’s a small, locally run model built specifically for bone science, trained on a knowledge graph of bone literature, with everything traceable back to the original paper or textbook, and its reasoning is constrained by physical laws that are well established in the field. You can also give it your own rules and knowledge, and it’ll reason with them and correct itself.</p>
+<p>It can see too, there’s a vision transformer for identifying and reasoning about medical scans (X-ray, CT, MRI and more), and a predictive tab that uses our recent <a href="../../publication/2026-03-31-d2im-strain-bone/">D2IM model</a> to predict full strain fields from a single micro-CT slice. It all runs on one local machine with open-weight models, so nothing you upload ever leaves the device.</p>
+<p>Hugely impressed with Jon Valijonov, who has led this so diligently and has only just finished the first year of his PhD. Thanks also to Gianluca Tozzi and Peter Soar. All made in Greenwich.</p>
+<p>Next stop batteries, advanced materials, and a synchrotron agent to help plan your beamtime.</p>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>Machine learning (ML)</category>
+  <category>Bone mechanics</category>
+  <guid>https://beamline.science/articles/2026-10-01-bonegraph/</guid>
+  <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Standing room only: AI at Faraday 2026</title>
+  <dc:creator>&lt;b&gt;James Le Houx&lt;/b&gt;</dc:creator>
+  <link>https://beamline.science/articles/2026-09-25-faraday-2026-ai-session/</link>
+  <description><![CDATA[ 
+
+
+<!-- source: https://github.com/gadenbuie/garrickadenbuie-com/blob/main/_partials/title-block-link-buttons/title-block.html -->
+<!-- 
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title"> 
+-->
+<!-- <header id="title-block-header" class="quarto-title-block default page-columns"> -->
+<!-- <div class="quarto-title page-columns page-full featured-image p-4" > -->
+
+
+
+<p>We ran an AI session at the Faraday Institution conference for the first time this year, and it was standing room only for most of it, with good questions from across the room.</p>
+<p>The talks were across the battery space from cell to factory to lab. Knee point prediction from Haijun Ruan and Yongzhi Zhang, manufacturing digital twins from Mona Faraji Niri, generative microstructure models from Sam Cooper and federated self-driving labs from Tejs Vegge.</p>
+<p>One theme was agentic systems running the loop rather than analysing what came out of it afterwards.</p>
+<p>Which is what makes the next part urgent. Connecting the virtual domain to the physical one is straightforward inside a single lab and hard across institutions, and the difficulty is semantic rather than technical. Interoperable standards, shared metadata, agreement on what a measurement actually means.</p>
+<p>Which leaves the question of who writes those standards. There was real appetite in the room for Europe to lead on that, and it is worth taking seriously while the standards are still being written.</p>
+<p>Later the same day I presented our <a href="../../publication/2026-05-20-dfxm-high-nickel-cathodes/">dark-field X-ray microscopy work</a> with Dominic Spencer-Jolly on the main stage, and Asif Ali presented a poster on diffusion models for electrode microstructures.</p>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>Autonomous experimentation</category>
+  <category>Data standards</category>
+  <guid>https://beamline.science/articles/2026-09-25-faraday-2026-ai-session/</guid>
+  <pubDate>Fri, 25 Sep 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Standardising operando battery diffraction</title>
+  <dc:creator>&lt;b&gt;James Le Houx&lt;/b&gt;</dc:creator>
+  <link>https://beamline.science/articles/2026-09-01-standardising-operando-diffraction/</link>
+  <description><![CDATA[ 
+
+
+<!-- source: https://github.com/gadenbuie/garrickadenbuie-com/blob/main/_partials/title-block-link-buttons/title-block.html -->
+<!-- 
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title"> 
+-->
+<!-- <header id="title-block-header" class="quarto-title-block default page-columns"> -->
+<!-- <div class="quarto-title page-columns page-full featured-image p-4" > -->
+
+
+
+<p><a href="../../publication/2026-08-15-operando-diffraction-standards/">New paper out in <em>ACS Energy Letters</em></a> (Editors’ Choice) on standardising operando battery diffraction.</p>
+<p>Autonomous experiments need data that’s consistent across instruments and properly synchronised with the cell’s electrochemical state. Right now it isn’t, so a model driving a beamline would be working from unreliable inputs.</p>
+<p>We propose NeXus application definitions that hold electrochemical and diffraction data in one self-describing file, and <a href="https://github.com/matthewarlopowell/OperaXN">OperaXN</a>, which generates them from potentiostat and diffractometer outputs.</p>
+<p>Led by Ashok Menon, Hwee Jien Tan and Louis Piper at WMG, University of Warwick, with Diamond Light Source, ISIS, the Faraday Institution, STFC, the University of Greenwich and Finden. Open access.</p>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>Data standards</category>
+  <category>Operando analysis</category>
+  <guid>https://beamline.science/articles/2026-09-01-standardising-operando-diffraction/</guid>
+  <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Science superpower, or science client state?</title>
+  <dc:creator>&lt;b&gt;James Le Houx&lt;/b&gt;</dc:creator>
+  <link>https://beamline.science/articles/2026-08-01-science-superpower-or-client-state/</link>
+  <description><![CDATA[ 
+
+
+<!-- source: https://github.com/gadenbuie/garrickadenbuie-com/blob/main/_partials/title-block-link-buttons/title-block.html -->
+<!-- 
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title"> 
+-->
+<!-- <header id="title-block-header" class="quarto-title-block default page-columns"> -->
+<!-- <div class="quarto-title page-columns page-full featured-image p-4" > -->
+
+
+
+<p>That’s the choice I think the UK made with the STFC prioritisation outcomes. I wrote an article for <em>Research Professional News</em> on it, “Science facilities cuts are incompatible with the UK’s AI plan”.</p>
+<p>My argument is that the £1.6bn AI investment and the facilities being cut are not separate budget lines, they are one pipeline. AlphaFold exists because synchrotron beamlines filled the Protein Data Bank. Digital twins of gigafactories need characterisation to see inside the physical prototype. And the least noticed cut, to in-house detector and technology teams, is a false economy: the work doesn’t disappear, it gets bought back from commercial vendors at a premium, while the UK loses the teams that created spinouts like Dipole Systems.</p>
+<p>Facilities took decades to build. They can be hollowed out in one spending review.</p>
+<p>I’m grateful for the support from across the community, including the open letter coordinated by Andrew McCluskey, the effect on the industrial sector highlighted in the FT, and Nik Reeves-McLaren’s data-integrity argument in <em>ACS Omega</em>.</p>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>Science policy</category>
+  <category>Facilities</category>
+  <guid>https://beamline.science/articles/2026-08-01-science-superpower-or-client-state/</guid>
+  <pubDate>Sat, 01 Aug 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Thick electrodes without the transport penalty</title>
+  <dc:creator>&lt;b&gt;James Le Houx&lt;/b&gt;</dc:creator>
+  <link>https://beamline.science/articles/2026-07-01-graded-bilayer-electrodes/</link>
+  <description><![CDATA[ 
+
+
+<!-- source: https://github.com/gadenbuie/garrickadenbuie-com/blob/main/_partials/title-block-link-buttons/title-block.html -->
+<!-- 
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title"> 
+-->
+<!-- <header id="title-block-header" class="quarto-title-block default page-columns"> -->
+<!-- <div class="quarto-title page-columns page-full featured-image p-4" > -->
+
+
+
+<p>Thick electrodes are the usual route to higher battery energy density, but at high cycling rates they hit a wall: mass transport limitations that reduce power.</p>
+<p>In <a href="../../publication/2026-06-15-bilayer-electrodes/">our latest paper</a> we asked whether you can fix this without complex or expensive manufacturing changes.</p>
+<p>By coating standard NMC111 in two layers, smaller particles near the separator and larger ones near the current collector, we improved ion transport and capacity utilisation. Using depth-resolved operando synchrotron X-ray diffraction, we mapped the lithiation dynamics and found the graded structure keeps the whole electrode active. It smooths out reaction heterogeneity and avoids the progressive inactivation near the current collector that usually plagues thick electrodes.</p>
+<p>A practical, scalable route to better power performance, using standard manufacturing. Brilliant work led by Hwee Jien Tan, with Clare Grey and Michael De Volder.</p>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>Battery electrodes</category>
+  <category>Operando analysis</category>
+  <guid>https://beamline.science/articles/2026-07-01-graded-bilayer-electrodes/</guid>
+  <pubDate>Wed, 01 Jul 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Can quantum kernels keep up on micro-CT?</title>
+  <dc:creator>&lt;b&gt;James Le Houx&lt;/b&gt;</dc:creator>
+  <link>https://beamline.science/articles/2026-06-01-quantum-kernels-micro-ct/</link>
+  <description><![CDATA[ 
+
+
+<!-- source: https://github.com/gadenbuie/garrickadenbuie-com/blob/main/_partials/title-block-link-buttons/title-block.html -->
+<!-- 
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title"> 
+-->
+<!-- <header id="title-block-header" class="quarto-title-block default page-columns"> -->
+<!-- <div class="quarto-title page-columns page-full featured-image p-4" > -->
+
+
+
+<p>X-ray CT datasets are massive, easily billions of spatial data points, and that grows fast once you add time or other modalities. This makes them an interesting test case for quantum machine learning, which in principle can work in exponentially large feature spaces.</p>
+<p><a href="../../publication/2026-05-04-quantum-kernel-bone/figure.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="https://beamline.science/publication/2026-05-04-quantum-kernel-bone/figure.jpg" class="img-fluid" alt="Figure from the paper"></a></p>
+<p>In <a href="../../publication/2026-05-04-quantum-kernel-bone/">our latest preprint</a>, we asked whether quantum kernel methods can stay competitive with classical machine learning when classifying microstructure from micro-CT data.</p>
+<p>The answer turns out to depend almost entirely on one thing, how you shrink the data before feeding it into the quantum circuit.</p>
+<p>We compared five dimensionality reduction methods and found a clear nonlinear-vs-linear divide. UMAP, a manifold-preserving method, was the only one that kept quantum kernels on par with the classical baseline. Every linear method we tested (PCA, random projections, PLS) produced substantial quantum deficits. We also found quantum kernels work for classification but fail at regression at this scale, a useful warning for anyone designing near-term QML pipelines.</p>
+<p>Brilliant work led by Isabella Florez, with Ahmed Farhat, Edoardo Altamura and Gianluca Tozzi. Excited to see where this goes next, especially as we move toward time-resolved and 4D imaging.</p>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>Quantum computing</category>
+  <category>Machine learning (ML)</category>
+  <guid>https://beamline.science/articles/2026-06-01-quantum-kernels-micro-ct/</guid>
+  <pubDate>Mon, 01 Jun 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://beamline.science/publication/2026-05-04-quantum-kernel-bone/figure.jpg" medium="image" type="image/jpeg" height="101" width="144"/>
+</item>
+<item>
+  <title>Predicting strain directly from X-ray CT</title>
+  <dc:creator>&lt;b&gt;James Le Houx&lt;/b&gt;</dc:creator>
+  <link>https://beamline.science/articles/2026-05-01-d2im-strain/</link>
+  <description><![CDATA[ 
+
+
+<!-- source: https://github.com/gadenbuie/garrickadenbuie-com/blob/main/_partials/title-block-link-buttons/title-block.html -->
+<!-- 
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title"> 
+-->
+<!-- <header id="title-block-header" class="quarto-title-block default page-columns"> -->
+<!-- <div class="quarto-title page-columns page-full featured-image p-4" > -->
+
+
+
+<p>Numerical differentiation often introduces noise when calculating strain from displacement data in digital volume correlation (DVC).</p>
+<p><a href="../../publication/2026-03-31-d2im-strain-bone/figure.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="https://beamline.science/publication/2026-03-31-d2im-strain-bone/figure.jpg" class="img-fluid" alt="Figure from the paper"></a></p>
+<p>Our new <a href="../../publication/2026-03-31-d2im-strain-bone/">D2IM-Strain</a> model removes that step by predicting strain fields directly from XCT images. This improved accuracy for sub-yield strains and cut false-positive classifications by 75% without adding computational weight. We think it is a more robust approach for volume correlation in complex materials, but would welcome discussion from the community.</p>
+<p>Great work by Jon Valijonov, with Gianluca Tozzi and Peter Soar. It has since been published in the <em>Journal of the Mechanical Behavior of Biomedical Materials</em>.</p>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>Machine learning (ML)</category>
+  <category>Bone mechanics</category>
+  <guid>https://beamline.science/articles/2026-05-01-d2im-strain/</guid>
+  <pubDate>Fri, 01 May 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://beamline.science/publication/2026-03-31-d2im-strain-bone/figure.jpg" medium="image" type="image/jpeg" height="104" width="144"/>
+</item>
+<item>
+  <title>A town hall on the 3Rs at ACS Spring 2026</title>
+  <dc:creator>&lt;b&gt;James Le Houx&lt;/b&gt;</dc:creator>
+  <link>https://beamline.science/articles/2026-03-26-acs-spring-federated-beamline/</link>
+  <description><![CDATA[ 
+
+
+<!-- source: https://github.com/gadenbuie/garrickadenbuie-com/blob/main/_partials/title-block-link-buttons/title-block.html -->
+<!-- 
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title"> 
+-->
+<!-- <header id="title-block-header" class="quarto-title-block default page-columns"> -->
+<!-- <div class="quarto-title page-columns page-full featured-image p-4" > -->
+
+
+
+<p>I co-chaired a new symposium on large-scale facilities for energy materials at ACS Spring 2026 in Atlanta, with Sandrine Lyonnard and Maha Yusuf, covering X-rays, electrons, neutrons and muons from atomic structure up to the full device.</p>
+<p>When we had an unexpected cancellation in the afternoon, we didn’t let the time go to waste. We took advantage of the concentration of UK talent in the room and turned it into an open town hall.</p>
+<p>The question was a critical open challenge for the field: how do we meaningfully solve the 3Rs (reliability, representativeness and reproducibility) in operando battery characterisation?</p>
+<p>We talked about benchmark testing, standardising sample preparation, and multi-modal hierarchical characterisation. That led us to the idea of a federated beamline. By using AI to network facilities like Diamond and ISIS, could we move hypotheses across the Harwell campus in real time, rather than just physical samples?</p>
+<p>The speakers that day covered a lot of ground. Huw Parks on high-speed X-ray CT to watch for transient cracking in polycrystalline NMC811, Santosh Kumar Biradar on XPS and NEXAFS at liquid-solid interfaces, Peter Baker on positive and negative muons for ion dynamics, Maha Yusuf on correlating X-ray and neutron imaging with spatially resolved XRD, Ashok Menon on standardising on unmodified pilot-line pouch cells, Francesco Carla on X-ray reflectometry and grazing incidence diffraction, Tom Wood on neutron scattering and catalysis for ammonia synthesis, and Sarah Tolbert on TXM of SbSn anodes. In the morning Liam Bird, Isabel Antony and Dominic Spencer-Jolly covered rate testing standards, neutron imaging of electrolyte motion and ten years of the hunt to understand dendritic fracture.</p>
+<p>There was enough momentum in the room that we’re planning to write it up as a Perspective, mapping out what a multi-modal, gold-standard dataset could look like using large-scale infrastructure, and how that might serve as a blueprint for wider international integration.</p>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>Facilities</category>
+  <category>Operando analysis</category>
+  <guid>https://beamline.science/articles/2026-03-26-acs-spring-federated-beamline/</guid>
+  <pubDate>Thu, 26 Mar 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Facilities are not a cost centre</title>
+  <dc:creator>&lt;b&gt;James Le Houx&lt;/b&gt;</dc:creator>
+  <link>https://beamline.science/articles/2026-02-20-facilities-not-a-cost-centre/</link>
+  <description><![CDATA[ 
+
+
+<!-- source: https://github.com/gadenbuie/garrickadenbuie-com/blob/main/_partials/title-block-link-buttons/title-block.html -->
+<!-- 
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title"> 
+-->
+<!-- <header id="title-block-header" class="quarto-title-block default page-columns"> -->
+<!-- <div class="quarto-title page-columns page-full featured-image p-4" > -->
+
+
+
+<p>It is easy to view large facilities as a cost centre to be managed. It is much harder to replace them once they are gone.</p>
+<p>The open letter on the STFC financial position is a tough read for everyone in the ecosystem. But the mandate to do “fewer things better” risks creating a false choice between strategic priorities (like AI and Net Zero) and facility infrastructure.</p>
+<p>STFC facilities are not separate from these priorities, they are the engine room that underpins them.</p>
+<p>We often forget that the AI revolution didn’t happen in a vacuum. DeepMind’s AlphaFold, arguably the greatest AI success story of the decade, was trained on the Protein Data Bank, and a large part of that data came from high-throughput synchrotrons like Diamond. No beamline infrastructure, no training data, no AlphaFold.</p>
+<p>The same logic applies to the UK’s industrial strategy for batteries. We want to build digital twins of gigafactories, but to do that you need the ground truth data that only neutrons and X-rays can provide. You cannot solve thermal runaway if you cannot see it happening.</p>
+<p>We absolutely need to address the cost, and be sharper and more efficient with every hour of beamtime. But efficiency means nothing if the machines aren’t running.</p>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>Science policy</category>
+  <category>Facilities</category>
+  <guid>https://beamline.science/articles/2026-02-20-facilities-not-a-cost-centre/</guid>
+  <pubDate>Fri, 20 Feb 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>A Level 2 beamline at I13-2</title>
+  <dc:creator>&lt;b&gt;James Le Houx&lt;/b&gt;</dc:creator>
+  <link>https://beamline.science/articles/2026-01-30-level-2-reflexive-beamline/</link>
+  <description><![CDATA[ 
+
+
+<!-- source: https://github.com/gadenbuie/garrickadenbuie-com/blob/main/_partials/title-block-link-buttons/title-block.html -->
+<!-- 
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title"> 
+-->
+<!-- <header id="title-block-header" class="quarto-title-block default page-columns"> -->
+<!-- <div class="quarto-title page-columns page-full featured-image p-4" > -->
+
+
+
+<p>First beamtime of the year, and we’re back using the robot at I13-2 with Dominic Spencer-Jolly, Jessica Mistry and Mohammad Eizeddin.</p>
+<p>Using the <a href="../../publication/2025-12-29-base-scale-autonomous-facilities/">autonomy taxonomy</a> we just published, I’d argue this is a Level 2, reflexive beamline. The robot arm has an optical sensor that detects the centre of mass of the sample, auto-centres the sample stage and triggers a tomography.</p>
+<p>But it still has no idea what it is measuring. In this case it is handling a mix of NMC, LFP and silicon blended anodes, but to the automation script they are just objects to be moved.</p>
+<p>What I really want to do next is move the automation to Level 3, where the robot has a heuristic understanding of the experiment.</p>
+<p>This beamtime is a collaboration between Greenwich, Birmingham, Sheffield and Queen Mary University of London. Thanks to the Faraday Institution and Diamond for the support, and to Shashi Marathe for making it possible.</p>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>Autonomous experimentation</category>
+  <category>Facilities</category>
+  <guid>https://beamline.science/articles/2026-01-30-level-2-reflexive-beamline/</guid>
+  <pubDate>Fri, 30 Jan 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>“Autonomous” means everything and nothing</title>
+  <dc:creator>&lt;b&gt;James Le Houx&lt;/b&gt;</dc:creator>
+  <link>https://beamline.science/articles/2026-01-20-autonomy-taxonomy/</link>
+  <description><![CDATA[ 
+
+
+<!-- source: https://github.com/gadenbuie/garrickadenbuie-com/blob/main/_partials/title-block-link-buttons/title-block.html -->
+<!-- 
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title"> 
+-->
+<!-- <header id="title-block-header" class="quarto-title-block default page-columns"> -->
+<!-- <div class="quarto-title page-columns page-full featured-image p-4" > -->
+
+
+
+<p>Autonomous has become a catch-all term that means everything and nothing.</p>
+<p><a href="../../publication/2025-12-29-base-scale-autonomous-facilities/figure.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="https://beamline.science/publication/2025-12-29-base-scale-autonomous-facilities/figure.jpg" class="img-fluid" alt="Figure from the paper"></a></p>
+<p>While writing our work on <a href="../../publication/2025-12-29-autonomous-battery-operando/">heuristic operando research</a>, we kept hitting a wall. We didn’t have the words to distinguish between a deterministic script (predictable) and a probabilistic AI agent (stochastic).</p>
+<p>So I’ve written the engineering constraints up as a <a href="../../publication/2025-12-29-base-scale-autonomous-facilities/">standalone taxonomy</a>. It breaks experimental agency into six levels based on the hard constraints we face at user facilities:</p>
+<ul>
+<li><strong>The inference barrier.</strong> Can you interpret raw detector data fast enough to make a decision?</li>
+<li><strong>The liability threshold.</strong> Who is to blame when the robot drives the sample stage into the detector?</li>
+</ul>
+<p>I’d argue we don’t want the machine to replace the scientist. We want to move the researcher from machine operator to experimental architect.</p>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>Autonomous experimentation</category>
+  <category>Taxonomy</category>
+  <guid>https://beamline.science/articles/2026-01-20-autonomy-taxonomy/</guid>
+  <pubDate>Tue, 20 Jan 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://beamline.science/publication/2025-12-29-base-scale-autonomous-facilities/figure.jpg" medium="image" type="image/jpeg" height="81" width="144"/>
+</item>
+<item>
+  <title>Measuring insight, not terabytes</title>
+  <dc:creator>&lt;b&gt;James Le Houx&lt;/b&gt;</dc:creator>
+  <link>https://beamline.science/articles/2026-01-12-heuristic-operando/</link>
+  <description><![CDATA[ 
+
+
+<!-- source: https://github.com/gadenbuie/garrickadenbuie-com/blob/main/_partials/title-block-link-buttons/title-block.html -->
+<!-- 
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title"> 
+-->
+<!-- <header id="title-block-header" class="quarto-title-block default page-columns"> -->
+<!-- <div class="quarto-title page-columns page-full featured-image p-4" > -->
+
+
+
+<p>We need to stop measuring experimental success by data volume (TB/hour) and start measuring it by scientific insight.</p>
+<p><a href="../../publication/2025-12-29-autonomous-battery-operando/figure.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="https://beamline.science/publication/2025-12-29-autonomous-battery-operando/figure.jpg" class="img-fluid" alt="Figure from the paper"></a></p>
+<p>Battery degradation is unpredictable. Conventional operando experiments are often passive, collecting terabytes of data while statistically missing the event that matters, like the split-second dendrite nucleation that actually kills the cell.</p>
+<p>In <a href="../../publication/2025-12-29-autonomous-battery-operando/">our new preprint</a>, answering the call from Jakub Drnec and Sandrine Lyonnard on the 3Rs, we take a critical look at the multi-modal toolkit at the Rutherford Appleton Laboratory. We find systemic problems, and using Shannon’s information theory we introduce ESME (entropy-scaled measurement efficiency), the rate of information gained per unit of experimental cost.</p>
+<p>ESME could be used as the control logic for an AI pilot, calculating the value of every potential measurement in real time and using physics-based digital twins to predict and capture transient failure events. Active learning tells you what and where to measure. Heuristic experiments tell you when.</p>
+<p>A huge acknowledgment to our first author, Emily Lu. As a FUSE intern she did the hardware review and benchmarking that underpins the study. With her, we also built an open, machine-readable <a href="https://github.com/BASE-Laboratory/OperandoCellLibrary">registry of operando sample environments</a> across UK facilities, searchable by technique, beamline, cell configuration and temperature and pressure control.</p>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>Autonomous experimentation</category>
+  <category>Operando analysis</category>
+  <guid>https://beamline.science/articles/2026-01-12-heuristic-operando/</guid>
+  <pubDate>Mon, 12 Jan 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://beamline.science/publication/2025-12-29-autonomous-battery-operando/figure.jpg" medium="image" type="image/jpeg" height="128" width="144"/>
+</item>
+<item>
+  <title>Silver nanolayers and lithium plating in zero-excess cells</title>
+  <dc:creator>&lt;b&gt;James Le Houx&lt;/b&gt;</dc:creator>
+  <link>https://beamline.science/articles/2026-01-08-silver-nanolayers-zero-excess/</link>
+  <description><![CDATA[ 
+
+
+<!-- source: https://github.com/gadenbuie/garrickadenbuie-com/blob/main/_partials/title-block-link-buttons/title-block.html -->
+<!-- 
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title"> 
+-->
+<!-- <header id="title-block-header" class="quarto-title-block default page-columns"> -->
+<!-- <div class="quarto-title page-columns page-full featured-image p-4" > -->
+
+
+
+<p><a href="../../publication/2025-08-14-operando-xct-assb/">Our new work in <em>Small</em></a> uses operando X-ray tomography to show how lithium plating morphology dictates mechanical failure in solid-state batteries.</p>
+<p><a href="../../publication/2025-08-14-operando-xct-assb/figure.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="https://beamline.science/publication/2025-08-14-operando-xct-assb/figure.jpg" class="img-fluid" alt="Figure from the paper"></a></p>
+<p>Bare copper leads to localised islands that trigger spallation cracks, while a 50 nm silver nanolayer lets lithium spread uniformly, preserving the electrolyte even at high current densities.</p>
+<p>Congratulations to Linfeng Xu, Mario El Kazzi and the team at PSI.</p>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>Solid-state batteries</category>
+  <category>X-ray tomography (XCT)</category>
+  <guid>https://beamline.science/articles/2026-01-08-silver-nanolayers-zero-excess/</guid>
+  <pubDate>Thu, 08 Jan 2026 00:00:00 GMT</pubDate>
+  <media:content url="https://beamline.science/publication/2025-08-14-operando-xct-assb/figure.jpg" medium="image" type="image/jpeg" height="127" width="144"/>
+</item>
+<item>
+  <title>Teaching beamlines how to think</title>
+  <dc:creator>&lt;b&gt;James Le Houx&lt;/b&gt;</dc:creator>
+  <link>https://beamline.science/articles/2025-12-15-base-lab-launch/</link>
+  <description><![CDATA[ 
+
+
+<!-- source: https://github.com/gadenbuie/garrickadenbuie-com/blob/main/_partials/title-block-link-buttons/title-block.html -->
+<!-- 
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title"> 
+-->
+<!-- <header id="title-block-header" class="quarto-title-block default page-columns"> -->
+<!-- <div class="quarto-title page-columns page-full featured-image p-4" > -->
+
+
+
+<p>A bit of news. I’m starting a new chapter as a senior lecturer at the University of Greenwich, launching the BASE Laboratory (Beamlines for Autonomous Science and Engineering).</p>
+<p>We are building a group dedicated to teaching beamlines how to think. It is part of the £9M M34Impact expansion, establishing a new institute for materials science and engineering.</p>
+<p>We will be developing a self-driving microscope, an autonomous platform that uses AI to pilot synchrotron beamlines in real time, hunting for the fleeting precursors to battery failure that standard tests miss.</p>
+<p>I’m continuing my Emerging Leader Fellowship with the Faraday Institution at RAL, and staying fully active at Harwell, only now with a computational team backing up the experiments. So keep reaching out for beamtime strategy and support.</p>
+<p>The infrastructure is already here: lab-based X-ray CT for validation, the HPC we need, and colleagues driving the national agenda on AI in imaging. I’m looking forward to working closely with Gianluca Tozzi, Sam Tomlinson, Mikhail Poluektov, Christopher Beckwith, Andrew Kao, Catherine Tonry, Koulis Pericleous and Peter Soar.</p>
+<p>On a personal note, very excited to be back in London and catching up with old friends.</p>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>Lab news</category>
+  <guid>https://beamline.science/articles/2025-12-15-base-lab-launch/</guid>
+  <pubDate>Mon, 15 Dec 2025 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Semantic layering: structuring data for AI readiness</title>
+  <dc:creator>&lt;b&gt;James Le Houx&lt;/b&gt;</dc:creator>
+  <link>https://beamline.science/articles/2025-11-25-semantic-layering/</link>
+  <description><![CDATA[ 
+
+
+<!-- source: https://github.com/gadenbuie/garrickadenbuie-com/blob/main/_partials/title-block-link-buttons/title-block.html -->
+<!-- 
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title"> 
+-->
+<!-- <header id="title-block-header" class="quarto-title-block default page-columns"> -->
+<!-- <div class="quarto-title page-columns page-full featured-image p-4" > -->
+
+
+
+<p>I’ve been reading the details of the new UK AI for Science Strategy, specifically Pillar 1.</p>
+<p>The strategy makes a clear call on a key trade-off: should we focus on generating new data or optimising existing archives? The UK has chosen to prioritise the former.</p>
+<p>From a materials science perspective, this is the right call.</p>
+<p>We have petabytes of legacy data in the UK, but it is mostly “what” data (characterisation results). To build predictive models for batteries, we need the “how” (synthesis recipes, thermal history, precursors).</p>
+<p>Legacy data often lacks this manufacturing context. Without the link between process, structure and property, generative AI cannot learn the recipe. It sees the destination but doesn’t know the route.</p>
+<p>We need to build the semantic standards for the future, and that is the focus of our new initiative, the Faraday Engine, looking ahead to the selection of future AI missions in 2026. Mission one is health. We are working hard to make sure energy is ready to follow.</p>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>Data standards</category>
+  <category>Science policy</category>
+  <guid>https://beamline.science/articles/2025-11-25-semantic-layering/</guid>
+  <pubDate>Tue, 25 Nov 2025 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Trying SAM 3 on battery tomography</title>
+  <dc:creator>&lt;b&gt;James Le Houx&lt;/b&gt;</dc:creator>
+  <link>https://beamline.science/articles/2025-11-20-sam3-tomography/</link>
+  <description><![CDATA[ 
+
+
+<!-- source: https://github.com/gadenbuie/garrickadenbuie-com/blob/main/_partials/title-block-link-buttons/title-block.html -->
+<!-- 
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title"> 
+-->
+<!-- <header id="title-block-header" class="quarto-title-block default page-columns"> -->
+<!-- <div class="quarto-title page-columns page-full featured-image p-4" > -->
+
+
+
+<p>SAM 3, the latest Segment Anything Model from Meta, just came out, and I’ve had a quick play with some materials science data.</p>
+<p>The test case was a 3D X-ray tomography slice through a carbon felt electrode for a next-generation aluminium-ion battery. Our current method is a super-voxelised U-Net CNN. It works, but we have to train it by hand (weakly supervised), which takes time and ground truth effort.</p>
+<p>SAM 3 right out of the box, with no training and just simple text prompts like “white objects”, gets surprisingly close.</p>
+<p>The results aren’t perfect. Some outlier objects are missed, and the model responds quite differently depending on how the prompt is phrased. I tried some more complex language-based prompts, but the simpler ones performed better.</p>
+<p>Still, a completely generic model getting you 90% of the way there, with no changes to weights or architecture, is a big deal for high-throughput workflows. For simple segmentation tasks, I think we’ll start seeing SAM 3 in the methods sections of papers very soon.</p>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>Machine learning (ML)</category>
+  <category>X-ray tomography (XCT)</category>
+  <guid>https://beamline.science/articles/2025-11-20-sam3-tomography/</guid>
+  <pubDate>Thu, 20 Nov 2025 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Best poster at IBSim-4i 2025</title>
+  <dc:creator>&lt;b&gt;James Le Houx&lt;/b&gt;</dc:creator>
+  <link>https://beamline.science/articles/2025-11-15-harriet-poster-prize/</link>
+  <description><![CDATA[ 
+
+
+<!-- source: https://github.com/gadenbuie/garrickadenbuie-com/blob/main/_partials/title-block-link-buttons/title-block.html -->
+<!-- 
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title"> 
+-->
+<!-- <header id="title-block-header" class="quarto-title-block default page-columns"> -->
+<!-- <div class="quarto-title page-columns page-full featured-image p-4" > -->
+
+
+
+<p>Big congratulations to Harriet Jones for winning the best poster presentation at the Image-Based Simulation for Industry (IBSim-4i) 2025 conference at the Institute of Physics.</p>
+<p>Harriet has been leading a project with Stefano Rolfo, Charles Moulinec and myself, adapting code_saturne and neptune_cfd for on-the-fly meshing and simulation. The aim is to support synchrotron, lab X-ray and neutron tomography by interfacing a multi-physics solver for fast, highly parallel computation.</p>
+<p>It feeds directly into our wider goal of autonomous, AI-driven workflows, connecting high-throughput experiments (like robotic sample changers) with high-throughput understanding, and going from pretty pictures to quantitative simulation across a wide range of porous materials.</p>
+<p>Thanks to the judges, Luisa Silva, Stepan Lomov and Nicola Wadeson, to Franck Vidal for presenting it, and to 3Dmagination for sponsoring the prize.</p>
+
+
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>Lab news</category>
+  <category>Simulation</category>
+  <guid>https://beamline.science/articles/2025-11-15-harriet-poster-prize/</guid>
+  <pubDate>Sat, 15 Nov 2025 00:00:00 GMT</pubDate>
+</item>
+</channel>
+</rss>
