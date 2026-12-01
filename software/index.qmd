@@ -2,6 +2,7 @@
 title: "Software"
 pagetitle: "Software"
 page-layout: full
+css: software.css
 format:
   html:
     grid:
@@ -9,33 +10,38 @@ format:
       sidebar-width: 0px
 ---
 
+::: {.section-intro}
 Our code is open source and lives in the [BASE-Laboratory GitHub organisation](https://github.com/BASE-Laboratory). The tools share a common data layer, [basecoat](https://github.com/BASE-Laboratory/basecoat), and pass calibrated volumes to each other as OME-Zarr, so the output of one can go straight into the next.
+:::
 
 ## Try it in the browser
 
+::::: {.tool-card}
 :::: {.grid}
 ::: {.g-col-12 .g-col-md-7}
-![The OpenImpala Hub, showing diffusive flux through a carbon felt and the directional tortuosity.](img/hub.jpg){fig-alt="Screenshot of the OpenImpala Hub web app with a 2D flux map and tortuosity bar charts" .lightbox}
+![](img/hub.jpg){fig-alt="Screenshot of the OpenImpala Hub web app with a 2D flux map and tortuosity bar charts" .lightbox}
 :::
 ::: {.g-col-12 .g-col-md-5}
 ### OpenImpala Hub
 
 A browser workbench built on OpenImpala, PorousDiff and the SMS mechanics solver. Generate a microstructure, load one of the bundled synchrotron scans from Diamond, or upload your own, then compute tortuosity, effective diffusivity, conductivity and stress. Results export as PyBaMM/BPX parameters.
 
-[Open the Hub](https://base-laboratory.github.io/OpenImpala-Hub/){.btn .btn-primary} [Code](https://github.com/BASE-Laboratory/OpenImpala-Hub){.btn .btn-outline-primary}
+[Open the Hub](https://base-laboratory.github.io/OpenImpala-Hub/){.btn-site .solid} [Code](https://github.com/BASE-Laboratory/OpenImpala-Hub){.btn-site}
 :::
 ::::
+:::::
 
+::::: {.tool-card}
 ### BoneGraph
 
 A reasoning system for bone science, built by Jon Valijonov with Gianluca Tozzi and Peter Soar. It answers questions from a curated library of bone papers, cites the passages it used, and checks its conclusions against a knowledge graph and fracture-mechanics rules. It runs on open-weight models on a single device.
 
-[Try BoneGraph](https://bonegraph.org){.btn .btn-primary} [Preprint](/publication/2026-09-17-bonegraph/){.btn .btn-outline-primary}
-
----
+[Try BoneGraph](https://bonegraph.org){.btn-site .solid} [Preprint](/publication/2026-09-17-bonegraph/){.btn-site}
+:::::
 
 ## Solvers and tools
 
+::::: {.tool-card}
 :::: {.grid}
 ::: {.g-col-12 .g-col-md-7}
 ![](img/openimpala.jpg){fig-alt="Diagram of OpenImpala taking 3D voxel images through physics solvers to effective transport properties" .lightbox}
@@ -45,10 +51,12 @@ A reasoning system for bone science, built by Jon Valijonov with Gianluca Tozzi 
 
 Computes effective transport properties (tortuosity, diffusivity, conductivity) directly on 3D voxel images, with no meshing. It runs in parallel with MPI through AMReX and HYPRE, on CPU or GPU, and has a Python interface.
 
-[Code](https://github.com/BASE-Laboratory/OpenImpala){.btn .btn-outline-primary} [*SoftwareX*, 2021](/publication/2021-07-01-openimpala-solver/){.btn .btn-outline-primary}
+[Code](https://github.com/BASE-Laboratory/OpenImpala){.btn-site} [*SoftwareX*, 2021](/publication/2021-07-01-openimpala-solver/){.btn-site}
 :::
 ::::
+:::::
 
+::::: {.tool-card}
 :::: {.grid}
 ::: {.g-col-12 .g-col-md-7}
 ![](img/openlsrx.jpg){fig-alt="Comparison of low-resolution input, tricubic upsampling, super-resolution methods and high-resolution ground truth, with pore-size and correlation statistics" .lightbox}
@@ -58,10 +66,12 @@ Computes effective transport properties (tortuosity, diffusivity, conductivity) 
 
 Super-resolution for X-ray tomography of porous materials, guided by physics and pore topology. It comes with a benchmark suite that checks pore statistics and transport against high-resolution ground truth.
 
-[Code](https://github.com/BASE-Laboratory/OpenLSR-X){.btn .btn-outline-primary}
+[Code](https://github.com/BASE-Laboratory/OpenLSR-X){.btn-site}
 :::
 ::::
+:::::
 
+::::: {.tool-card}
 :::: {.grid}
 ::: {.g-col-12 .g-col-md-7}
 ![](img/braggtrack.jpg){fig-alt="BraggTrack plots showing lineage of Bragg reflections splitting and merging, reflection broadening and per-grain strain trajectories" .lightbox}
@@ -71,29 +81,34 @@ Super-resolution for X-ray tomography of porous materials, guided by physics and
 
 Segments and tracks Bragg reflections through 4D operando diffraction data, following grains as they split and merge. It scores grains for signs that they are about to crack and can trigger a zoom-in during dark-field X-ray microscopy.
 
-[Code](https://github.com/BASE-Laboratory/BraggTrack){.btn .btn-outline-primary}
+[Code](https://github.com/BASE-Laboratory/BraggTrack){.btn-site}
 :::
 ::::
+:::::
 
+:::: {.grid .small-tools}
+::: {.g-col-12 .g-col-md-4 .tool-card}
 ### PorousDiff
 
 A conditional 3D diffusion model that acts as a virtual compression rig, generating fibrous electrode microstructures at a chosen compression ratio. Developed for aqueous Al-ion battery electrodes and trained on Isambard-AI.
 
-[Code](https://github.com/BASE-Laboratory/PorousDiff){.btn .btn-outline-primary}
-
+[Code](https://github.com/BASE-Laboratory/PorousDiff){.btn-site}
+:::
+::: {.g-col-12 .g-col-md-4 .tool-card}
 ### X-FUSE
 
 Correlative fusion of X-ray tomography with XRD-CT or SEM-EDS, giving phase maps with uncertainty bounds.
 
-[Code](https://github.com/BASE-Laboratory/X-FUSE){.btn .btn-outline-primary}
-
+[Code](https://github.com/BASE-Laboratory/X-FUSE){.btn-site}
+:::
+::: {.g-col-12 .g-col-md-4 .tool-card}
 ### basecoat
 
 The shared core: calibrated volume containers, OME-Zarr, HDF5 and TIFF input and output, 3D transforms and artefact filters.
 
-[Code](https://github.com/BASE-Laboratory/basecoat){.btn .btn-outline-primary}
-
----
+[Code](https://github.com/BASE-Laboratory/basecoat){.btn-site}
+:::
+::::
 
 ## Data and resources
 
