@@ -61,6 +61,10 @@ How plant roots push through compacted soil, using synchrotron tomography, diffr
 
 *Conor Wright (PhD, University of Southampton), with Siul Ruiz.*
 
+## Kit and compute
+
+Between beamtimes we use lab-based X-ray CT at Greenwich, including an InCiTe 3D X-ray microscope for phase-contrast imaging in Gianluca Tozzi's Predictive Imaging Lab. For computing we have the M34Impact HPC cluster and a GPU node at Greenwich, compute at Diamond, ISIS and ESRF, and national GPU allocations such as Isambard-AI.
+
 ## Funders and partners
 
 Faraday Institution · STFC · Diamond Light Source · ISIS Neutron and Muon Source · ESRF · University of Greenwich (M34Impact) · Isambard-AI · UKBIC
