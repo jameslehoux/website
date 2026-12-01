@@ -75,13 +75,16 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-a75afc85fb585d9fba9d0adf5201d392.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-3d7aac03db7886cc07e3e87f4e1b525b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../site_libs/bootstrap/bootstrap-dark-44d6d428b8fad000f8754daebf8538d0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../../site_libs/bootstrap/bootstrap-3d7aac03db7886cc07e3e87f4e1b525b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-6ef4955ef30f27f8f04d54926d559806.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-dark-b9165de4e3d028ae0bbee94c980b4393.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../../site_libs/bootstrap/bootstrap-6ef4955ef30f27f8f04d54926d559806.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../../site_libs/quarto-contrib/fontawesome6-1.2.0/all.min.css" rel="stylesheet">
 <link href="../../site_libs/quarto-contrib/fontawesome6-1.2.0/latex-fontsize.css" rel="stylesheet">
 <link href="../../site_libs/quarto-contrib/academicons-1.9.2/all.css" rel="stylesheet">
 <link href="../../site_libs/quarto-contrib/academicons-1.9.2/size.css" rel="stylesheet">
+<script src="../../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -116,13 +119,13 @@ ul.task-list li input[type="checkbox"] {
 
 <meta property="og:title" content="Autonomous battery research: Principles of heuristic operando experimentation">
 <meta property="og:description" content="A framework for heuristic operando experiments where an AI pilot leverages physics-based digital twins to actively steer beamlines and capture stochastic battery failure events.">
-<meta property="og:image" content="https://jameslehoux.com/publication/featured.jpg">
+<meta property="og:image" content="https://jameslehoux.com/publication/2025-12-29-autonomous-battery-operando/figure.jpg">
 <meta property="og:site_name" content="BASE Lab">
-<meta property="og:image:height" content="1067">
-<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="701">
+<meta property="og:image:width" content="791">
 <meta name="twitter:title" content="Autonomous battery research: Principles of heuristic operando experimentation">
 <meta name="twitter:description" content="A framework for heuristic operando experiments where an AI pilot leverages physics-based digital twins to actively steer beamlines and capture stochastic battery failure events.">
-<meta name="twitter:image" content="https://jameslehoux.com/publication/featured.jpg">
+<meta name="twitter:image" content="https://jameslehoux.com/publication/2025-12-29-autonomous-battery-operando/figure.jpg">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
@@ -300,7 +303,7 @@ ul.task-list li input[type="checkbox"] {
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top quarto-banner">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+    <nav class="navbar navbar-expand-xl " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="../../index.html" class="navbar-brand navbar-brand-logo">
@@ -321,6 +324,14 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Research</span></a>
   </li>  
   <li class="nav-item">
+    <a class="nav-link" href="../../projects/index.html"> 
+<span class="menu-text">Projects</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../software/index.html"> 
+<span class="menu-text">Software</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="../../people/index.html"> 
 <span class="menu-text">People</span></a>
   </li>  
@@ -334,7 +345,7 @@ ul.task-list li input[type="checkbox"] {
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../../opportunities/index.html"> 
-<span class="menu-text">Opportunities</span></a>
+<span class="menu-text">Join us</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../../contact.html"> 
@@ -352,7 +363,7 @@ ul.task-list li input[type="checkbox"] {
 </header>
 <!-- content -->
 <header id="title-block-header" class="quarto-title-block default page-columns">
-<div id="title-block-header-title" class="quarto-title page-columns page-full page-layout-full featured-image p-4" style="background-image: url(featured.png), url(featured.jpg), url(../featured.jpg);">
+<div id="title-block-header-title" class="quarto-title page-columns page-full page-layout-full featured-image p-4">
 <h1 class="title">Autonomous battery research: Principles of heuristic operando experimentation</h1>
     <div class="quarto-categories">
         <div class="quarto-category">Autonomous experimentation</div>
@@ -375,7 +386,7 @@ ul.task-list li input[type="checkbox"] {
     <div>
     <div class="quarto-title-meta-heading">Authors</div>
     <div class="quarto-title-meta-contents">
-             <p>Emily Lu </p>
+             <p><b>Emily Lu</b> </p>
              <p>Gabriel Perez </p>
              <p>Peter Baker </p>
              <p>Daniel Irving </p>
@@ -385,7 +396,7 @@ ul.task-list li input[type="checkbox"] {
              <p>Thomas F. Headen </p>
              <p>Miguel Gomez-Gonzalez </p>
              <p>Connor Wright </p>
-             <p>Calum Green </p>
+             <p><b>Calum Green</b> </p>
              <p>Robert Scott Young </p>
              <p>Oleg Kirichek </p>
              <p>Ali Mortazavi </p>
@@ -432,12 +443,18 @@ ul.task-list li input[type="checkbox"] {
 <div class="quarto-title"> 
 -->
 <!-- <header id="title-block-header" class="quarto-title-block default page-columns"> -->
-<!-- <div class="quarto-title page-columns page-full featured-image p-4" style="background-image: url(featured.png), url(featured.jpg), url(../featured.jpg);"> -->
+<!-- <div class="quarto-title page-columns page-full featured-image p-4" > -->
 
 
 
 <section id="summary" class="level2">
 <h2 class="anchored" data-anchor-id="summary">Summary</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="figure.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Conventional operando measures on a fixed schedule and misses the failure precursor. In heuristic operando, an inference engine trained on digital twins predicts it and triggers tomography."><img src="figure.jpg" class="img-fluid figure-img" alt="Two voltage traces comparing pre-programmed tomography, which misses a failure precursor, with AI-triggered tomography that captures it"></a></p>
+<figcaption>Conventional operando measures on a fixed schedule and misses the failure precursor. In heuristic operando, an inference engine trained on digital twins predicts it and triggers tomography.</figcaption>
+</figure>
+</div>
 <p>Operando battery experiments usually run on fixed schedules, so they tend to miss rare, fast events like dendrite initiation. Using the operando toolkit at the Rutherford Appleton Laboratory as a case study, this paper looks at why, in terms of reliability, representativeness and reproducibility.</p>
 <p>It proposes heuristic operando experiments, where an AI pilot uses physics-based digital twins to predict where and when failure will start and steers the instrument there, rather than reacting to what it has already seen. It also proposes an entropy-based measure of how much is learned per photon, neutron or muon, so that measurements are made at the moments that matter, with less beam damage and less redundant data.</p>
 
@@ -997,6 +1014,38 @@ ul.task-list li input[type="checkbox"] {
     </div>
   </div>
 </footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 

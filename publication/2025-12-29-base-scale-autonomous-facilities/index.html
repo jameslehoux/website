@@ -8,7 +8,7 @@
 
 <meta name="author" content="James Le Houx">
 <meta name="dcterms.date" content="2025-12-29">
-<meta name="description" content="A 6-level taxonomy (BASE Scale) for benchmarking autonomy in scientific experiments, specifically adapted for the unique constraints of Large-Scale User Facilities.">
+<meta name="description" content="A six-level taxonomy for how autonomous an experiment at a large-scale user facility is. Called the BASE Scale in this preprint and Facility Autonomy Levels (FAL) in the revised version.">
 
 <title>Benchmarking Autonomy in Scientific Experiments: A Hierarchical Taxonomy for Autonomous Large-Scale Facilities – BASE Lab</title>
 <style>
@@ -52,13 +52,16 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-a75afc85fb585d9fba9d0adf5201d392.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-3d7aac03db7886cc07e3e87f4e1b525b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../site_libs/bootstrap/bootstrap-dark-44d6d428b8fad000f8754daebf8538d0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../../site_libs/bootstrap/bootstrap-3d7aac03db7886cc07e3e87f4e1b525b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-6ef4955ef30f27f8f04d54926d559806.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-dark-b9165de4e3d028ae0bbee94c980b4393.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../../site_libs/bootstrap/bootstrap-6ef4955ef30f27f8f04d54926d559806.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../../site_libs/quarto-contrib/fontawesome6-1.2.0/all.min.css" rel="stylesheet">
 <link href="../../site_libs/quarto-contrib/fontawesome6-1.2.0/latex-fontsize.css" rel="stylesheet">
 <link href="../../site_libs/quarto-contrib/academicons-1.9.2/all.css" rel="stylesheet">
 <link href="../../site_libs/quarto-contrib/academicons-1.9.2/size.css" rel="stylesheet">
+<script src="../../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -92,14 +95,14 @@ ul.task-list li input[type="checkbox"] {
 
 
 <meta property="og:title" content="Benchmarking Autonomy in Scientific Experiments: A Hierarchical Taxonomy for Autonomous Large-Scale Facilities">
-<meta property="og:description" content="A 6-level taxonomy (BASE Scale) for benchmarking autonomy in scientific experiments, specifically adapted for the unique constraints of Large-Scale User Facilities.">
-<meta property="og:image" content="https://jameslehoux.com/publication/featured.jpg">
+<meta property="og:description" content="A six-level taxonomy for how autonomous an experiment at a large-scale user facility is. Called the BASE Scale in this preprint and Facility Autonomy Levels (FAL) in the revised version.">
+<meta property="og:image" content="https://jameslehoux.com/publication/2025-12-29-base-scale-autonomous-facilities/figure.jpg">
 <meta property="og:site_name" content="BASE Lab">
-<meta property="og:image:height" content="1067">
-<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="720">
+<meta property="og:image:width" content="1280">
 <meta name="twitter:title" content="Benchmarking Autonomy in Scientific Experiments: A Hierarchical Taxonomy for Autonomous Large-Scale Facilities">
-<meta name="twitter:description" content="A 6-level taxonomy (BASE Scale) for benchmarking autonomy in scientific experiments, specifically adapted for the unique constraints of Large-Scale User Facilities.">
-<meta name="twitter:image" content="https://jameslehoux.com/publication/featured.jpg">
+<meta name="twitter:description" content="A six-level taxonomy for how autonomous an experiment at a large-scale user facility is. Called the BASE Scale in this preprint and Facility Autonomy Levels (FAL) in the revised version.">
+<meta name="twitter:image" content="https://jameslehoux.com/publication/2025-12-29-base-scale-autonomous-facilities/figure.jpg">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
@@ -277,7 +280,7 @@ ul.task-list li input[type="checkbox"] {
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top quarto-banner">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+    <nav class="navbar navbar-expand-xl " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="../../index.html" class="navbar-brand navbar-brand-logo">
@@ -298,6 +301,14 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Research</span></a>
   </li>  
   <li class="nav-item">
+    <a class="nav-link" href="../../projects/index.html"> 
+<span class="menu-text">Projects</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../software/index.html"> 
+<span class="menu-text">Software</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="../../people/index.html"> 
 <span class="menu-text">People</span></a>
   </li>  
@@ -311,7 +322,7 @@ ul.task-list li input[type="checkbox"] {
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../../opportunities/index.html"> 
-<span class="menu-text">Opportunities</span></a>
+<span class="menu-text">Join us</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../../contact.html"> 
@@ -329,7 +340,7 @@ ul.task-list li input[type="checkbox"] {
 </header>
 <!-- content -->
 <header id="title-block-header" class="quarto-title-block default page-columns">
-<div id="title-block-header-title" class="quarto-title page-columns page-full page-layout-full featured-image p-4" style="background-image: url(featured.png), url(featured.jpg), url(../featured.jpg);">
+<div id="title-block-header-title" class="quarto-title page-columns page-full page-layout-full featured-image p-4">
 <h1 class="title">Benchmarking Autonomy in Scientific Experiments: A Hierarchical Taxonomy for Autonomous Large-Scale Facilities</h1>
     <div class="quarto-categories">
         <div class="quarto-category">Autonomous experimentation</div>
@@ -342,7 +353,7 @@ ul.task-list li input[type="checkbox"] {
 
 <div>
   <div id="title-block-title-desc" class="description pt-4">
-    A 6-level taxonomy (BASE Scale) for benchmarking autonomy in scientific experiments, specifically adapted for the unique constraints of Large-Scale User Facilities.
+    A six-level taxonomy for how autonomous an experiment at a large-scale user facility is. Called the BASE Scale in this preprint and Facility Autonomy Levels (FAL) in the revised version.
   </div>
 </div>
 
@@ -386,14 +397,20 @@ ul.task-list li input[type="checkbox"] {
 <div class="quarto-title"> 
 -->
 <!-- <header id="title-block-header" class="quarto-title-block default page-columns"> -->
-<!-- <div class="quarto-title page-columns page-full featured-image p-4" style="background-image: url(featured.png), url(featured.jpg), url(../featured.jpg);"> -->
+<!-- <div class="quarto-title page-columns page-full featured-image p-4" > -->
 
 
 
 <section id="summary" class="level2">
 <h2 class="anchored" data-anchor-id="summary">Summary</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="figure.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="The six levels, from manual operation to autonomous generative physics. The inference barrier sits between Level 2 and Level 3."><img src="figure.jpg" class="img-fluid figure-img" alt="Staircase diagram of autonomy levels 0 to 5 plotted as machine agency against cognitive complexity, with the inference barrier between levels 2 and 3"></a></p>
+<figcaption>The six levels, from manual operation to autonomous generative physics. The inference barrier sits between Level 2 and Level 3.</figcaption>
+</figure>
+</div>
 <p>Autonomy scales for self-driving labs mostly assume the people running the lab own the equipment and the samples. At a user facility the agent has to work on someone else’s experiment from the first shot, with no time to learn on the job.</p>
-<p>This paper proposes the BASE Scale, six levels from 0 to 5 adapted to that setting. Level 3, the inference barrier, is where decisions move from simple scalar feedback to semantic digital twins, and where latency becomes the limiting factor. The scale is meant to give facilities and funders a common way to describe how autonomous a workflow is and what risk comes with it.</p>
+<p>This paper proposes a six-level scale, from 0 to 5, adapted to that setting. The preprint calls it the BASE Scale. In the revised version it is renamed Facility Autonomy Levels (FAL). Level 3, the inference barrier, is where decisions move from simple scalar feedback to semantic digital twins, and where latency becomes the limiting factor. The scale is meant to give facilities and funders a common way to describe how autonomous a workflow is and what risk comes with it.</p>
 
 
 </section>
@@ -951,6 +968,38 @@ ul.task-list li input[type="checkbox"] {
     </div>
   </div>
 </footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 

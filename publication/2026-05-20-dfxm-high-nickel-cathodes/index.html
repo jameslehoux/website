@@ -9,8 +9,8 @@
 <meta name="author" content="James Le Houx">
 <meta name="author" content="Jaimini Jessica Mistry">
 <meta name="author" content="Yaozhu Li">
-<meta name="author" content="L. Lesage">
-<meta name="author" content="S. Staeck">
+<meta name="author" content="Louis Lesage">
+<meta name="author" content="Steffen Staeck">
 <meta name="author" content="Robert Bird">
 <meta name="author" content="Dominic Spencer-Jolly">
 <meta name="dcterms.date" content="2026-05-20">
@@ -58,13 +58,16 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-a75afc85fb585d9fba9d0adf5201d392.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-3d7aac03db7886cc07e3e87f4e1b525b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../../site_libs/bootstrap/bootstrap-dark-44d6d428b8fad000f8754daebf8538d0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../../site_libs/bootstrap/bootstrap-3d7aac03db7886cc07e3e87f4e1b525b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-6ef4955ef30f27f8f04d54926d559806.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-dark-b9165de4e3d028ae0bbee94c980b4393.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../../site_libs/bootstrap/bootstrap-6ef4955ef30f27f8f04d54926d559806.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../../site_libs/quarto-contrib/fontawesome6-1.2.0/all.min.css" rel="stylesheet">
 <link href="../../site_libs/quarto-contrib/fontawesome6-1.2.0/latex-fontsize.css" rel="stylesheet">
 <link href="../../site_libs/quarto-contrib/academicons-1.9.2/all.css" rel="stylesheet">
 <link href="../../site_libs/quarto-contrib/academicons-1.9.2/size.css" rel="stylesheet">
+<script src="../../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -99,13 +102,13 @@ ul.task-list li input[type="checkbox"] {
 
 <meta property="og:title" content="The topographic origin of chemomechanical failure in high-nickel cathodes revealed by operando dark-field X-ray microscopy">
 <meta property="og:description" content="Operando dark-field X-ray microscopy of single NMC811 particles, showing that a surface groove sets where a dislocation wall forms during charging.">
-<meta property="og:image" content="https://jameslehoux.com/publication/featured.jpg">
+<meta property="og:image" content="https://jameslehoux.com/publication/2026-05-20-dfxm-high-nickel-cathodes/figure.jpg">
 <meta property="og:site_name" content="BASE Lab">
-<meta property="og:image:height" content="1067">
-<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="1600">
+<meta property="og:image:width" content="1521">
 <meta name="twitter:title" content="The topographic origin of chemomechanical failure in high-nickel cathodes revealed by operando dark-field X-ray microscopy">
 <meta name="twitter:description" content="Operando dark-field X-ray microscopy of single NMC811 particles, showing that a surface groove sets where a dislocation wall forms during charging.">
-<meta name="twitter:image" content="https://jameslehoux.com/publication/featured.jpg">
+<meta name="twitter:image" content="https://jameslehoux.com/publication/2026-05-20-dfxm-high-nickel-cathodes/figure.jpg">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
@@ -283,7 +286,7 @@ ul.task-list li input[type="checkbox"] {
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top quarto-banner">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+    <nav class="navbar navbar-expand-xl " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="../../index.html" class="navbar-brand navbar-brand-logo">
@@ -304,6 +307,14 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">Research</span></a>
   </li>  
   <li class="nav-item">
+    <a class="nav-link" href="../../projects/index.html"> 
+<span class="menu-text">Projects</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../software/index.html"> 
+<span class="menu-text">Software</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="../../people/index.html"> 
 <span class="menu-text">People</span></a>
   </li>  
@@ -317,7 +328,7 @@ ul.task-list li input[type="checkbox"] {
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../../opportunities/index.html"> 
-<span class="menu-text">Opportunities</span></a>
+<span class="menu-text">Join us</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../../contact.html"> 
@@ -335,7 +346,7 @@ ul.task-list li input[type="checkbox"] {
 </header>
 <!-- content -->
 <header id="title-block-header" class="quarto-title-block default page-columns">
-<div id="title-block-header-title" class="quarto-title page-columns page-full page-layout-full featured-image p-4" style="background-image: url(featured.png), url(featured.jpg), url(../featured.jpg);">
+<div id="title-block-header-title" class="quarto-title page-columns page-full page-layout-full featured-image p-4">
 <h1 class="title">The topographic origin of chemomechanical failure in high-nickel cathodes revealed by operando dark-field X-ray microscopy</h1>
     <div class="quarto-categories">
         <div class="quarto-category">Dark-field X-ray microscopy (DFXM)</div>
@@ -360,8 +371,8 @@ ul.task-list li input[type="checkbox"] {
              <p><b>James Le Houx</b> <a href="https://orcid.org/0000-0002-1576-0673" class="quarto-title-author-orcid" aria-label="ORCID profile for <b>James Le Houx</b>"> <img alt="" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAA2ZpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuMC1jMDYwIDYxLjEzNDc3NywgMjAxMC8wMi8xMi0xNzozMjowMCAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0UmVmPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VSZWYjIiB4bWxuczp4bXA9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC8iIHhtcE1NOk9yaWdpbmFsRG9jdW1lbnRJRD0ieG1wLmRpZDo1N0NEMjA4MDI1MjA2ODExOTk0QzkzNTEzRjZEQTg1NyIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDozM0NDOEJGNEZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDozM0NDOEJGM0ZGNTcxMUUxODdBOEVCODg2RjdCQ0QwOSIgeG1wOkNyZWF0b3JUb29sPSJBZG9iZSBQaG90b3Nob3AgQ1M1IE1hY2ludG9zaCI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkZDN0YxMTc0MDcyMDY4MTE5NUZFRDc5MUM2MUUwNEREIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOjU3Q0QyMDgwMjUyMDY4MTE5OTRDOTM1MTNGNkRBODU3Ii8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+84NovQAAAR1JREFUeNpiZEADy85ZJgCpeCB2QJM6AMQLo4yOL0AWZETSqACk1gOxAQN+cAGIA4EGPQBxmJA0nwdpjjQ8xqArmczw5tMHXAaALDgP1QMxAGqzAAPxQACqh4ER6uf5MBlkm0X4EGayMfMw/Pr7Bd2gRBZogMFBrv01hisv5jLsv9nLAPIOMnjy8RDDyYctyAbFM2EJbRQw+aAWw/LzVgx7b+cwCHKqMhjJFCBLOzAR6+lXX84xnHjYyqAo5IUizkRCwIENQQckGSDGY4TVgAPEaraQr2a4/24bSuoExcJCfAEJihXkWDj3ZAKy9EJGaEo8T0QSxkjSwORsCAuDQCD+QILmD1A9kECEZgxDaEZhICIzGcIyEyOl2RkgwAAhkmC+eAm0TAAAAABJRU5ErkJggg=="></a></p>
              <p>Jaimini Jessica Mistry </p>
              <p>Yaozhu Li </p>
-             <p>L. Lesage </p>
-             <p>S. Staeck </p>
+             <p>Louis Lesage </p>
+             <p>Steffen Staeck </p>
              <p>Robert Bird </p>
              <p>Dominic Spencer-Jolly </p>
           </div>
@@ -397,12 +408,18 @@ ul.task-list li input[type="checkbox"] {
 <div class="quarto-title"> 
 -->
 <!-- <header id="title-block-header" class="quarto-title-block default page-columns"> -->
-<!-- <div class="quarto-title page-columns page-full featured-image p-4" style="background-image: url(featured.png), url(featured.jpg), url(../featured.jpg);"> -->
+<!-- <div class="quarto-title page-columns page-full featured-image p-4" > -->
 
 
 
 <section id="summary" class="level2">
 <h2 class="anchored" data-anchor-id="summary">Summary</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="figure.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Operando DFXM of a single NMC811 particle at 3.6 V, and at 3.9 V when the dislocation wall forms. The lattice rotation profile across the particle develops a sharp step at the boundary. From Le Houx et al., ChemRxiv (2026), CC BY 4.0."><img src="figure.jpg" class="img-fluid figure-img" alt="Voltage curve, strain-spread and lattice tilt maps of a single particle at two voltages, and lattice rotation profiles"></a></p>
+<figcaption>Operando DFXM of a single NMC811 particle at 3.6 V, and at 3.9 V when the dislocation wall forms. The lattice rotation profile across the particle develops a sharp step at the boundary. From Le Houx et al., ChemRxiv (2026), CC BY 4.0.</figcaption>
+</figure>
+</div>
 <p>High-nickel cathodes like NMC811 change volume unevenly as they charge, and the strain this causes limits their life. Here operando dark-field X-ray microscopy is used on a battery material for the first time, imaging strain and defects inside a single NMC811 primary particle while it cycles.</p>
 <p>A dislocation wall formed at a groove that was already on the particle surface. The local stress there reached about 100 MPa, above the yield strength, while the rest of the particle stayed elastic. Failure started from the surface topography rather than at random, which points to smooth, flaw-free particle surfaces as a design target alongside chemical stability.</p>
 
@@ -962,6 +979,38 @@ ul.task-list li input[type="checkbox"] {
     </div>
   </div>
 </footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 

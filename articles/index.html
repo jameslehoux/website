@@ -6,7 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Writing on science, engineering, and the future of autonomous experimentation.">
+<meta name="description" content="Notes on our papers, the lab and the facilities we depend on.">
 
 <title>Articles – BASE Lab</title>
 <style>
@@ -52,9 +52,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-a75afc85fb585d9fba9d0adf5201d392.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-3d7aac03db7886cc07e3e87f4e1b525b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-44d6d428b8fad000f8754daebf8538d0.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-3d7aac03db7886cc07e3e87f4e1b525b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-6ef4955ef30f27f8f04d54926d559806.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-b9165de4e3d028ae0bbee94c980b4393.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-6ef4955ef30f27f8f04d54926d559806.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../site_libs/quarto-contrib/fontawesome6-1.2.0/all.min.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/fontawesome6-1.2.0/latex-fontsize.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/academicons-1.9.2/all.css" rel="stylesheet">
@@ -96,7 +96,7 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-title','listing-author','listing-categories','listing-date','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-title','listing-date','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
       
       searchColumns: ["listing-date","listing-title","listing-author","listing-subtitle","listing-image","listing-description"],
     };
@@ -145,14 +145,14 @@ window.Quarto = {
 
 <link rel="stylesheet" href="../assets/listing-default.css">
 <meta property="og:title" content="Articles">
-<meta property="og:description" content="Writing on science, engineering, and the future of autonomous experimentation.">
-<meta property="og:image" content="https://jameslehoux.com/articles/featured.jpg">
+<meta property="og:description" content="Notes on our papers, the lab and the facilities we depend on.">
+<meta property="og:image" content="https://jameslehoux.com/assets/xrf_map.jpg">
 <meta property="og:site_name" content="BASE Lab">
-<meta property="og:image:height" content="1067">
-<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="800">
+<meta property="og:image:width" content="799">
 <meta name="twitter:title" content="Articles">
-<meta name="twitter:description" content="Writing on science, engineering, and the future of autonomous experimentation.">
-<meta name="twitter:image" content="https://jameslehoux.com/articles/featured.jpg">
+<meta name="twitter:description" content="Notes on our papers, the lab and the facilities we depend on.">
+<meta name="twitter:image" content="https://jameslehoux.com/assets/xrf_map.jpg">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
@@ -330,7 +330,7 @@ window.Quarto = {
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top quarto-banner">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+    <nav class="navbar navbar-expand-xl " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="../index.html" class="navbar-brand navbar-brand-logo">
@@ -351,6 +351,14 @@ window.Quarto = {
 <span class="menu-text">Research</span></a>
   </li>  
   <li class="nav-item">
+    <a class="nav-link" href="../projects/index.html"> 
+<span class="menu-text">Projects</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../software/index.html"> 
+<span class="menu-text">Software</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="../people/index.html"> 
 <span class="menu-text">People</span></a>
   </li>  
@@ -364,7 +372,7 @@ window.Quarto = {
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../opportunities/index.html"> 
-<span class="menu-text">Opportunities</span></a>
+<span class="menu-text">Join us</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="../contact.html"> 
@@ -382,13 +390,13 @@ window.Quarto = {
 </header>
 <!-- content -->
 <header id="title-block-header" class="quarto-title-block default page-columns">
-<div id="title-block-header-title" class="quarto-title page-columns page-full page-layout-full featured-image p-4" style="background-image: url(featured.png), url(featured.jpg), url(../featured.jpg);">
+<div id="title-block-header-title" class="quarto-title page-columns page-full page-layout-full featured-image p-4">
 <h1 class="title">Articles</h1>
 </div>
 
 <div>
   <div id="title-block-title-desc" class="description pt-4">
-    Writing on science, engineering, and the future of autonomous experimentation.
+    Notes on our papers, the lab and the facilities we depend on.
   </div>
 </div>
 
@@ -417,7 +425,7 @@ window.Quarto = {
 <div class="quarto-title"> 
 -->
 <!-- <header id="title-block-header" class="quarto-title-block default page-columns"> -->
-<!-- <div class="quarto-title page-columns page-full featured-image p-4" style="background-image: url(featured.png), url(featured.jpg), url(../featured.jpg);"> -->
+<!-- <div class="quarto-title page-columns page-full featured-image p-4" > -->
 
 
 
@@ -427,7 +435,527 @@ window.Quarto = {
 
 <div class="quarto-listing quarto-listing-container-default" id="listing-listing">
 <div class="list quarto-listing-default">
-<div class="quarto-post image-left" data-index="0" data-categories="U2NpZW5jZSUyMGNvbW11bmljYXRpb24lMkNCaW9tZWNoYW5pY3MlMkNTeW5jaHJvdHJvbiUyMHNjaWVuY2UlMkNTb2lsJTIwcGh5c2ljcw==" data-listing-date-sort="1754438400000" data-listing-file-modified-sort="1796152745784" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="912">
+<div class="quarto-post image-left" data-index="0" data-categories="RmFjaWxpdGllcyUyQ1NjaWVuY2UlMjBwb2xpY3klMkNBdXRvbm9tb3VzJTIwZXhwZXJpbWVudGF0aW9u" data-listing-date-sort="1795478400000" data-listing-file-modified-sort="1796154683395" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="258">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="../articles/2026-11-24-diad-autonomous-and-closure/index.html" class="no-external-icon">An autonomous experiment on DIAD, and then DIAD closes</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('RmFjaWxpdGllcw=='); return false;">Facilities</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('U2NpZW5jZSUyMHBvbGljeQ=='); return false;">Science policy</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('QXV0b25vbW91cyUyMGV4cGVyaW1lbnRhdGlvbg=='); return false;">Autonomous experimentation</div>
+
+</div>
+<div class="listing-description">
+<a href="../articles/2026-11-24-diad-autonomous-and-closure/index.html" class="no-external-icon">
+<p>In February 2027 we run one of the UK’s first autonomous X-ray experiments. A month later the instrument is mothballed.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="../articles/2026-11-24-diad-autonomous-and-closure/index.html" class="no-external-icon">
+<div class="listing-date">
+Nov 24, 2026
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-left" data-index="1" data-categories="U29saWQtc3RhdGUlMjBiYXR0ZXJpZXMlMkNPcGVyYW5kbyUyMGFuYWx5c2lz" data-listing-date-sort="1794268800000" data-listing-file-modified-sort="1796154683395" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="101">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="../articles/2026-11-10-lithium-cracking-electrolyte/index.html" class="no-external-icon">Watching lithium crack a solid electrolyte</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('U29saWQtc3RhdGUlMjBiYXR0ZXJpZXM='); return false;">Solid-state batteries</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('T3BlcmFuZG8lMjBhbmFseXNpcw=='); return false;">Operando analysis</div>
+
+</div>
+<div class="listing-description">
+<a href="../articles/2026-11-10-lithium-cracking-electrolyte/index.html" class="no-external-icon">
+<p>Tomography and diffraction on the same operating solid-state cell, at the same time. New paper in Small with PSI.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="../articles/2026-11-10-lithium-cracking-electrolyte/index.html" class="no-external-icon">
+<div class="listing-date">
+Nov 10, 2026
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-left" data-index="2" data-categories="QXN0cm9iaW9sb2d5JTJDWC1yYXklMjB0b21vZ3JhcGh5JTIwKFhDVCk=" data-listing-date-sort="1793059200000" data-listing-file-modified-sort="1796154683395" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="232">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="../articles/2026-10-27-natron-enceladus/index.html" class="no-external-icon">Natron as a target on Enceladus</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('QXN0cm9iaW9sb2d5'); return false;">Astrobiology</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('WC1yYXklMjB0b21vZ3JhcGh5JTIwKFhDVCk='); return false;">X-ray tomography (XCT)</div>
+
+</div>
+<div class="listing-description">
+<a href="../articles/2026-10-27-natron-enceladus/index.html" class="no-external-icon">
+<p>Our paper showing that natron could trap and protect ocean fluid from Enceladus is out in Communications Earth &amp; Environment.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="../articles/2026-10-27-natron-enceladus/index.html" class="no-external-icon">
+<div class="listing-date">
+Oct 27, 2026
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-left" data-index="3" data-categories="TWFjaGluZSUyMGxlYXJuaW5nJTIwKE1MKSUyQ0JvbmUlMjBtZWNoYW5pY3M=" data-listing-date-sort="1790812800000" data-listing-file-modified-sort="1796154683395" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="183">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="../articles/2026-10-01-bonegraph/index.html" class="no-external-icon">BoneGraph: a small, local AI for bone science</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('TWFjaGluZSUyMGxlYXJuaW5nJTIwKE1MKQ=='); return false;">Machine learning (ML)</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('Qm9uZSUyMG1lY2hhbmljcw=='); return false;">Bone mechanics</div>
+
+</div>
+<div class="listing-description">
+<a href="../articles/2026-10-01-bonegraph/index.html" class="no-external-icon">
+<p>Most AI tools for science are big general models behind an API. With BoneGraph we went the other way.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="../articles/2026-10-01-bonegraph/index.html" class="no-external-icon">
+<div class="listing-date">
+Oct 1, 2026
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-left" data-index="4" data-categories="QXV0b25vbW91cyUyMGV4cGVyaW1lbnRhdGlvbiUyQ0RhdGElMjBzdGFuZGFyZHM=" data-listing-date-sort="1790294400000" data-listing-file-modified-sort="1796154683394" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="197">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="../articles/2026-09-25-faraday-2026-ai-session/index.html" class="no-external-icon">Standing room only: AI at Faraday 2026</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('QXV0b25vbW91cyUyMGV4cGVyaW1lbnRhdGlvbg=='); return false;">Autonomous experimentation</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('RGF0YSUyMHN0YW5kYXJkcw=='); return false;">Data standards</div>
+
+</div>
+<div class="listing-description">
+<a href="../articles/2026-09-25-faraday-2026-ai-session/index.html" class="no-external-icon">
+<p>We ran an AI session at the Faraday Institution conference for the first time. The hard part of connecting labs is semantic, not technical.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="../articles/2026-09-25-faraday-2026-ai-session/index.html" class="no-external-icon">
+<div class="listing-date">
+Sep 25, 2026
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-left" data-index="5" data-categories="RGF0YSUyMHN0YW5kYXJkcyUyQ09wZXJhbmRvJTIwYW5hbHlzaXM=" data-listing-date-sort="1788220800000" data-listing-file-modified-sort="1796154683394" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="100">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="../articles/2026-09-01-standardising-operando-diffraction/index.html" class="no-external-icon">Standardising operando battery diffraction</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('RGF0YSUyMHN0YW5kYXJkcw=='); return false;">Data standards</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('T3BlcmFuZG8lMjBhbmFseXNpcw=='); return false;">Operando analysis</div>
+
+</div>
+<div class="listing-description">
+<a href="../articles/2026-09-01-standardising-operando-diffraction/index.html" class="no-external-icon">
+<p>New perspective in ACS Energy Letters (Editors’ Choice) on NeXus definitions for operando battery diffraction.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="../articles/2026-09-01-standardising-operando-diffraction/index.html" class="no-external-icon">
+<div class="listing-date">
+Sep 1, 2026
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-left" data-index="6" data-categories="U2NpZW5jZSUyMHBvbGljeSUyQ0ZhY2lsaXRpZXM=" data-listing-date-sort="1785542400000" data-listing-file-modified-sort="1796154683394" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="164">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="../articles/2026-08-01-science-superpower-or-client-state/index.html" class="no-external-icon">Science superpower, or science client state?</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('U2NpZW5jZSUyMHBvbGljeQ=='); return false;">Science policy</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('RmFjaWxpdGllcw=='); return false;">Facilities</div>
+
+</div>
+<div class="listing-description">
+<a href="../articles/2026-08-01-science-superpower-or-client-state/index.html" class="no-external-icon">
+<p>My piece for Research Professional News on the STFC prioritisation outcomes: the AI investment and the facilities being cut are one pipeline.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="../articles/2026-08-01-science-superpower-or-client-state/index.html" class="no-external-icon">
+<div class="listing-date">
+Aug 1, 2026
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-left" data-index="7" data-categories="QmF0dGVyeSUyMGVsZWN0cm9kZXMlMkNPcGVyYW5kbyUyMGFuYWx5c2lz" data-listing-date-sort="1782864000000" data-listing-file-modified-sort="1796154683394" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="131">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="../articles/2026-07-01-graded-bilayer-electrodes/index.html" class="no-external-icon">Thick electrodes without the transport penalty</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('QmF0dGVyeSUyMGVsZWN0cm9kZXM='); return false;">Battery electrodes</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('T3BlcmFuZG8lMjBhbmFseXNpcw=='); return false;">Operando analysis</div>
+
+</div>
+<div class="listing-description">
+<a href="../articles/2026-07-01-graded-bilayer-electrodes/index.html" class="no-external-icon">
+<p>Coating standard NMC111 in two layers graded by particle size keeps the whole electrode active.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="../articles/2026-07-01-graded-bilayer-electrodes/index.html" class="no-external-icon">
+<div class="listing-date">
+Jul 1, 2026
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-left" data-index="8" data-categories="UXVhbnR1bSUyMGNvbXB1dGluZyUyQ01hY2hpbmUlMjBsZWFybmluZyUyMChNTCk=" data-listing-date-sort="1780272000000" data-listing-file-modified-sort="1796154683394" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="186">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="../articles/2026-06-01-quantum-kernels-micro-ct/index.html" class="no-external-icon">Can quantum kernels keep up on micro-CT?</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('UXVhbnR1bSUyMGNvbXB1dGluZw=='); return false;">Quantum computing</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('TWFjaGluZSUyMGxlYXJuaW5nJTIwKE1MKQ=='); return false;">Machine learning (ML)</div>
+
+</div>
+<div class="listing-description">
+<a href="../articles/2026-06-01-quantum-kernels-micro-ct/index.html" class="no-external-icon">
+<p>It depends almost entirely on how you shrink the data before it goes into the quantum circuit.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="../articles/2026-06-01-quantum-kernels-micro-ct/index.html" class="no-external-icon">
+<div class="listing-date">
+Jun 1, 2026
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-left" data-index="9" data-categories="TWFjaGluZSUyMGxlYXJuaW5nJTIwKE1MKSUyQ0JvbmUlMjBtZWNoYW5pY3M=" data-listing-date-sort="1777593600000" data-listing-file-modified-sort="1796154683394" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="96">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="../articles/2026-05-01-d2im-strain/index.html" class="no-external-icon">Predicting strain directly from X-ray CT</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('TWFjaGluZSUyMGxlYXJuaW5nJTIwKE1MKQ=='); return false;">Machine learning (ML)</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('Qm9uZSUyMG1lY2hhbmljcw=='); return false;">Bone mechanics</div>
+
+</div>
+<div class="listing-description">
+<a href="../articles/2026-05-01-d2im-strain/index.html" class="no-external-icon">
+<p>D2IM-Strain skips the numerical differentiation step that adds noise in digital volume correlation.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="../articles/2026-05-01-d2im-strain/index.html" class="no-external-icon">
+<div class="listing-date">
+May 1, 2026
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-left" data-index="10" data-categories="RmFjaWxpdGllcyUyQ09wZXJhbmRvJTIwYW5hbHlzaXM=" data-listing-date-sort="1774483200000" data-listing-file-modified-sort="1796154683394" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="304">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="../articles/2026-03-26-acs-spring-federated-beamline/index.html" class="no-external-icon">A town hall on the 3Rs at ACS Spring 2026</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('RmFjaWxpdGllcw=='); return false;">Facilities</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('T3BlcmFuZG8lMjBhbmFseXNpcw=='); return false;">Operando analysis</div>
+
+</div>
+<div class="listing-description">
+<a href="../articles/2026-03-26-acs-spring-federated-beamline/index.html" class="no-external-icon">
+<p>A cancellation in our Large-Scale Facilities symposium turned into an open discussion on reliability, representativeness and reproducibility.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="../articles/2026-03-26-acs-spring-federated-beamline/index.html" class="no-external-icon">
+<div class="listing-date">
+Mar 26, 2026
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-left" data-index="11" data-categories="U2NpZW5jZSUyMHBvbGljeSUyQ0ZhY2lsaXRpZXM=" data-listing-date-sort="1771545600000" data-listing-file-modified-sort="1796154683394" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="202">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="../articles/2026-02-20-facilities-not-a-cost-centre/index.html" class="no-external-icon">Facilities are not a cost centre</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('U2NpZW5jZSUyMHBvbGljeQ=='); return false;">Science policy</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('RmFjaWxpdGllcw=='); return false;">Facilities</div>
+
+</div>
+<div class="listing-description">
+<a href="../articles/2026-02-20-facilities-not-a-cost-centre/index.html" class="no-external-icon">
+<p>STFC facilities are not separate from the UK’s AI and Net Zero priorities. They are the engine room that underpins them.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="../articles/2026-02-20-facilities-not-a-cost-centre/index.html" class="no-external-icon">
+<div class="listing-date">
+Feb 20, 2026
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-left" data-index="12" data-categories="QXV0b25vbW91cyUyMGV4cGVyaW1lbnRhdGlvbiUyQ0ZhY2lsaXRpZXM=" data-listing-date-sort="1769731200000" data-listing-file-modified-sort="1796154683394" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="151">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="../articles/2026-01-30-level-2-reflexive-beamline/index.html" class="no-external-icon">A Level 2 beamline at I13-2</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('QXV0b25vbW91cyUyMGV4cGVyaW1lbnRhdGlvbg=='); return false;">Autonomous experimentation</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('RmFjaWxpdGllcw=='); return false;">Facilities</div>
+
+</div>
+<div class="listing-description">
+<a href="../articles/2026-01-30-level-2-reflexive-beamline/index.html" class="no-external-icon">
+<p>Back on the I13-2 robot. It auto-centres and triggers tomography, but it has no idea what it is measuring.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="../articles/2026-01-30-level-2-reflexive-beamline/index.html" class="no-external-icon">
+<div class="listing-date">
+Jan 30, 2026
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-left" data-index="13" data-categories="QXV0b25vbW91cyUyMGV4cGVyaW1lbnRhdGlvbiUyQ1RheG9ub215" data-listing-date-sort="1768867200000" data-listing-file-modified-sort="1796154683394" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="126">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="../articles/2026-01-20-autonomy-taxonomy/index.html" class="no-external-icon">“Autonomous” means everything and nothing</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('QXV0b25vbW91cyUyMGV4cGVyaW1lbnRhdGlvbg=='); return false;">Autonomous experimentation</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('VGF4b25vbXk='); return false;">Taxonomy</div>
+
+</div>
+<div class="listing-description">
+<a href="../articles/2026-01-20-autonomy-taxonomy/index.html" class="no-external-icon">
+<p>A six-level taxonomy for experimental agency at user facilities, built around the inference barrier and the liability threshold.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="../articles/2026-01-20-autonomy-taxonomy/index.html" class="no-external-icon">
+<div class="listing-date">
+Jan 20, 2026
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-left" data-index="14" data-categories="QXV0b25vbW91cyUyMGV4cGVyaW1lbnRhdGlvbiUyQ09wZXJhbmRvJTIwYW5hbHlzaXM=" data-listing-date-sort="1768176000000" data-listing-file-modified-sort="1796154683394" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="203">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="../articles/2026-01-12-heuristic-operando/index.html" class="no-external-icon">Measuring insight, not terabytes</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('QXV0b25vbW91cyUyMGV4cGVyaW1lbnRhdGlvbg=='); return false;">Autonomous experimentation</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('T3BlcmFuZG8lMjBhbmFseXNpcw=='); return false;">Operando analysis</div>
+
+</div>
+<div class="listing-description">
+<a href="../articles/2026-01-12-heuristic-operando/index.html" class="no-external-icon">
+<p>Heuristic operando experiments, and a metric for information gained per photon, neutron or muon.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="../articles/2026-01-12-heuristic-operando/index.html" class="no-external-icon">
+<div class="listing-date">
+Jan 12, 2026
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-left" data-index="15" data-categories="U29saWQtc3RhdGUlMjBiYXR0ZXJpZXMlMkNYLXJheSUyMHRvbW9ncmFwaHklMjAoWENUKQ==" data-listing-date-sort="1767830400000" data-listing-file-modified-sort="1796154683394" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="63">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="../articles/2026-01-08-silver-nanolayers-zero-excess/index.html" class="no-external-icon">Silver nanolayers and lithium plating in zero-excess cells</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('U29saWQtc3RhdGUlMjBiYXR0ZXJpZXM='); return false;">Solid-state batteries</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('WC1yYXklMjB0b21vZ3JhcGh5JTIwKFhDVCk='); return false;">X-ray tomography (XCT)</div>
+
+</div>
+<div class="listing-description">
+<a href="../articles/2026-01-08-silver-nanolayers-zero-excess/index.html" class="no-external-icon">
+<p>Operando X-ray tomography shows how plating morphology decides mechanical failure. New paper in Small.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="../articles/2026-01-08-silver-nanolayers-zero-excess/index.html" class="no-external-icon">
+<div class="listing-date">
+Jan 8, 2026
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-left" data-index="16" data-categories="TGFiJTIwbmV3cw==" data-listing-date-sort="1765756800000" data-listing-file-modified-sort="1796154683394" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="186">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="../articles/2025-12-15-base-lab-launch/index.html" class="no-external-icon">Teaching beamlines how to think</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('TGFiJTIwbmV3cw=='); return false;">Lab news</div>
+
+</div>
+<div class="listing-description">
+<a href="../articles/2025-12-15-base-lab-launch/index.html" class="no-external-icon">
+<p>Launching the BASE Laboratory at the University of Greenwich.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="../articles/2025-12-15-base-lab-launch/index.html" class="no-external-icon">
+<div class="listing-date">
+Dec 15, 2025
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-left" data-index="17" data-categories="RGF0YSUyMHN0YW5kYXJkcyUyQ1NjaWVuY2UlMjBwb2xpY3k=" data-listing-date-sort="1764028800000" data-listing-file-modified-sort="1796154683394" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="161">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="../articles/2025-11-25-semantic-layering/index.html" class="no-external-icon">Semantic layering: structuring data for AI readiness</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('RGF0YSUyMHN0YW5kYXJkcw=='); return false;">Data standards</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('U2NpZW5jZSUyMHBvbGljeQ=='); return false;">Science policy</div>
+
+</div>
+<div class="listing-description">
+<a href="../articles/2025-11-25-semantic-layering/index.html" class="no-external-icon">
+<p>On Pillar 1 of the UK AI for Science Strategy, and why legacy data lacks the “how”.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="../articles/2025-11-25-semantic-layering/index.html" class="no-external-icon">
+<div class="listing-date">
+Nov 25, 2025
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-left" data-index="18" data-categories="TWFjaGluZSUyMGxlYXJuaW5nJTIwKE1MKSUyQ1gtcmF5JTIwdG9tb2dyYXBoeSUyMChYQ1Qp" data-listing-date-sort="1763596800000" data-listing-file-modified-sort="1796154683394" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="166">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="../articles/2025-11-20-sam3-tomography/index.html" class="no-external-icon">Trying SAM 3 on battery tomography</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('TWFjaGluZSUyMGxlYXJuaW5nJTIwKE1MKQ=='); return false;">Machine learning (ML)</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('WC1yYXklMjB0b21vZ3JhcGh5JTIwKFhDVCk='); return false;">X-ray tomography (XCT)</div>
+
+</div>
+<div class="listing-description">
+<a href="../articles/2025-11-20-sam3-tomography/index.html" class="no-external-icon">
+<p>Meta’s Segment Anything Model 3, straight out of the box, on a carbon felt electrode.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="../articles/2025-11-20-sam3-tomography/index.html" class="no-external-icon">
+<div class="listing-date">
+Nov 20, 2025
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-left" data-index="19" data-categories="TGFiJTIwbmV3cyUyQ1NpbXVsYXRpb24=" data-listing-date-sort="1763164800000" data-listing-file-modified-sort="1796154683394" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="125">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="../articles/2025-11-15-harriet-poster-prize/index.html" class="no-external-icon">Best poster at IBSim-4i 2025</a>
+</h3>
+<div class="listing-categories">
+
+<div class="listing-category" onclick="window.quartoListingCategory('TGFiJTIwbmV3cw=='); return false;">Lab news</div>
+
+<div class="listing-category" onclick="window.quartoListingCategory('U2ltdWxhdGlvbg=='); return false;">Simulation</div>
+
+</div>
+<div class="listing-description">
+<a href="../articles/2025-11-15-harriet-poster-prize/index.html" class="no-external-icon">
+<p>Harriet Jones won best poster for on-the-fly meshing and simulation from tomography with code_saturne.</p>
+</a>
+</div>
+</div>
+<div class="metadata">
+<a href="../articles/2025-11-15-harriet-poster-prize/index.html" class="no-external-icon">
+<div class="listing-date">
+Nov 15, 2025
+</div>
+</a>
+</div>
+</div>
+<div class="quarto-post image-left" data-index="20" data-categories="U2NpZW5jZSUyMGNvbW11bmljYXRpb24lMkNCaW9tZWNoYW5pY3MlMkNTeW5jaHJvdHJvbiUyMHNjaWVuY2UlMkNTb2lsJTIwcGh5c2ljcw==" data-listing-date-sort="1754438400000" data-listing-file-modified-sort="1796154683394" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="912">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="../articles/2025-08-06-roots-drought/index.html" class="no-external-icon">Nature’s underground engineers: how plant roots could save harvests from drought</a>
@@ -454,13 +982,10 @@ window.Quarto = {
 <div class="listing-date">
 Aug 6, 2025
 </div>
-<div class="listing-author">
-<b>James Le Houx</b>, Siul Ruiz
-</div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-left" data-index="1" data-categories="U2NpZW5jZSUyMGNvbW11bmljYXRpb24lMkNCYXR0ZXJ5JTIwbW9kZWxsaW5nJTJDSW1hZ2UtYmFzZWQlMjBtb2RlbGxpbmc=" data-listing-date-sort="1590451200000" data-listing-file-modified-sort="1796152745784" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="562">
+<div class="quarto-post image-left" data-index="21" data-categories="U2NpZW5jZSUyMGNvbW11bmljYXRpb24lMkNCYXR0ZXJ5JTIwbW9kZWxsaW5nJTJDSW1hZ2UtYmFzZWQlMjBtb2RlbGxpbmc=" data-listing-date-sort="1590451200000" data-listing-file-modified-sort="1796154683394" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="562">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="../articles/2020-05-26-modelling-electrodes/index.html" class="no-external-icon">Modelling Electrodes: Your Guide to the Latest Fashions and Trends for Summer 2020</a>
@@ -485,13 +1010,10 @@ Aug 6, 2025
 <div class="listing-date">
 May 26, 2020
 </div>
-<div class="listing-author">
-<b>James Le Houx</b>
-</div>
 </a>
 </div>
 </div>
-<div class="quarto-post image-left" data-index="2" data-categories="U2NpZW5jZSUyMGNvbW11bmljYXRpb24lMkNFbmVyZ3klMkNIeWRyb2dlbiUyMGVjb25vbXklMkNTdXN0YWluYWJpbGl0eQ==" data-listing-date-sort="1578182400000" data-listing-file-modified-sort="1796152745784" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="528">
+<div class="quarto-post image-left" data-index="22" data-categories="U2NpZW5jZSUyMGNvbW11bmljYXRpb24lMkNFbmVyZ3klMkNIeWRyb2dlbiUyMGVjb25vbXklMkNTdXN0YWluYWJpbGl0eQ==" data-listing-date-sort="1578182400000" data-listing-file-modified-sort="1796154683394" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="528">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="../articles/2020-01-05-green-ammonia/index.html" class="no-external-icon">Green Ammonia — How Fertiliser Might Help Grow the Hydrogen Economy</a>
@@ -517,9 +1039,6 @@ May 26, 2020
 <a href="../articles/2020-01-05-green-ammonia/index.html" class="no-external-icon">
 <div class="listing-date">
 Jan 5, 2020
-</div>
-<div class="listing-author">
-<b>James Le Houx</b>
 </div>
 </a>
 </div>
