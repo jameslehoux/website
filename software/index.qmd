@@ -39,6 +39,14 @@ A reasoning system for bone science, built by Jon Valijonov with Gianluca Tozzi 
 [Try BoneGraph](https://bonegraph.org){.btn-site .solid} [Preprint](/publication/2026-09-17-bonegraph/){.btn-site}
 :::::
 
+::::: {.tool-card}
+### Operando Library
+
+A searchable registry of the operando battery cells and sample environments available at UK facilities, by technique, beamline, cell format and temperature or pressure control. Built by Emily Lu as a FUSE intern. Useful before writing a beamtime proposal.
+
+[Open the library](https://operando-library.streamlit.app/){.btn-site .solid} [Code](https://github.com/BASE-Laboratory/OperandoCellLibrary){.btn-site}
+:::::
+
 ## Solvers and tools
 
 ::::: {.tool-card}
@@ -87,21 +95,28 @@ Segments and tracks Bragg reflections through 4D operando diffraction data, foll
 :::::
 
 :::: {.grid .small-tools}
-::: {.g-col-12 .g-col-md-4 .tool-card}
+::: {.g-col-12 .g-col-md-6 .tool-card}
 ### PorousDiff
 
 A conditional 3D diffusion model that acts as a virtual compression rig, generating fibrous electrode microstructures at a chosen compression ratio. Developed for aqueous Al-ion battery electrodes and trained on Isambard-AI.
 
 [Code](https://github.com/BASE-Laboratory/PorousDiff){.btn-site}
 :::
-::: {.g-col-12 .g-col-md-4 .tool-card}
+::: {.g-col-12 .g-col-md-6 .tool-card}
 ### X-FUSE
 
 Correlative fusion of X-ray tomography with XRD-CT or SEM-EDS, giving phase maps with uncertainty bounds.
 
 [Code](https://github.com/BASE-Laboratory/X-FUSE){.btn-site}
 :::
-::: {.g-col-12 .g-col-md-4 .tool-card}
+::: {.g-col-12 .g-col-md-6 .tool-card}
+### OperaXN
+
+Writes NeXus files for operando battery diffraction, combining potentiostat and diffractometer outputs into one self-describing file. Developed by Matthew Powell alongside our [*ACS Energy Letters* perspective](/publication/2026-08-15-operando-diffraction-standards/).
+
+[Code](https://github.com/matthewarlopowell/OperaXN){.btn-site}
+:::
+::: {.g-col-12 .g-col-md-6 .tool-card}
 ### basecoat
 
 The shared core: calibrated volume containers, OME-Zarr, HDF5 and TIFF input and output, 3D transforms and artefact filters.
@@ -113,5 +128,4 @@ The shared core: calibrated volume containers, OME-Zarr, HDF5 and TIFF input and
 ## Data and resources
 
 - [**MultimodalBenchmark**](https://github.com/BASE-Laboratory/MultimodalBenchmark). Code and data for our multimodal synchrotron benchmark, [*Sci. Data*, 2025](/publication/2025-02-24-multimodal-synchrotron-ml/).
-- [**OperandoCellLibrary**](https://github.com/BASE-Laboratory/OperandoCellLibrary). Searchable registry of operando sample environments for battery experiments across UK facilities, built with FUSE intern Emily Lu.
 - [**LiionDB**](https://zenodo.org/records/5574514). Parameter database for physics-based Li-ion battery models, [*Progress in Energy*, 2022](/publication/2022-05-30-liiondb-dfn-model/).

@@ -31,6 +31,9 @@ links:
 - icon: file-richtext-fill
   name: Article
   url: https://doi.org/10.1021/acsenergylett.6c01791
+- icon: github
+  name: OperaXN
+  url: https://github.com/matthewarlopowell/OperaXN
 ---
 
 ## Summary

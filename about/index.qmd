@@ -95,6 +95,11 @@ First external user of the MOGNO beamline (Sirius, Brazil), and second external 
 
 ## Teaching & Public Engagement
 
-- Lead the **Faraday Institution Masterclass** series on battery characterisation, 1,000+ attendees
+- Lead the **Faraday Institution Masterclass** series on battery characterisation, 1,000+ attendees ([recording](https://us06web.zoom.us/rec/share/PY89BBZWfumvFMGa2yWeW4wAYx9o9-yoHLiREhk9YjAxv4tUe-uL4f8xOmdZPKuZ.c33thlP54eFCJYVC?startTime=1692795301000))
 - Session Chair, **ACS National Meeting**; Co-chair, **IBSIM-4i** (IoP) and **Microscience Microscopy Congress** (RMS)
-- Chaired the **Royal Institution** public lecture on AI and batteries (2026)
+- Chaired the **Royal Institution** public lecture on AI and batteries (2026) ([video](https://www.youtube.com/watch?v=vCLODAUbzHs))
+
+## Recorded talks
+
+- [*AI is inventing materials that don't exist yet*](https://www.youtube.com/watch?v=vCLODAUbzHs), Royal Institution with the Faraday Institution, June 2026. Chair, with Aron Walsh, Sam Cooper and Mona Faraji Niri.
+- [Faraday Institution Masterclass on battery characterisation](https://us06web.zoom.us/rec/share/PY89BBZWfumvFMGa2yWeW4wAYx9o9-yoHLiREhk9YjAxv4tUe-uL4f8xOmdZPKuZ.c33thlP54eFCJYVC?startTime=1692795301000), August 2023 (Zoom recording).

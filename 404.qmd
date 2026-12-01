@@ -12,6 +12,6 @@ The page you were looking for may have been moved or doesn't exist.
 
 ---
 
-[Home](index.qmd) · [Research](research/index.qmd) · [People](people/index.qmd) · [Publications](publication/index.qmd) · [Contact](contact.qmd)
+[Home](index.qmd) · [Research](research/index.qmd) · [Projects](projects/index.qmd) · [Software](software/index.qmd) · [People](people/index.qmd) · [Publications](publication/index.qmd) · [Articles](articles/index.qmd) · [Contact](contact.qmd)
 
 :::
