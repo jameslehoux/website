@@ -375,3 +375,7 @@ p code:not(.sourceCode), li code:not(.sourceCode), td code:not(.sourceCode) {
 @media (min-width: 1200px) and (max-width: 1439.98px) {
   .navbar-nav .nav-link { letter-spacing: 0.05em; margin: 0 5px !important; font-size: 0.9rem; }
 }
+
+// Long words in titles wrap instead of overflowing on phones
+h1.title, .quarto-title .subtitle { overflow-wrap: break-word; hyphens: auto; }
+@media (max-width: 575.98px) { h1.title { font-size: 1.8rem; } }
