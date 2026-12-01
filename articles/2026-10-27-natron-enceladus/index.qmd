@@ -1,0 +1,31 @@
+---
+title: "Natron as a target on Enceladus"
+author:
+- name: <b>James Le Houx</b>
+  orcid: 0000-0002-1576-0673
+date: '2026-10-27'
+css-class: publication-page
+categories:
+  - Astrobiology
+  - X-ray tomography (XCT)
+description: 'Our paper showing that natron could trap and protect ocean fluid from Enceladus is out in Communications Earth & Environment.'
+image: /publication/2026-02-19-natron-fluid-inclusions-enceladus/figure.jpg
+links:
+- icon: file-richtext-fill
+  name: Paper
+  url: /publication/2026-02-19-natron-fluid-inclusions-enceladus/
+---
+
+The race to find life within our solar system is on, with NASA and ESA planning missions to Enceladus.
+
+![](/publication/2026-02-19-natron-fluid-inclusions-enceladus/figure.jpg){fig-alt="Figure from the paper" .lightbox}
+
+In [our latest paper](/publication/2026-02-19-natron-fluid-inclusions-enceladus/) we show that natron could play a key role in trapping, ejecting and protecting primary ocean fluid from the subsurface ocean. Awesome work led by Liam Perera.
+
+When the preprint came out I wrote a bit more about it. Enceladus is venting plumes of subsurface ocean fluid into space, which makes it arguably the most promising target in the search for life in the solar system. We used combined synchrotron X-ray tomography and diffraction to map how Enceladean brine analogues freeze, emulating the rapid cooling these fluids go through as they are ejected through the plumes.
+
+Natron is the first material to precipitate, and as it crystallises it forms widespread fluid inclusions, trapping pockets of the original ocean fluid inside the solid. To our knowledge this is the first time fluid inclusions have been seen in a cryogenic salt. Microorganisms are known to be trapped and preserved in salt-hosted fluid inclusions on Earth, so if there is life in Enceladus's ocean, natron could trap it, carry it up through the plumes and deposit it near the vents.
+
+So future missions shouldn't just target any surface ice. They need the instruments to find surface mineralogy and probe natron deposits close to the vents.
+
+With Alberto Leonardi, Sarah Day and Stephen Thompson.

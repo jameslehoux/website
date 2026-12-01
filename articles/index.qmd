@@ -1,7 +1,7 @@
 ---
 title: "Articles"
 pagetitle: "Articles"
-description: "Writing on science, engineering, and the future of autonomous experimentation."
+description: "Notes on our papers, the lab and the facilities we depend on."
 listing:
   contents:
     - "*/index.qmd"
@@ -10,7 +10,7 @@ listing:
   categories: false
   sort-ui: false
   filter-ui: false
-  fields: [title, author, categories, date, description]
+  fields: [title, date, description, categories]
   image-align: left
 format:
   html:

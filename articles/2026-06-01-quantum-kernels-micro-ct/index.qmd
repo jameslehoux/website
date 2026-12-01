@@ -1,0 +1,29 @@
+---
+title: "Can quantum kernels keep up on micro-CT?"
+author:
+- name: <b>James Le Houx</b>
+  orcid: 0000-0002-1576-0673
+date: '2026-06-01'
+css-class: publication-page
+categories:
+  - Quantum computing
+  - Machine learning (ML)
+description: 'It depends almost entirely on how you shrink the data before it goes into the quantum circuit.'
+image: /publication/2026-05-04-quantum-kernel-bone/figure.jpg
+links:
+- icon: file-richtext-fill
+  name: Preprint
+  url: /publication/2026-05-04-quantum-kernel-bone/
+---
+
+X-ray CT datasets are massive, easily billions of spatial data points, and that grows fast once you add time or other modalities. This makes them an interesting test case for quantum machine learning, which in principle can work in exponentially large feature spaces.
+
+![](/publication/2026-05-04-quantum-kernel-bone/figure.jpg){fig-alt="Figure from the paper" .lightbox}
+
+In [our latest preprint](/publication/2026-05-04-quantum-kernel-bone/), we asked whether quantum kernel methods can stay competitive with classical machine learning when classifying microstructure from micro-CT data.
+
+The answer turns out to depend almost entirely on one thing, how you shrink the data before feeding it into the quantum circuit.
+
+We compared five dimensionality reduction methods and found a clear nonlinear-vs-linear divide. UMAP, a manifold-preserving method, was the only one that kept quantum kernels on par with the classical baseline. Every linear method we tested (PCA, random projections, PLS) produced substantial quantum deficits. We also found quantum kernels work for classification but fail at regression at this scale, a useful warning for anyone designing near-term QML pipelines.
+
+Brilliant work led by Isabella Florez, with Ahmed Farhat, Edoardo Altamura and Gianluca Tozzi. Excited to see where this goes next, especially as we move toward time-resolved and 4D imaging.

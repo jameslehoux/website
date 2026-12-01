@@ -1,0 +1,25 @@
+---
+title: "Silver nanolayers and lithium plating in zero-excess cells"
+author:
+- name: <b>James Le Houx</b>
+  orcid: 0000-0002-1576-0673
+date: '2026-01-08'
+css-class: publication-page
+categories:
+  - Solid-state batteries
+  - X-ray tomography (XCT)
+description: 'Operando X-ray tomography shows how plating morphology decides mechanical failure. New paper in Small.'
+image: /publication/2025-08-14-operando-xct-assb/figure.jpg
+links:
+- icon: file-richtext-fill
+  name: Paper
+  url: /publication/2025-08-14-operando-xct-assb/
+---
+
+[Our new work in *Small*](/publication/2025-08-14-operando-xct-assb/) uses operando X-ray tomography to show how lithium plating morphology dictates mechanical failure in solid-state batteries.
+
+![](/publication/2025-08-14-operando-xct-assb/figure.jpg){fig-alt="Figure from the paper" .lightbox}
+
+Bare copper leads to localised islands that trigger spallation cracks, while a 50 nm silver nanolayer lets lithium spread uniformly, preserving the electrolyte even at high current densities.
+
+Congratulations to Linfeng Xu, Mario El Kazzi and the team at PSI.

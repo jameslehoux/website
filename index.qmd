@@ -59,6 +59,8 @@ A joint research group between the [University of Greenwich](https://www.gre.ac.
 
 ## News
 
+**Nov 2026** — Our first autonomous experiment on DIAD is booked for February 2027, a month before DIAD is mothballed. [More here](/articles/2026-11-24-diad-autonomous-and-closure/).
+
 **Nov 2026** — Calum Green passed his PhD viva.
 
 **Nov 2026** — Jon Valijonov's first paper, [D2IM-Strain](/publication/2026-03-31-d2im-strain-bone/), published in the *Journal of the Mechanical Behavior of Biomedical Materials*.
@@ -73,11 +75,27 @@ A joint research group between the [University of Greenwich](https://www.gre.ac.
 
 **Oct 2026** — [Fluid inclusions in natron](/publication/2026-02-19-natron-fluid-inclusions-enceladus/), a possible target for finding signs of life on Enceladus, published in *Communications Earth & Environment*.
 
+**Sep 2026** — First AI session at the Faraday Institution conference, chaired by James, and a main-stage talk on our [dark-field X-ray microscopy](/publication/2026-05-20-dfxm-high-nickel-cathodes/) work with Dom Spencer-Jolly.
+
 **Sep 2026** — [BoneGraph](/publication/2026-09-17-bonegraph/), a retrieval and reasoning system for bone science, on bioRxiv.
 
-**Aug 2026** — [NeXus definitions for operando battery diffraction](/publication/2026-08-15-operando-diffraction-standards/) published in *ACS Energy Letters*.
+**Aug 2026** — [NeXus definitions for operando battery diffraction](/publication/2026-08-15-operando-diffraction-standards/) published in *ACS Energy Letters* (Editors' Choice).
+
+**Aug 2026** — James writes in *Research Professional News* that the [facilities cuts are incompatible with the UK's AI plan](/articles/2026-08-01-science-superpower-or-client-state/).
+
+**Jun 2026** — [Size-graded bilayer cathodes](/publication/2026-06-15-bilayer-electrodes/) with Hwee Jien Tan, Clare Grey and Michael De Volder, published in the *Journal of The Electrochemical Society*.
+
+**Jun 2026** — James chairs the Faraday Institution's public lecture *How AI is Reinventing the Battery* at the Royal Institution, with Aron Walsh, Sam Cooper and Mona Faraji Niri.
+
+**May 2026** — Preprints on [operando dark-field X-ray microscopy](/publication/2026-05-20-dfxm-high-nickel-cathodes/) of high-nickel cathodes and [quantum kernels for micro-CT](/publication/2026-05-04-quantum-kernel-bone/).
+
+**Mar 2026** — James co-chairs a new symposium on large-scale facilities for energy materials at ACS Spring 2026, with Sandrine Lyonnard and Maha Yusuf.
 
 **Jan 2026** — Two arXiv preprints, [Facility Autonomy Levels](/publication/2025-12-29-base-scale-autonomous-facilities/), an autonomy taxonomy for large-scale facilities and [Heuristic Operando Experimentation](/publication/2025-12-29-autonomous-battery-operando/).
+
+**Jan 2026** — [Silver nanolayers and lithium plating](/publication/2025-08-14-operando-xct-assb/) in zero-excess solid-state cells, with PSI, published in *Small*.
+
+**Nov 2025** — Harriet Jones wins best poster at IBSim-4i 2025 for on-the-fly simulation from tomography with code_saturne.
 
 **Sep 2025** — BASE Lab launched at the University of Greenwich as part of M34Impact.
 

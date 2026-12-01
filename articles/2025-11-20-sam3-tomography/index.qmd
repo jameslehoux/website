@@ -1,0 +1,22 @@
+---
+title: "Trying SAM 3 on battery tomography"
+author:
+- name: <b>James Le Houx</b>
+  orcid: 0000-0002-1576-0673
+date: '2025-11-20'
+css-class: publication-page
+categories:
+  - Machine learning (ML)
+  - X-ray tomography (XCT)
+description: 'Meta''s Segment Anything Model 3, straight out of the box, on a carbon felt electrode.'
+---
+
+SAM 3, the latest Segment Anything Model from Meta, just came out, and I've had a quick play with some materials science data.
+
+The test case was a 3D X-ray tomography slice through a carbon felt electrode for a next-generation aluminium-ion battery. Our current method is a super-voxelised U-Net CNN. It works, but we have to train it by hand (weakly supervised), which takes time and ground truth effort.
+
+SAM 3 right out of the box, with no training and just simple text prompts like "white objects", gets surprisingly close.
+
+The results aren't perfect. Some outlier objects are missed, and the model responds quite differently depending on how the prompt is phrased. I tried some more complex language-based prompts, but the simpler ones performed better.
+
+Still, a completely generic model getting you 90% of the way there, with no changes to weights or architecture, is a big deal for high-throughput workflows. For simple segmentation tasks, I think we'll start seeing SAM 3 in the methods sections of papers very soon.

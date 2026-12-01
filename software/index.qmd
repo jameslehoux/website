@@ -113,5 +113,5 @@ The shared core: calibrated volume containers, OME-Zarr, HDF5 and TIFF input and
 ## Data and resources
 
 - [**MultimodalBenchmark**](https://github.com/BASE-Laboratory/MultimodalBenchmark). Code and data for our multimodal synchrotron benchmark, [*Sci. Data*, 2025](/publication/2025-02-24-multimodal-synchrotron-ml/).
-- [**OperandoCellLibrary**](https://github.com/BASE-Laboratory/OperandoCellLibrary). Registry of operando sample environments for battery experiments.
+- [**OperandoCellLibrary**](https://github.com/BASE-Laboratory/OperandoCellLibrary). Searchable registry of operando sample environments for battery experiments across UK facilities, built with FUSE intern Emily Lu.
 - [**LiionDB**](https://zenodo.org/records/5574514). Parameter database for physics-based Li-ion battery models, [*Progress in Energy*, 2022](/publication/2022-05-30-liiondb-dfn-model/).

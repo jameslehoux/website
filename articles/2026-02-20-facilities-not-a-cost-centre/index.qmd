@@ -1,0 +1,24 @@
+---
+title: "Facilities are not a cost centre"
+author:
+- name: <b>James Le Houx</b>
+  orcid: 0000-0002-1576-0673
+date: '2026-02-20'
+css-class: publication-page
+categories:
+  - Science policy
+  - Facilities
+description: 'STFC facilities are not separate from the UK''s AI and Net Zero priorities. They are the engine room that underpins them.'
+---
+
+It is easy to view large facilities as a cost centre to be managed. It is much harder to replace them once they are gone.
+
+The open letter on the STFC financial position is a tough read for everyone in the ecosystem. But the mandate to do "fewer things better" risks creating a false choice between strategic priorities (like AI and Net Zero) and facility infrastructure.
+
+STFC facilities are not separate from these priorities, they are the engine room that underpins them.
+
+We often forget that the AI revolution didn't happen in a vacuum. DeepMind's AlphaFold, arguably the greatest AI success story of the decade, was trained on the Protein Data Bank, and a large part of that data came from high-throughput synchrotrons like Diamond. No beamline infrastructure, no training data, no AlphaFold.
+
+The same logic applies to the UK's industrial strategy for batteries. We want to build digital twins of gigafactories, but to do that you need the ground truth data that only neutrons and X-rays can provide. You cannot solve thermal runaway if you cannot see it happening.
+
+We absolutely need to address the cost, and be sharper and more efficient with every hour of beamtime. But efficiency means nothing if the machines aren't running.

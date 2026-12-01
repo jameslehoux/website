@@ -1,0 +1,24 @@
+---
+title: "Semantic layering: structuring data for AI readiness"
+author:
+- name: <b>James Le Houx</b>
+  orcid: 0000-0002-1576-0673
+date: '2025-11-25'
+css-class: publication-page
+categories:
+  - Data standards
+  - Science policy
+description: 'On Pillar 1 of the UK AI for Science Strategy, and why legacy data lacks the "how".'
+---
+
+I've been reading the details of the new UK AI for Science Strategy, specifically Pillar 1.
+
+The strategy makes a clear call on a key trade-off: should we focus on generating new data or optimising existing archives? The UK has chosen to prioritise the former.
+
+From a materials science perspective, this is the right call.
+
+We have petabytes of legacy data in the UK, but it is mostly "what" data (characterisation results). To build predictive models for batteries, we need the "how" (synthesis recipes, thermal history, precursors).
+
+Legacy data often lacks this manufacturing context. Without the link between process, structure and property, generative AI cannot learn the recipe. It sees the destination but doesn't know the route.
+
+We need to build the semantic standards for the future, and that is the focus of our new initiative, the Faraday Engine, looking ahead to the selection of future AI missions in 2026. Mission one is health. We are working hard to make sure energy is ready to follow.
