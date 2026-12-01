@@ -37,7 +37,7 @@ At ESRF ID03 we ran the first [operando dark-field X-ray microscopy of a battery
 
 - **Super-resolution.** Generative models ([OpenLSR-X](https://github.com/BASE-Laboratory/OpenLSR-X)) that ease the usual trade-off between resolution and field of view in X-ray tomography, with an uncertainty estimate.
 - **Data fusion.** Combining XCT with XRD-CT or SEM-EDS into single 3D maps of structure and chemistry ([X-FUSE](https://github.com/BASE-Laboratory/X-FUSE)).
-- **Image-based simulation.** [OpenImpala](https://github.com/BASE-Laboratory/OpenImpala), a parallel solver for transport properties computed directly from 3D images, about 100 times faster than commercial solvers.
+- **Image-based simulation.** [OpenImpala](https://github.com/BASE-Laboratory/OpenImpala), a parallel solver for transport properties computed directly from 3D images, about 100 times faster than commercial solvers. The [OpenImpala Hub](https://base-laboratory.github.io/OpenImpala-Hub/) runs it in the browser on example synchrotron scans or your own data.
 - **Data-driven mechanics.** D2IM-Strain, with the Tozzi group at Greenwich, which predicts strain fields in bone from a single undeformed CT scan.
 - **Generative microstructures.** Conditional 3D diffusion models ([PorousDiff](https://github.com/BASE-Laboratory/PorousDiff)) for synthetic battery electrode microstructures.
 
@@ -59,6 +59,7 @@ Our code is open source and lives in the [BASE-Laboratory GitHub organisation](h
 | :--- | :--- | :--- |
 | [**basecoat**](https://github.com/BASE-Laboratory/basecoat) | Core | Calibrated volume containers, I/O for OME-Zarr, HDF5 and TIFF, 3D transforms and artefact filters. |
 | [**OpenImpala**](https://github.com/BASE-Laboratory/OpenImpala) | Solver | Parallel solver for diffusive transport and tortuosity in 3D images (AMReX, HYPRE). [*SoftwareX*, 2021](/publication/2021-07-01-openimpala-solver/) |
+| [**OpenImpala Hub**](https://github.com/BASE-Laboratory/OpenImpala-Hub) | Service | Browser workbench that ties OpenImpala, PorousDiff and the SMS mechanics solver together. Generate or upload a 3D microstructure, compute tortuosity, diffusivity and stress, and export PyBaMM/BPX parameters. [Try it in the browser](https://base-laboratory.github.io/OpenImpala-Hub/). |
 | [**PorousDiff**](https://github.com/BASE-Laboratory/PorousDiff) | Tool | Conditional 3D diffusion models for battery electrode microstructures. |
 | [**X-FUSE**](https://github.com/BASE-Laboratory/X-FUSE) | Tool | Correlative fusion of XCT with XRD-CT or SEM-EDS, with uncertainty bounds on phase maps. |
 | [**OpenLSR-X**](https://github.com/BASE-Laboratory/OpenLSR-X) | Tool | Super-resolution for synchrotron XCT, with an uncertainty estimate. |
