@@ -5,7 +5,7 @@ author:
   orcid: 0000-0002-1576-0673
 date: '2025-12-29'
 slug: base-scale-autonomous-facilities
-image: ../featured.jpg
+image: figure.jpg
 css-class: publication-page
 categories:
   - Autonomous experimentation
@@ -25,6 +25,8 @@ links:
 ---
 
 ## Summary
+
+![The six levels, from manual operation to autonomous generative physics. The inference barrier sits between Level 2 and Level 3.](figure.jpg){fig-alt="Staircase diagram of autonomy levels 0 to 5 plotted as machine agency against cognitive complexity, with the inference barrier between levels 2 and 3" .lightbox}
 
 Autonomy scales for self-driving labs mostly assume the people running the lab own the equipment and the samples. At a user facility the agent has to work on someone else's experiment from the first shot, with no time to learn on the job.
 
