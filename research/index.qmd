@@ -9,62 +9,60 @@ format:
       sidebar-width: 0px
 ---
 
-We build the software infrastructure to hardwire UK Exascale computing directly to beamlines. Our work targets the stochastic precursors to material failure, replacing deterministic testing schedules with autonomous, AI-driven control loops that navigate the search space of degradation in real-time.
+We work on autonomous experiments at the UK's national facilities. Some of the events that matter most in a material's life, a crack starting or lithium growing through an electrolyte, are rare and quick, and a fixed measurement plan usually misses them. We build the analysis, simulation and decision-making that let a model choose what to measure while the experiment is running.
 
 ---
 
-## Self-Driving Microscopes
+## Autonomous experiments
 
-Stochastic failure events — dendrite initiation, crack propagation, phase decomposition — are rare, fast, and invisible to pre-programmed experiments. We are building autonomous platforms where reinforcement learning agents steer beamlines in real-time, using physics-based digital twins to predict and capture these events as they happen.
+There are three parts to this. The first is analysis fast enough to use during beamtime, so the results are available before the next measurement starts. The second is fast offline loops, using simulators, generative models and existing imaging data, so ideas can be tested before beamtime is spent on them. The third is a way of saying how autonomous an experiment actually is, which we set out in a [taxonomy for large-scale facilities](/publication/2025-12-29-base-scale-autonomous-facilities/) and in the [heuristic operando](/publication/2025-12-29-autonomous-battery-operando/) framework.
 
-This requires solving several coupled problems: training Graph Neural Networks to distinguish benign aging from true failure precursors, building simulation engines fast enough for real-time inference, and designing the control architecture that connects prediction to instrument action. We defined the operational requirements for this in the [BASE Scale](https://doi.org/10.48550/arXiv.2601.06978), a taxonomy for deploying autonomous agents at large-scale facilities, and the practical framework in the [ESME architecture](https://doi.org/10.48550/arXiv.2601.00851).
+The first fully closed-loop run is on DIAD at Diamond in February 2027. We'll be watching lithium grow through cracks in a solid electrolyte, with a model deciding where to measure next and when to switch between imaging and diffraction.
 
-**Key papers:** [BASE Scale (arXiv, 2026)](/publication/2025-12-29-base-scale-autonomous-facilities/) · [Heuristic Operando Experimentation (arXiv, 2025)](/publication/2025-12-29-autonomous-battery-operando/)
-
----
-
-## Operando & Correlative Synchrotron Characterisation
-
-We design and run multi-modal operando experiments at UK national facilities (Diamond Light Source, ISIS, Central Laser Facility) and international sources (Sirius, ESRF, ILL). Our methods combine X-ray computed tomography with diffraction, fluorescence, and scattering to capture both structure and chemistry simultaneously. While batteries are the primary application, these transferable methods are deployed across a range of scientific problems: planetary science, biomechanics, soil physics, and CO~2~ absorption for carbon capture.
-
-This includes leading the world's first in-situ dark-field X-ray microscopy experiments for battery research (ID03, ESRF) and developing new correlated imaging and diffraction methods at Diamond Light Source.
-
-As PI, Le Houx leads the UK's Battery Imaging BAG at Diamond Light Source and has run 9 flagship experiments as Principal Investigator. Recent highlights include the first observation of [fluid inclusions in cryogenic natron](/publication/2026-02-19-natron-fluid-inclusions-enceladus/) — a mineral predicted on Saturn's moon Enceladus — and [coupled XRD-CT/XCT of soil mechanics](/publication/2025-07-03-xray-soil-mechanics/) during analogous root growth.
-
-**Key papers:** [Natron / Enceladus (Nature Portfolio, in review)](/publication/2026-02-19-natron-fluid-inclusions-enceladus/) · [Operando XCT of All-Solid-State Batteries](/publication/2025-08-14-operando-xct-assb/) · [Coupled X-ray Imaging/Diffraction in Soil Mechanics](/publication/2025-07-03-xray-soil-mechanics/)
+**Key papers:** [Autonomy taxonomy (arXiv, 2026)](/publication/2025-12-29-base-scale-autonomous-facilities/) · [Heuristic Operando Experimentation (arXiv, 2025)](/publication/2025-12-29-autonomous-battery-operando/) · [Live analysis at DIAD (Transport in Porous Media, 2023)](/publication/2023-07-26-effective-diffusivity-porous-media/)
 
 ---
 
-## Computational Imaging & Machine Learning
+## Operando and correlative characterisation
 
-We develop open-source computational tools to extract more from 3D imaging data than conventional analysis allows:
+We run operando experiments at Diamond, ISIS and the Central Laser Facility, and at Sirius, ESRF and ILL abroad, often combining X-ray tomography with diffraction on the same sample at the same time. Batteries are the main application, but the same methods have been used on planetary ices, bone, soil and carbon capture materials.
 
-- **Super-resolution**: Generative adversarial networks (EXG-GAN / [OpenLSR-X](https://github.com/BASE-Laboratory/OpenLSR-X)) that decouple the resolution/field-of-view trade-off in X-ray tomography, enabling high-resolution imaging at reduced dose and acquisition time.
-- **Data fusion**: Methods to combine multi-modal, multi-resolution datasets (XCT + XRD-CT) into unified 3D maps of structure and chemistry.
-- **Image-based simulation**: [OpenImpala](https://github.com/BASE-Laboratory/OpenImpala), our open-source massively parallel solver (AMReX/C++) for computing effective transport properties directly from tomographic images, achieving 100x speedups over commercial solvers.
-- **Data-driven mechanics**: D2IM-Strain (with Tozzi group, Greenwich), a deep learning framework that predicts strain fields directly from undeformed XCT images, bypassing numerical differentiation and its associated noise.
-- **Generative microstructures**: Physics-constrained diffusion models ([PorousDiff](https://github.com/BASE-Laboratory/PorousDiff)) for generating synthetic 3D electrode microstructures for surrogate modelling.
+At ESRF ID03 we ran the first operando dark-field X-ray microscopy of a battery cathode. At Diamond we co-lead the UK Battery Imaging block allocation on I13-2, including robotic sample handling for unattended runs.
 
-**Key papers:** [Multimodal Synchrotron Data for ML (Scientific Data, 2025)](/publication/2025-02-24-multimodal-synchrotron-ml/) · [D2IM-Strain (bioRxiv, 2026)](/publication/2026-03-31-d2im-strain-bone/) · [OpenImpala (SoftwareX, 2021)](/publication/2021-07-01-openimpala-solver/)
+**Key papers:** [Fluid inclusions in natron (Communications Earth & Environment, 2026)](/publication/2026-02-19-natron-fluid-inclusions-enceladus/) · [Operando XCT of zero-excess solid-state batteries (Small, 2026)](/publication/2025-08-14-operando-xct-assb/) · [Coupled X-ray imaging and diffraction of soil mechanics (npj Biol. Phys. Mech., 2025)](/publication/2025-07-03-xray-soil-mechanics/)
 
 ---
 
-## Quantum-AI for Scientific Imaging
+## Computational imaging and machine learning
 
-An emerging direction exploring whether quantum computing can address the computational bottlenecks in high-dimensional imaging. We are investigating quantum-native representations of volumetric image data and hybrid quantum-classical architectures for segmentation, classification, and image correlation — including the conceptual development of Quantum Image Correlation (QuIC) as a future extension of digital volume correlation.
+- **Super-resolution.** Generative models ([OpenLSR-X](https://github.com/BASE-Laboratory/OpenLSR-X)) that ease the usual trade-off between resolution and field of view in X-ray tomography, with an uncertainty estimate.
+- **Data fusion.** Combining XCT with XRD-CT or SEM-EDS into single 3D maps of structure and chemistry ([X-FUSE](https://github.com/BASE-Laboratory/X-FUSE)).
+- **Image-based simulation.** [OpenImpala](https://github.com/BASE-Laboratory/OpenImpala), a parallel solver for transport properties computed directly from 3D images, about 100 times faster than commercial solvers.
+- **Data-driven mechanics.** D2IM-Strain, with the Tozzi group at Greenwich, which predicts strain fields in bone from a single undeformed CT scan.
+- **Generative microstructures.** Conditional 3D diffusion models ([PorousDiff](https://github.com/BASE-Laboratory/PorousDiff)) for synthetic battery electrode microstructures.
+
+**Key papers:** [Multimodal synchrotron data for ML (Scientific Data, 2025)](/publication/2025-02-24-multimodal-synchrotron-ml/) · [D2IM-Strain (J. Mech. Behav. Biomed. Mater., 2026)](/publication/2026-03-31-d2im-strain-bone/) · [OpenImpala (SoftwareX, 2021)](/publication/2021-07-01-openimpala-solver/)
 
 ---
 
-## Software & Data Stack
+## Quantum methods for imaging
 
-Our code is open-source and developed for Tier-1 National Supercomputing facilities (e.g. Isambard-AI). All repositories are hosted under the [BASE-Laboratory GitHub organisation](https://github.com/BASE-Laboratory).
+A smaller, exploratory line of work on whether quantum and hybrid quantum-classical methods can help with classifying, segmenting and correlating large 3D images.
 
-| Repository | Domain | Description |
+---
+
+## Software and data
+
+Our code is open source and lives in the [BASE-Laboratory GitHub organisation](https://github.com/BASE-Laboratory). The tools share a common data layer and pass calibrated volumes to each other as OME-Zarr.
+
+| Repository | Role | Description |
 | :--- | :--- | :--- |
-| [**OpenImpala**](https://github.com/BASE-Laboratory/OpenImpala) | Physics | Massively parallel solver for transport physics (AMReX/C++). [*SoftwareX*, 2021](/publication/2021-07-01-openimpala-solver/) |
-| [**PorousDiff**](https://github.com/BASE-Laboratory/PorousDiff) | GenAI | Conditional 3D diffusion for mechanical surrogate modelling. |
-| [**OperandoCellLibrary**](https://github.com/BASE-Laboratory/OperandoCellLibrary) | Hardware | Streamlit library of operando sample environments for battery research. |
-| [**LiionDB**](https://zenodo.org/records/5574514) | Data | Community standard database for Li-ion battery parameters. [*Progress in Energy*, 2022](/publication/2022-05-30-liiondb-dfn-model/) |
-| [**OpenLSR-X**](https://github.com/BASE-Laboratory/OpenLSR-X) | Vision | SRGAN implementation for synchrotron XCT super-resolution. |
-| [**BatteryExplorer**](https://github.com/BASE-Laboratory/BatteryExplorer) | Viz | 4D interactive dashboard for operando failure analysis. |
-| [**MultimodalBenchmark**](https://github.com/BASE-Laboratory/MultimodalBenchmark) | Data | Official code for the 3D multimodal synchrotron dataset. [*Sci. Data*, 2025](/publication/2025-02-24-multimodal-synchrotron-ml/) |
+| [**basecoat**](https://github.com/BASE-Laboratory/basecoat) | Core | Calibrated volume containers, I/O for OME-Zarr, HDF5 and TIFF, 3D transforms and artefact filters. |
+| [**OpenImpala**](https://github.com/BASE-Laboratory/OpenImpala) | Solver | Parallel solver for diffusive transport and tortuosity in 3D images (AMReX, HYPRE). [*SoftwareX*, 2021](/publication/2021-07-01-openimpala-solver/) |
+| [**PorousDiff**](https://github.com/BASE-Laboratory/PorousDiff) | Tool | Conditional 3D diffusion models for battery electrode microstructures. |
+| [**X-FUSE**](https://github.com/BASE-Laboratory/X-FUSE) | Tool | Correlative fusion of XCT with XRD-CT or SEM-EDS, with uncertainty bounds on phase maps. |
+| [**OpenLSR-X**](https://github.com/BASE-Laboratory/OpenLSR-X) | Tool | Super-resolution for synchrotron XCT, with an uncertainty estimate. |
+| [**BraggTrack**](https://github.com/BASE-Laboratory/BraggTrack) | Tool | Segmentation and tracking of Bragg reflections in 4D operando diffraction. |
+| [**MultimodalBenchmark**](https://github.com/BASE-Laboratory/MultimodalBenchmark) | Data | Code for our multimodal synchrotron benchmark. [*Sci. Data*, 2025](/publication/2025-02-24-multimodal-synchrotron-ml/) |
+| [**OperandoCellLibrary**](https://github.com/BASE-Laboratory/OperandoCellLibrary) | Resource | Registry of operando sample environments for battery experiments. |
+| [**LiionDB**](https://zenodo.org/records/5574514) | Data | Parameter database for physics-based Li-ion battery models. [*Progress in Energy*, 2022](/publication/2022-05-30-liiondb-dfn-model/) |
