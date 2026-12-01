@@ -30,7 +30,6 @@ journal:
   url: "https://doi.org/10.1038/s44341-025-00021-7"
   status: Published
 description: 'A study using coupled X-ray imaging and diffraction to characterize the biomechanics of a replica root-soil system.'
-subtitle: 'Combining synchrotron X-ray computed tomography with spatially resolved X-ray diffraction to characterize the biomechanics of a replica root-soil system, revealing strain fields and plastic deformation zones.'
 links:
 - icon: file-richtext-fill
   name: Publication

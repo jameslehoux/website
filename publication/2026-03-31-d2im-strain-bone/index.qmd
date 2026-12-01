@@ -1,7 +1,7 @@
 ---
 title: "Evaluation of direct strain field prediction in bone with data-driven image mechanics (D2IM-Strain)"
 author:
-- Jon Valijonov
+- name: <b>Jon Valijonov</b>
 - Peter Soar
 - name: <b>James Le Houx</b>
   orcid: 0000-0002-1576-0673

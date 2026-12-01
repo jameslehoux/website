@@ -5,8 +5,8 @@ author:
   orcid: 0000-0002-1576-0673
 - Jaimini Jessica Mistry
 - Yaozhu Li
-- L. Lesage
-- S. Staeck
+- Louis Lesage
+- Steffen Staeck
 - Robert Bird
 - Dominic Spencer-Jolly
 date: '2026-05-20'

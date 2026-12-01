@@ -1,7 +1,7 @@
 ---
 title: "BoneGraph: A Domain-Specialised, Self-Correcting Reasoning System for Bone Science Retrieval, Grounded Inference, and Image Mechanics"
 author:
-- Jon Valijonov
+- name: <b>Jon Valijonov</b>
 - Peter Soar
 - name: <b>James Le Houx</b>
   orcid: 0000-0002-1576-0673

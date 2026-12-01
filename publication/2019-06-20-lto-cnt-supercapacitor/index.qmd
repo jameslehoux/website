@@ -21,7 +21,6 @@ journal:
   url: "https://doi.org/10.1016/j.electacta.2019.03.211"
   status: Published
 description: 'A facile, scalable strategy for synthesizing a hybrid of lithium titanate (LTO) and pyrenecarboxylic acid-decorated carbon nanotubes (PCA@CNTs) for high-performance supercapacitors.'
-subtitle: 'This study reports the synthesis of an LTO/PCA@CNTs hybrid for asymmetric supercapacitors, utilizing a novel Li+-conducting alginate gel. The hybrid material demonstrates enhanced electrical conductivity and superior areal capacitance due to the synergy between EDL storage from PCA@CNTs and redox reactions from LTO.'
 links:
 - icon: file-richtext-fill
   name: Publication

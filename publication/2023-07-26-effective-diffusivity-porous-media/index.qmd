@@ -20,7 +20,6 @@ journal:
   url: "https://doi.org/10.1007/s11242-023-01993-7"
   status: Published
 description: 'This work enhances the OpenImpala solver to estimate bulk-scale effective diffusivity in porous media directly from synchrotron imaging data, providing a fast, on-site workflow for users.'
-subtitle: 'By modifying the OpenImpala solver for multi-scale homogenisation, this study demonstrates a rapid and accurate method for estimating effective diffusivity in porous media, validated against COMSOL and showing a two-orders-of-magnitude speed increase for on-site analysis at synchrotron beamlines.'
 links:
 - icon: file-richtext-fill
   name: Publication

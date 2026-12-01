@@ -1,7 +1,7 @@
 ---
 title: "Three-dimensional, multimodal synchrotron data for machine learning applications"
 author:
-- Calum Green
+- name: <b>Calum Green</b>
 - Sharif Ahmed
 - Shashidhara Marathe
 - Liam Perera
@@ -23,7 +23,6 @@ journal:
   url: "https://doi.org/10.1038/s41597-025-04605-9"
   status: Published
 description: 'A unique, multimodal synchrotron dataset of a bespoke zinc-doped Zeolite 13X sample for developing advanced deep learning and data fusion pipelines.'
-subtitle: 'This work presents a spatially resolved, three-dimensional, multimodal, multi-resolution dataset of a zinc-doped Zeolite 13X sample, designed to develop and benchmark machine learning techniques like super-resolution, data fusion, and 3D reconstruction.'
 links:
 - icon: file-richtext-fill
   name: Publication

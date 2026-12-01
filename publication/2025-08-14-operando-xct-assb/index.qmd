@@ -25,7 +25,6 @@ journal:
   url: "https://doi.org/10.1002/smll.202512284"
   status: Published
 description: 'Operando X-ray CT of zero-excess lithium solid-state cells, showing how a silver nucleation layer changes where mechanical failure starts.'
-subtitle: 'An operando XCT study investigating failure mechanisms in solid-state batteries, highlighting the role of silver nucleation layers in suppressing mechanical failure and improving battery performance.'
 links:
 - icon: file-richtext-fill
   name: Article

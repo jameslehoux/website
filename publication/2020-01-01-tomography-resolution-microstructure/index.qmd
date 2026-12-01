@@ -23,7 +23,6 @@ journal:
   url: "https://doi.org/10.1149/09707.0255ecst"
   status: Published
 description: 'An image-based modelling study using OpenImpala to investigate the effect of micro-computed tomography resolution on the calculated porosity and effective tortuosity of porous Li-ion electrodes.'
-subtitle: 'This work compares micro-CT scans of LFP electrodes at 801 nm and 400 nm resolutions, finding that the Bruggeman correlation underestimates effective tortuosity and that finer resolution reduces statistical variability and calculated tortuosity, with trends consistent with FIB-SEM data of NMC particles.'
 links:
 - icon: file-richtext-fill
   name: Publication

@@ -1,11 +1,11 @@
 ---
 title: "Quantum kernel support vector machines for trabecular bone classification: comparing feature reduction strategies on synthetic micro-CT data"
 author:
-- Isabella Florez
-- A. Farhat
+- name: <b>Isabella Florez</b>
+- Ahmed Farhat
 - name: <b>James Le Houx</b>
   orcid: 0000-0002-1576-0673
-- E. Altamura
+- Edoardo Altamura
 - Gianluca Tozzi
 date: '2026-05-04'
 image: figure.jpg

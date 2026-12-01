@@ -9,6 +9,7 @@ author:
 - Stephen Thompson
 date: '2026-10-06'
 image: figure.jpg
+banner: banner.jpg
 resources:
   - banner.jpg
 slug: natron-fluid-inclusions-enceladus

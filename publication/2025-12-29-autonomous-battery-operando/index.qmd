@@ -1,7 +1,7 @@
 ---
 title: "Autonomous battery research: Principles of heuristic operando experimentation"
 author:
-- Emily Lu
+- name: <b>Emily Lu</b>
 - Gabriel Perez
 - Peter Baker
 - Daniel Irving
@@ -11,7 +11,7 @@ author:
 - Thomas F. Headen
 - Miguel Gomez-Gonzalez
 - Connor Wright
-- Calum Green
+- name: <b>Calum Green</b>
 - Robert Scott Young
 - Oleg Kirichek
 - Ali Mortazavi
