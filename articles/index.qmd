@@ -9,7 +9,7 @@ listing:
   type: default
   categories: false
   sort-ui: false
-  filter-ui: false
+  filter-ui: true
   fields: [title, date, description, categories]
   image-align: left
 format:

@@ -9,13 +9,15 @@ format:
       sidebar-width: 0px
 ---
 
-We work on autonomous experiments at the UK's national facilities. Some of the events that matter most in a material's life, a crack starting or lithium growing through an electrolyte, are rare and quick, and a fixed measurement plan usually misses them. We build the analysis, simulation and decision-making that let a model choose what to measure while the experiment is running.
+We work on autonomous experiments at the UK's national facilities. Some of the events that matter most in a material's life, a crack starting or lithium growing through an electrolyte, are rare and quick, and a fixed measurement plan usually misses them. We build the analysis, simulation and decision-making that let a model choose what to measure while the experiment is running. For who is working on what, and who funds it, see [Projects](/projects/).
 
 ---
 
 ## Autonomous experiments
 
 There are three parts to this. The first is analysis fast enough to use during beamtime, so the results are available before the next measurement starts. The second is fast offline loops, using simulators, generative models and existing imaging data, so ideas can be tested before beamtime is spent on them. The third is a way of saying how autonomous an experiment actually is, which we set out in [Facility Autonomy Levels](/publication/2025-12-29-base-scale-autonomous-facilities/), a taxonomy for large-scale facilities, and in the [heuristic operando](/publication/2025-12-29-autonomous-battery-operando/) framework.
+
+![Facility Autonomy Levels, from manual operation (Level 0) to autonomous generative physics (Level 5). The inference barrier sits between Level 2 and Level 3.](/publication/2025-12-29-base-scale-autonomous-facilities/figure.jpg){fig-alt="Staircase diagram of autonomy levels 0 to 5 plotted as machine agency against cognitive complexity" .lightbox}
 
 The first fully closed-loop run is on DIAD at Diamond in February 2027. We'll be watching lithium grow through cracks in a solid electrolyte, with a model deciding where to measure next and when to switch between imaging and diffraction.
 
@@ -47,7 +49,7 @@ At ESRF ID03 we ran the first [operando dark-field X-ray microscopy of a battery
 
 ## Quantum methods for imaging
 
-A smaller, exploratory line of work on whether quantum and hybrid quantum-classical methods can help with classifying, segmenting and correlating large 3D images.
+A smaller, exploratory line of work on whether quantum and hybrid quantum-classical methods can help with classifying, segmenting and correlating large 3D images. The first result, from Isabella Florez's PhD, is that [quantum kernels only keep up with classical ones on micro-CT data if the features are reduced with a manifold-preserving method](/publication/2026-05-04-quantum-kernel-bone/).
 
 ---
 

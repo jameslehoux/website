@@ -11,6 +11,8 @@ format:
 
 ## Principal Investigator
 
+<img src="/about/sidebar/avatar.jpg" alt="Photo of James Le Houx" class="pi-photo">
+
 ### James Le Houx
 
 Senior Lecturer, University of Greenwich · Faraday Institution / STFC Emerging Leader Fellow

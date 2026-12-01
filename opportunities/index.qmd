@@ -9,7 +9,7 @@ format:
       sidebar-width: 0px
 ---
 
-We're a small, mostly computational group split between the University of Greenwich and the Rutherford Appleton Laboratory at Harwell. Most of our work happens at Diamond and ISIS, with the analysis, simulation and machine learning that goes around the experiments. If that sounds like your kind of work, get in touch even if nothing is advertised.
+We're a small, mostly computational group split between the University of Greenwich, at the Old Royal Naval College in London, and the Rutherford Appleton Laboratory at Harwell in Oxfordshire. Most of our work happens at Diamond and ISIS, with the analysis, simulation and machine learning that goes around the experiments. If that sounds like your kind of work, get in touch even if nothing is advertised.
 
 ## Open positions
 
