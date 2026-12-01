@@ -14,7 +14,6 @@ author:
 - D A Howey
 date: '2022-05-30'
 slug: liiondb-dfn-model
-image: ../featured.jpg
 css-class: publication-page
 categories:
   - Batteries

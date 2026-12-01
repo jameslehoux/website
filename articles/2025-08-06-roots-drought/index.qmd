@@ -6,7 +6,6 @@ author:
 - Siul Ruiz
 date: '2025-08-06'
 slug: roots-drought
-image: ../featured.jpg
 css-class: publication-page
 categories:
   - Science communication

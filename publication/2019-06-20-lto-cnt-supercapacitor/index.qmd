@@ -10,7 +10,6 @@ author:
 - Melepurath Deepa
 date: '2019-06-20'
 slug: lto-cnt-supercapacitor
-image: ../featured.jpg
 css-class: publication-page
 categories:
   - Supercapacitors

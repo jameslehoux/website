@@ -6,7 +6,6 @@ author:
 - Denis Kramer
 date: '2021-05-01'
 slug: xray-tomography-li-ion-review
-image: ../featured.jpg
 css-class: publication-page
 categories:
   - X-ray tomography (XCT)

@@ -11,7 +11,6 @@ author:
 - Dominic Spencer-Jolly
 date: '2026-05-20'
 slug: dfxm-high-nickel-cathodes
-image: ../featured.jpg
 css-class: publication-page
 categories:
   - Dark-field X-ray microscopy (DFXM)

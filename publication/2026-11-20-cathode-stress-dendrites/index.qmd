@@ -16,7 +16,6 @@ author:
 - Peter G. Bruce
 date: '2026-11-01'
 slug: cathode-stress-dendrites
-image: ../featured.jpg
 css-class: publication-page
 categories:
   - Solid-state batteries

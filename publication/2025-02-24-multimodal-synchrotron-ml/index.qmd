@@ -12,7 +12,6 @@ author:
   orcid: 0000-0002-1576-0673
 date: '2025-02-24'
 slug: multimodal-synchrotron-ml
-image: ../featured.jpg
 css-class: publication-page
 categories:
   - Machine learning (ML)

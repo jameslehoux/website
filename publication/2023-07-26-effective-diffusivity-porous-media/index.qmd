@@ -9,7 +9,6 @@ author:
 - Tiina Roose
 date: '2023-07-26'
 slug: effective-diffusivity-porous-media
-image: ../featured.jpg
 css-class: publication-page
 categories:
   - Image-based modelling

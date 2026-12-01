@@ -9,7 +9,6 @@ author:
 - Gianluca Tozzi
 date: '2026-05-04'
 slug: quantum-kernel-bone
-image: ../featured.jpg
 css-class: publication-page
 categories:
   - Quantum machine learning

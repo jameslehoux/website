@@ -6,7 +6,6 @@ author:
 - Denis Kramer
 date: '2021-07-01'
 slug: openimpala-solver
-image: ../featured.jpg
 css-class: publication-page
 categories:
   - Software

@@ -9,7 +9,6 @@ author:
 - R.G.A. Wills
 date: '2022-08-01'
 slug: soluble-lead-flow-battery
-image: ../featured.jpg
 css-class: publication-page
 categories:
   - Image-based modelling

@@ -12,7 +12,6 @@ author:
 - D. Kramer
 date: '2020-01-01'
 slug: tomography-resolution-microstructure
-image: ../featured.jpg
 css-class: publication-page
 categories:
   - X-ray tomography (XCT)

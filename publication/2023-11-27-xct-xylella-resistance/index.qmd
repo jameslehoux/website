@@ -12,7 +12,6 @@ author:
 - Tiina Roose
 date: '2023-11-27'
 slug: xct-xylella-resistance
-image: ../featured.jpg
 css-class: publication-page
 categories:
   - X-ray tomography (XCT)

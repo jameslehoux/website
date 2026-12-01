@@ -5,7 +5,6 @@ author:
   orcid: 0000-0002-1576-0673
 date: '2020-05-26'
 slug: modelling-electrodes
-image: ../featured.jpg
 css-class: publication-page
 categories:
   - Science communication

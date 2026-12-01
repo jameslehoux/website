@@ -6,7 +6,6 @@ author:
 - Denis Kramer
 date: '2020-05-01'
 slug: porous-li-ion-electrode-review
-image: ../featured.jpg
 css-class: publication-page
 categories:
   - Image-based modelling

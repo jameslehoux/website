@@ -14,7 +14,6 @@ author:
 - Mario El Kazzi
 date: '2026-10-15'
 slug: correlative-operando-assb
-image: ../featured.jpg
 css-class: publication-page
 categories:
   - Solid-state batteries
