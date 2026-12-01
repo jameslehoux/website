@@ -85,7 +85,7 @@ A joint research group between the [University of Greenwich](https://www.gre.ac.
 
 **Jun 2026** — [Size-graded bilayer cathodes](/publication/2026-06-15-bilayer-electrodes/) with Hwee Jien Tan, Clare Grey and Michael De Volder, published in the *Journal of The Electrochemical Society*.
 
-**Jun 2026** — James chairs the Faraday Institution's public lecture *How AI is Reinventing the Battery* at the Royal Institution, with Aron Walsh, Sam Cooper and Mona Faraji Niri.
+**Jun 2026** — James chairs the Faraday Institution's public lecture *How AI is Reinventing the Battery* at the Royal Institution, with Aron Walsh, Sam Cooper and Mona Faraji Niri. [Watch it here](https://www.youtube.com/watch?v=vCLODAUbzHs).
 
 **May 2026** — Preprints on [operando dark-field X-ray microscopy](/publication/2026-05-20-dfxm-high-nickel-cathodes/) of high-nickel cathodes and [quantum kernels for micro-CT](/publication/2026-05-04-quantum-kernel-bone/).
 
