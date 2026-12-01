@@ -4,15 +4,17 @@ author:
 - Dominic Spencer-Jolly
 - Guanchen Li
 - Bingkun Hu
-- S. Zhang
-- Jaimini Jessica Mistry
-- M. Juelsholt
-- ...
+- Shengming Zhang
+- Jaimini J. Mistry
+- Mikkel Juelsholt
+- Sofia De Sousa Coutinho
+- Lechen Yang
 - name: <b>James Le Houx</b>
   orcid: 0000-0002-1576-0673
-- ...
+- Shashidhara Marathe
+- Dominic L. R. Melvin
 - Peter G. Bruce
-date: '2026-11-20'
+date: '2026-11-01'
 slug: cathode-stress-dendrites
 image: ../featured.jpg
 css-class: publication-page

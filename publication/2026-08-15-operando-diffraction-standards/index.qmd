@@ -5,14 +5,14 @@ author:
 - Matthew A. Powell
 - name: <b>James Le Houx</b>
   orcid: 0000-0002-1576-0673
-- T. A. Bird
-- S. J. Day
-- G. C. Pandey
-- D. Walker
-- S. Huband
-- Price
-- Pérez
-- Piper
+- Tobias A. Bird
+- Sarah J. Day
+- Gaurav C. Pandey
+- David Walker
+- Steven Huband
+- Stephen W. T. Price
+- Gabriel E. Pérez
+- Louis F. J. Piper
 - Ashok S. Menon
 date: '2026-08-15'
 slug: operando-diffraction-standards

@@ -4,12 +4,13 @@ author:
 - Linfeng Xu
 - name: <b>James Le Houx</b>
   orcid: 0000-0002-1576-0673
-- T. Manchester
+- Tristan Manchester
 - Jinsong Zhang
 - Robin Norbert Wullich
-- V. A. Gomez
-- J. Ihli
-- ...
+- Victor Alexander Gomez
+- Johannes Ihli
+- Sarbajit Banerjee
+- Thomas J. Schmidt
 - Mario El Kazzi
 date: '2026-10-15'
 slug: correlative-operando-assb
@@ -29,4 +30,7 @@ links:
 - icon: file-richtext-fill
   name: Article
   url: https://doi.org/10.1002/smll.76550
+- icon: file-richtext-fill
+  name: Preprint
+  url: https://doi.org/10.26434/chemrxiv.15004995/v1
 ---
