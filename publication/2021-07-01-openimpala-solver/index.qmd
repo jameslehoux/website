@@ -25,7 +25,7 @@ links:
   url: https://doi.org/10.1016/j.softx.2021.100729
 - icon: github
   name: Code
-  url: https://github.com/kramergroup/openImpala
+  url: https://github.com/BASE-Laboratory/OpenImpala
 ---
 
 ## Abstract

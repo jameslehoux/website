@@ -1,6 +1,6 @@
 ---
 title: "Opportunities"
-pagetitle: "BASE Lab - Opportunities"
+pagetitle: "Opportunities"
 page-layout: full
 format:
   html:

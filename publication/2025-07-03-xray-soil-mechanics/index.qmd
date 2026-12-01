@@ -36,7 +36,7 @@ links:
 - icon: file-richtext-fill
   name: Publication
   url: https://doi.org/10.1038/s44341-025-00021-7
-- icon: doi
+- icon: database
   name: Dataset
   url: https://doi.org/10.5258/SOTON/D3309
 ---
