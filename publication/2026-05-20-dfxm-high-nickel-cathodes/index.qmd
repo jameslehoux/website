@@ -10,6 +10,7 @@ author:
 - Robert Bird
 - Dominic Spencer-Jolly
 date: '2026-05-20'
+image: figure.jpg
 slug: dfxm-high-nickel-cathodes
 css-class: publication-page
 categories:
@@ -29,6 +30,8 @@ links:
 ---
 
 ## Summary
+
+![Operando DFXM of a single NMC811 particle at 3.6 V, and at 3.9 V when the dislocation wall forms. The lattice rotation profile across the particle develops a sharp step at the boundary. From Le Houx et al., ChemRxiv (2026), CC BY 4.0.](figure.jpg){fig-alt="Voltage curve, strain-spread and lattice tilt maps of a single particle at two voltages, and lattice rotation profiles" .lightbox}
 
 High-nickel cathodes like NMC811 change volume unevenly as they charge, and the strain this causes limits their life. Here operando dark-field X-ray microscopy is used on a battery material for the first time, imaging strain and defects inside a single NMC811 primary particle while it cycles.
 

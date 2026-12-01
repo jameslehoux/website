@@ -8,6 +8,9 @@ author:
 - Sarah Day
 - Stephen Thompson
 date: '2026-10-06'
+image: figure.jpg
+resources:
+  - banner.jpg
 slug: natron-fluid-inclusions-enceladus
 css-class: publication-page
 categories:
@@ -32,6 +35,8 @@ links:
 ---
 
 ## Summary
+
+![Renderings of the natron crystals (white) with their fluid inclusions (red), and slices following one crystal and its inclusion as the sample cools. From Perera, Le Houx et al., *Commun. Earth Environ.* (2026), CC BY 4.0.](figure.jpg){fig-alt="3D renderings of natron crystals and inclusions, and a row of tomography slices of a crystal at temperatures from 268 K to 205 K" .lightbox}
 
 Natron (Na2CO3·10H2O) is predicted to form as the salty water from Enceladus's subsurface ocean freezes. We froze an Enceladus-like Na-Cl-CO3 solution and followed it with combined synchrotron X-ray tomography and diffraction on DIAD at Diamond.
 

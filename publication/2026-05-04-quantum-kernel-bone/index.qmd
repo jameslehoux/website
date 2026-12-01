@@ -8,6 +8,7 @@ author:
 - E. Altamura
 - Gianluca Tozzi
 date: '2026-05-04'
+image: figure.jpg
 slug: quantum-kernel-bone
 css-class: publication-page
 categories:
@@ -26,6 +27,8 @@ links:
 ---
 
 ## Summary
+
+![Synthetic trabecular bone at increasing bone volume fraction, as slices (top) and 3D renderings (bottom). From Florez et al., bioRxiv (2026), CC BY 4.0.](figure.jpg){fig-alt="Four greyscale slices and four 3D renderings of synthetic trabecular bone with increasing density" .lightbox}
 
 Quantum kernel methods could help with classification in high-dimensional feature spaces, but how the input features are prepared makes a large difference. This study generated 500 synthetic trabecular bone volumes with controlled bone volume fraction, trabecular thickness, number and spacing, extracted texture features from the slices, and compared feature reduction methods ahead of a quantum kernel support vector machine.
 
