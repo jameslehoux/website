@@ -1,6 +1,6 @@
 ---
-title: "Opportunities"
-pagetitle: "Opportunities"
+title: "Join us"
+pagetitle: "Join us"
 page-layout: full
 format:
   html:
@@ -9,8 +9,39 @@ format:
       sidebar-width: 0px
 ---
 
-We have no funded positions open at the moment.
+We're a small, mostly computational group split between the University of Greenwich and the Rutherford Appleton Laboratory at Harwell. Most of our work happens at Diamond and ISIS, with the analysis, simulation and machine learning that goes around the experiments. If that sounds like your kind of work, get in touch even if nothing is advertised.
 
-We're always happy to hear from prospective PhD students, postdocs and visiting researchers interested in autonomous experiments, operando imaging and diffraction, or machine learning for materials characterisation. We can also help with applications for fellowships and externally funded studentships.
+## Open positions
 
-Send a short note on your interests and a CV to [james.lehoux@gre.ac.uk](mailto:james.lehoux@gre.ac.uk), or use the [contact form](/contact.qmd).
+None advertised at the moment. When we have one, it goes here and on [LinkedIn](https://www.linkedin.com/in/jameslehoux/).
+
+## PhD
+
+Most of our PhD students are funded in one of these ways:
+
+- **Faraday Institution studentships**, with an enhanced stipend, a training programme and a travel budget. These are usually for home students.
+- **Greenwich studentships** through M34Impact, with an enhanced stipend. International fees can be covered for exceptional applicants.
+- **Studentships co-funded with STFC and the national facilities**, where you spend part of your time at Harwell.
+- **Your own funding**, such as a scholarship from your government or a doctoral training programme. We can help with the application.
+
+Students usually have a background in physics, engineering, materials, chemistry or computer science, and need to be comfortable writing code. You don't need to have used a synchrotron before.
+
+## Postdocs and fellowships
+
+We don't have a funded postdoc position at the moment. If you're thinking about a fellowship (for example Marie Skłodowska-Curie, Leverhulme, Royal Society or UKRI Future Leaders) and our work fits, we're happy to host and to help with the application.
+
+## MSc and summer projects
+
+We supervise MSc projects at Greenwich each year, usually in data science or computational science. Asif Ali's MSc project became a poster at the Faraday Institution conference and then a research assistant post. Undergraduates can work with us over the summer through the Faraday Institution's FUSE internships. Emily Lu's FUSE project became the first-author paper on [heuristic operando experiments](/publication/2025-12-29-autonomous-battery-operando/).
+
+## What the group is like
+
+- Thursdays are group days, with group meetings, journal club and the occasional hackathon, usually at Greenwich and sometimes at RAL.
+- You'll go on beamtimes. Diamond, ISIS and ESRF cover travel for accepted experiments.
+- Code is open by default and lives in the [BASE-Laboratory GitHub organisation](https://github.com/BASE-Laboratory).
+- We have a lab manifesto, a code of conduct and an authorship policy, and every PhD student has an individual development plan. Beamline scientists who help with the work are usually co-authors.
+- You'll have access to the Greenwich HPC cluster and lab X-ray CT, and to compute at the facilities.
+
+## How to apply
+
+Send a short note on what you're interested in and a CV to [james.lehoux@gre.ac.uk](mailto:james.lehoux@gre.ac.uk), or use the [contact form](/contact.qmd). It helps to say which of our [projects](/projects/) or [papers](/publication/) caught your eye.

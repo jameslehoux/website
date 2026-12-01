@@ -364,3 +364,8 @@ details > summary {
   height: 50px;
   width: auto;
 }
+
+.navbar-nav .nav-link { white-space: nowrap; }
+@media (min-width: 1200px) and (max-width: 1439.98px) {
+  .navbar-nav .nav-link { letter-spacing: 0.05em; margin: 0 5px !important; font-size: 0.9rem; }
+}

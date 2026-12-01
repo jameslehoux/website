@@ -15,6 +15,7 @@ website:
   back-to-top-navigation: true
 
   navbar:
+    collapse-below: xl
     logo: /assets/logo.png
     logo-alt: "BASE Lab logo"
     title: "BASE LAB"
@@ -24,6 +25,8 @@ website:
     right:
       - text: Research
         href: research/index.qmd
+      - text: Projects
+        href: projects/index.qmd
       - text: Software
         href: software/index.qmd
       - text: People
@@ -32,7 +35,7 @@ website:
         href: publication/index.qmd
       - text: Articles
         href: articles/index.qmd
-      - text: Opportunities
+      - text: Join us
         href: opportunities/index.qmd
       - text: Contact
         href: contact.qmd
