@@ -76,7 +76,7 @@ A joint research group between the [University of Greenwich](https://www.gre.ac.
 
 **Aug 2026** — [NeXus definitions for operando battery diffraction](/publication/2026-08-15-operando-diffraction-standards/) published in *ACS Energy Letters*.
 
-**Jan 2026** — Two arXiv preprints, the [autonomy taxonomy](/publication/2025-12-29-base-scale-autonomous-facilities/) for large-scale facilities and [Heuristic Operando Experimentation](/publication/2025-12-29-autonomous-battery-operando/).
+**Jan 2026** — Two arXiv preprints, [Facility Autonomy Levels](/publication/2025-12-29-base-scale-autonomous-facilities/), an autonomy taxonomy for large-scale facilities and [Heuristic Operando Experimentation](/publication/2025-12-29-autonomous-battery-operando/).
 
 **Sep 2025** — BASE Lab launched at the University of Greenwich as part of M34Impact.
 
