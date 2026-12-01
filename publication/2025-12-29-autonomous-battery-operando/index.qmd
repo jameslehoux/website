@@ -41,9 +41,14 @@ journal:
   url: "https://doi.org/10.48550/arXiv.2601.00851"
   status: Preprint
 description: 'A framework for heuristic operando experiments where an AI pilot leverages physics-based digital twins to actively steer beamlines and capture stochastic battery failure events.'
-subtitle: 'This work exposes the systemic inability of conventional operando experiments to capture transient phenomena like dendrite initiation in batteries. To address this, Heuristic Operando experiments are proposed: a framework where an AI pilot leverages physics-based digital twins to actively steer the beamline to predict and deterministically capture rare events. This proactive approach redefines experimental efficiency via an entropy-based metric that prioritises scientific insight per photon, neutron, or muon, serving as a blueprint for trusted autonomous battery laboratories.'
 links:
 - icon: file-richtext-fill
   name: Preprint
   url: https://doi.org/10.48550/arXiv.2601.00851
 ---
+
+## Summary
+
+Operando battery experiments usually run on fixed schedules, so they tend to miss rare, fast events like dendrite initiation. Using the operando toolkit at the Rutherford Appleton Laboratory as a case study, this paper looks at why, in terms of reliability, representativeness and reproducibility.
+
+It proposes heuristic operando experiments, where an AI pilot uses physics-based digital twins to predict where and when failure will start and steers the instrument there, rather than reacting to what it has already seen. It also proposes an entropy-based measure of how much is learned per photon, neutron or muon, so that measurements are made at the moments that matter, with less beam damage and less redundant data.

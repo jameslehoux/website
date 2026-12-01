@@ -34,3 +34,9 @@ links:
   name: Preprint
   url: https://doi.org/10.26434/chemrxiv.15004995/v1
 ---
+
+## Summary
+
+Sulfide solid electrolytes with lithium metal anodes are a promising route to safer, higher-energy batteries, but they tend to fail mechanically. This study follows NMC811 | Li6PS5Cl | Li cells with operando X-ray tomography and diffraction at the same time, while monitoring stack pressure.
+
+The cathode particles change volume by about 6% and recover it, lithiation varies with depth through the cathode, and strain at the cathode interface partly relaxes, which is linked to the electrolyte decomposing. On the lithium side, plating at 0.45 mA cm⁻² to 4.17 mAh cm⁻² cracks the electrolyte, lithium fills the cracks and contact is gradually lost, leading to short circuit at higher currents. Some of the damage partly recovers on stripping.
