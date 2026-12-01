@@ -69,47 +69,25 @@ Conor studies how plant roots push through compacted, high-strength soils, with 
 
 ---
 
-## Graduate Researchers
+## Research Staff
+
+### Asif Ali
+
+*Generative models for battery electrode microstructures*
+
+Research Assistant, University of Greenwich
+
+Asif trains 3D diffusion models on X-ray tomograms of battery electrodes to generate realistic synthetic microstructures, which then go into simulations with OpenImpala. He joined the lab as an MSc student in 2025 and stayed on as a research assistant.
+
+---
 
 ### Harriet Jones
 
 *Massively parallel workflows for image-based modelling*
 
-STFC Daresbury Laboratory · Co-supervised with Dr Charles Moulinec and Dr Stefano Rolfo
+Graduate researcher, STFC Daresbury Laboratory · Co-supervised with Dr Charles Moulinec and Dr Stefano Rolfo
 
 Harriet is bringing `code_saturne`, an open-source engineering simulation code, into our image-based modelling workflow. She generates meshes directly from voxel data, so no separate meshing software is needed, and uses the workflow to simulate flow in bilayer Li-ion battery electrodes imaged at Diamond.
-
----
-
-## MSc Students (2025--26)
-
-### Asif Ali
-
-*Generative AI for digital twins of battery electrodes*
-
-University of Greenwich
-
-Asif trains diffusion models on 3D X-ray tomograms of carbon felt battery electrodes to generate realistic synthetic microstructures, which then go into simulations with OpenImpala. Trained on Isambard-AI.
-
----
-
-### Ali Butt
-
-*The Battery Explorer: an interactive web dashboard for 4D data*
-
-University of Greenwich
-
-Ali is building a web app for exploring 4D battery tomography, scrubbing through time, rotating volumes and plotting derived quantities such as crack volume against cycle number, without specialist visualisation software.
-
----
-
-### Insha Amreen
-
-*Guided super-resolution for multimodal imaging*
-
-University of Greenwich
-
-Insha is using high-resolution structural data (XCT) to guide the upsampling of low-resolution chemical maps (XRD-CT), building on [FeatUp](https://arxiv.org/abs/2403.10516) and our [multimodal synchrotron dataset](https://doi.org/10.1038/s41597-025-04605-9).
 
 ---
 
@@ -124,6 +102,26 @@ PhD, Imperial College London, 2026 · Co-supervised with Prof. Daniele Dini and 
 Calum developed generative super-resolution and multimodal data fusion methods for synchrotron X-ray imaging, including EXG-GAN and methods for fusing XRD-CT with XCT. His work underpins [OpenLSR-X](https://github.com/BASE-Laboratory/OpenLSR-X) and [X-FUSE](https://github.com/BASE-Laboratory/X-FUSE).
 
 **Key publication:** [Three-dimensional, multimodal synchrotron data for machine learning applications](https://doi.org/10.1038/s41597-025-04605-9), *Scientific Data* (2025)
+
+---
+
+### Ali Butt
+
+*The Battery Explorer: an interactive web dashboard for 4D data*
+
+MSc, University of Greenwich, 2026
+
+Ali built a web app for exploring 4D battery tomography, scrubbing through time, rotating volumes and plotting derived quantities such as crack volume against cycle number.
+
+---
+
+### Insha Amreen
+
+*Guided super-resolution for multimodal imaging*
+
+MSc, University of Greenwich, 2026
+
+Insha used high-resolution structural data (XCT) to guide the upsampling of low-resolution chemical maps (XRD-CT), building on [FeatUp](https://arxiv.org/abs/2403.10516) and our [multimodal synchrotron dataset](https://doi.org/10.1038/s41597-025-04605-9).
 
 ---
 
