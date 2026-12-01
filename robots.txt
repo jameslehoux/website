@@ -1,1 +1,1 @@
-Sitemap: https://jameslehoux.com/sitemap.xml
+Sitemap: https://beamline.science/sitemap.xml
