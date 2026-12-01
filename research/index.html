@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.37">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -12,10 +12,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -36,18 +39,19 @@ ul.task-list li input[type="checkbox"] {
 <link href="..//assets/logo.svg" rel="icon" type="image/svg+xml">
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="../site_libs/quarto-html/popper.min.js"></script>
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-84823a31b4192eed3f0864518f7da185.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-e488305986c045de924cd7c9b26eb595.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-84823a31b4192eed3f0864518f7da185.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-a75afc85fb585d9fba9d0adf5201d392.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-6a3c5f9e7ace17fa59d37098948f7957.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-a75afc85fb585d9fba9d0adf5201d392.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-c4172c18e9e947809257ed3c4c60ee64.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-31343b31fe172c272fb52e3e3f9204b9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-c4172c18e9e947809257ed3c4c60ee64.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-b5273fe5e1253f38e480d12c9bd13c69.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-5b03fc37faa772083f8e0bb7726ad7c4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-b5273fe5e1253f38e480d12c9bd13c69.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <link href="../site_libs/quarto-contrib/fontawesome6-1.2.0/all.min.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/fontawesome6-1.2.0/latex-fontsize.css" rel="stylesheet">
 <link href="../site_libs/quarto-contrib/academicons-1.9.2/all.css" rel="stylesheet">
@@ -86,7 +90,7 @@ ul.task-list li input[type="checkbox"] {
 
 </head>
 
-<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -109,6 +113,7 @@ ul.task-list li input[type="checkbox"] {
       for (let i=0; i < toggles.length; i++) {
         const toggle = toggles[i];
         if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
           if (alternate) {
             toggle.classList.add("alternate");
           } else {
@@ -138,13 +143,19 @@ ul.task-list li input[type="checkbox"] {
       manageTransitions('#quarto-margin-sidebar .nav-link', true);
       // Switch the toggles
       setColorSchemeToggle(alternate)
-      // Hack to workaround the fact that safari doesn't
-      // properly recolor the scrollbar when toggling (#1455)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
       if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
         manageTransitions("body", false);
-        window.scrollTo(0, 1);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
         setTimeout(() => {
-          window.scrollTo(0, 0);
+          window.scrollTo(0, scrollY);
           manageTransitions("body", true);
         }, 40);
       }
@@ -238,6 +249,7 @@ ul.task-list li input[type="checkbox"] {
       // Read the current dark / light value
       let toAlternate = !hasAlternateSentinel();
       toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
       setStyleSentinel(toAlternate);
       toggleGiscusIfUsed(toAlternate, darkModeDefault);
       window.dispatchEvent(new Event('resize'));
@@ -252,15 +264,14 @@ ul.task-list li input[type="checkbox"] {
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="../index.html">
     <span class="navbar-title"><img src="../assets/logo.png" height="50" alt="BASE Lab"> BASE LAB</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -293,8 +304,9 @@ ul.task-list li input[type="checkbox"] {
           </div> <!-- /navcollapse -->
             <div class="quarto-navbar-tools">
     <a href="https://github.com/BASE-Laboratory" title="" class="quarto-navigation-tool px-1" aria-label=""><i class="bi bi-github"></i></a>
-  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
 </header>
@@ -304,7 +316,7 @@ ul.task-list li input[type="checkbox"] {
 <!-- margin-sidebar -->
     
 <!-- main -->
-<main class="content column-page" id="quarto-document-content">
+<main class="content column-page" id="quarto-document-content" tabindex="-1">
 
 
 <header id="title-block-header" class="quarto-title-block default">
@@ -326,87 +338,95 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>We build the software infrastructure to hardwire UK Exascale computing directly to beamlines. Our work targets the stochastic precursors to material failure, replacing deterministic testing schedules with autonomous, AI-driven control loops that navigate the search space of degradation in real-time.</p>
+<p>We work on autonomous experiments at the UK’s national facilities. Some of the events that matter most in a material’s life, a crack starting or lithium growing through an electrolyte, are rare and quick, and a fixed measurement plan usually misses them. We build the analysis, simulation and decision-making that let a model choose what to measure while the experiment is running.</p>
 <hr>
-<section id="self-driving-microscopes" class="level2">
-<h2 class="anchored" data-anchor-id="self-driving-microscopes">Self-Driving Microscopes</h2>
-<p>Stochastic failure events — dendrite initiation, crack propagation, phase decomposition — are rare, fast, and invisible to pre-programmed experiments. We are building autonomous platforms where reinforcement learning agents steer beamlines in real-time, using physics-based digital twins to predict and capture these events as they happen.</p>
-<p>This requires solving several coupled problems: training Graph Neural Networks to distinguish benign aging from true failure precursors, building simulation engines fast enough for real-time inference, and designing the control architecture that connects prediction to instrument action. We defined the operational requirements for this in the <a href="https://doi.org/10.48550/arXiv.2601.06978">BASE Scale</a>, a taxonomy for deploying autonomous agents at large-scale facilities, and the practical framework in the <a href="https://doi.org/10.48550/arXiv.2601.00851">ESME architecture</a>.</p>
-<p><strong>Key papers:</strong> <a href="../publication/2025-12-29-base-scale-autonomous-facilities/">BASE Scale (arXiv, 2026)</a> · <a href="../publication/2025-12-29-autonomous-battery-operando/">Heuristic Operando Experimentation (arXiv, 2025)</a></p>
-<hr>
-</section>
-<section id="operando-correlative-synchrotron-characterisation" class="level2">
-<h2 class="anchored" data-anchor-id="operando-correlative-synchrotron-characterisation">Operando &amp; Correlative Synchrotron Characterisation</h2>
-<p>We design and run multi-modal operando experiments at UK national facilities (Diamond Light Source, ISIS, Central Laser Facility) and international sources (Sirius, ESRF, ILL). Our methods combine X-ray computed tomography with diffraction, fluorescence, and scattering to capture both structure and chemistry simultaneously. While batteries are the primary application, these transferable methods are deployed across a range of scientific problems: planetary science, biomechanics, soil physics, and CO<sub>2</sub> absorption for carbon capture.</p>
-<p>This includes leading the world’s first in-situ dark-field X-ray microscopy experiments for battery research (ID03, ESRF) and developing new correlated imaging and diffraction methods at Diamond Light Source.</p>
-<p>As PI, Le Houx leads the UK’s Battery Imaging BAG at Diamond Light Source and has run 9 flagship experiments as Principal Investigator. Recent highlights include the first observation of <a href="../publication/2026-02-19-natron-fluid-inclusions-enceladus/">fluid inclusions in cryogenic natron</a> — a mineral predicted on Saturn’s moon Enceladus — and <a href="../publication/2025-07-03-xray-soil-mechanics/">coupled XRD-CT/XCT of soil mechanics</a> during analogous root growth.</p>
-<p><strong>Key papers:</strong> <a href="../publication/2026-02-19-natron-fluid-inclusions-enceladus/">Natron / Enceladus (Nature Portfolio, in review)</a> · <a href="../publication/2025-08-14-operando-xct-assb/">Operando XCT of All-Solid-State Batteries</a> · <a href="../publication/2025-07-03-xray-soil-mechanics/">Coupled X-ray Imaging/Diffraction in Soil Mechanics</a></p>
+<section id="autonomous-experiments" class="level2">
+<h2 class="anchored" data-anchor-id="autonomous-experiments">Autonomous experiments</h2>
+<p>There are three parts to this. The first is analysis fast enough to use during beamtime, so the results are available before the next measurement starts. The second is fast offline loops, using simulators, generative models and existing imaging data, so ideas can be tested before beamtime is spent on them. The third is a way of saying how autonomous an experiment actually is, which we set out in a <a href="../publication/2025-12-29-base-scale-autonomous-facilities/">taxonomy for large-scale facilities</a> and in the <a href="../publication/2025-12-29-autonomous-battery-operando/">heuristic operando</a> framework.</p>
+<p>The first fully closed-loop run is on DIAD at Diamond in February 2027. We’ll be watching lithium grow through cracks in a solid electrolyte, with a model deciding where to measure next and when to switch between imaging and diffraction.</p>
+<p><strong>Key papers:</strong> <a href="../publication/2025-12-29-base-scale-autonomous-facilities/">Autonomy taxonomy (arXiv, 2026)</a> · <a href="../publication/2025-12-29-autonomous-battery-operando/">Heuristic Operando Experimentation (arXiv, 2025)</a> · <a href="../publication/2023-07-26-effective-diffusivity-porous-media/">Live analysis at DIAD (Transport in Porous Media, 2023)</a></p>
 <hr>
 </section>
-<section id="computational-imaging-machine-learning" class="level2">
-<h2 class="anchored" data-anchor-id="computational-imaging-machine-learning">Computational Imaging &amp; Machine Learning</h2>
-<p>We develop open-source computational tools to extract more from 3D imaging data than conventional analysis allows:</p>
+<section id="operando-and-correlative-characterisation" class="level2">
+<h2 class="anchored" data-anchor-id="operando-and-correlative-characterisation">Operando and correlative characterisation</h2>
+<p>We run operando experiments at Diamond, ISIS and the Central Laser Facility, and at Sirius, ESRF and ILL abroad, often combining X-ray tomography with diffraction on the same sample at the same time. Batteries are the main application, but the same methods have been used on planetary ices, bone, soil and carbon capture materials.</p>
+<p>At ESRF ID03 we ran the first <a href="../publication/2026-05-20-dfxm-high-nickel-cathodes/">operando dark-field X-ray microscopy of a battery cathode</a>. At Diamond we co-lead the UK Battery Imaging block allocation on I13-2, including robotic sample handling for unattended runs.</p>
+<p><strong>Key papers:</strong> <a href="../publication/2026-10-15-correlative-operando-assb/">Correlative operando imaging and diffraction (Small, 2026)</a> · <a href="../publication/2026-11-20-cathode-stress-dendrites/">Cathode stress and dendrites (Chem. Mater., 2026)</a> · <a href="../publication/2026-02-19-natron-fluid-inclusions-enceladus/">Fluid inclusions in natron (Communications Earth &amp; Environment, 2026)</a> · <a href="../publication/2025-08-14-operando-xct-assb/">Operando XCT of zero-excess solid-state batteries (Small, 2026)</a> · <a href="../publication/2025-07-03-xray-soil-mechanics/">Coupled X-ray imaging and diffraction of soil mechanics (npj Biol. Phys. Mech., 2025)</a></p>
+<hr>
+</section>
+<section id="computational-imaging-and-machine-learning" class="level2">
+<h2 class="anchored" data-anchor-id="computational-imaging-and-machine-learning">Computational imaging and machine learning</h2>
 <ul>
-<li><strong>Super-resolution</strong>: Generative adversarial networks (EXG-GAN / <a href="https://github.com/BASE-Laboratory/OpenLSR-X">OpenLSR-X</a>) that decouple the resolution/field-of-view trade-off in X-ray tomography, enabling high-resolution imaging at reduced dose and acquisition time.</li>
-<li><strong>Data fusion</strong>: Methods to combine multi-modal, multi-resolution datasets (XCT + XRD-CT) into unified 3D maps of structure and chemistry.</li>
-<li><strong>Image-based simulation</strong>: <a href="https://github.com/BASE-Laboratory/OpenImpala">OpenImpala</a>, our open-source massively parallel solver (AMReX/C++) for computing effective transport properties directly from tomographic images, achieving 100x speedups over commercial solvers.</li>
-<li><strong>Data-driven mechanics</strong>: D2IM-Strain (with Tozzi group, Greenwich), a deep learning framework that predicts strain fields directly from undeformed XCT images, bypassing numerical differentiation and its associated noise.</li>
-<li><strong>Generative microstructures</strong>: Physics-constrained diffusion models (<a href="https://github.com/BASE-Laboratory/PorousDiff">PorousDiff</a>) for generating synthetic 3D electrode microstructures for surrogate modelling.</li>
+<li><strong>Super-resolution.</strong> Generative models (<a href="https://github.com/BASE-Laboratory/OpenLSR-X">OpenLSR-X</a>) that ease the usual trade-off between resolution and field of view in X-ray tomography, with an uncertainty estimate.</li>
+<li><strong>Data fusion.</strong> Combining XCT with XRD-CT or SEM-EDS into single 3D maps of structure and chemistry (<a href="https://github.com/BASE-Laboratory/X-FUSE">X-FUSE</a>).</li>
+<li><strong>Image-based simulation.</strong> <a href="https://github.com/BASE-Laboratory/OpenImpala">OpenImpala</a>, a parallel solver for transport properties computed directly from 3D images, about 100 times faster than commercial solvers.</li>
+<li><strong>Data-driven mechanics.</strong> D2IM-Strain, with the Tozzi group at Greenwich, which predicts strain fields in bone from a single undeformed CT scan.</li>
+<li><strong>Generative microstructures.</strong> Conditional 3D diffusion models (<a href="https://github.com/BASE-Laboratory/PorousDiff">PorousDiff</a>) for synthetic battery electrode microstructures.</li>
 </ul>
-<p><strong>Key papers:</strong> <a href="../publication/2025-02-24-multimodal-synchrotron-ml/">Multimodal Synchrotron Data for ML (Scientific Data, 2025)</a> · <a href="../publication/2026-03-31-d2im-strain-bone/">D2IM-Strain (bioRxiv, 2026)</a> · <a href="../publication/2021-07-01-openimpala-solver/">OpenImpala (SoftwareX, 2021)</a></p>
+<p><strong>Key papers:</strong> <a href="../publication/2025-02-24-multimodal-synchrotron-ml/">Multimodal synchrotron data for ML (Scientific Data, 2025)</a> · <a href="../publication/2026-03-31-d2im-strain-bone/">D2IM-Strain (J. Mech. Behav. Biomed. Mater., 2026)</a> · <a href="../publication/2021-07-01-openimpala-solver/">OpenImpala (SoftwareX, 2021)</a></p>
 <hr>
 </section>
-<section id="quantum-ai-for-scientific-imaging" class="level2">
-<h2 class="anchored" data-anchor-id="quantum-ai-for-scientific-imaging">Quantum-AI for Scientific Imaging</h2>
-<p>An emerging direction exploring whether quantum computing can address the computational bottlenecks in high-dimensional imaging. We are investigating quantum-native representations of volumetric image data and hybrid quantum-classical architectures for segmentation, classification, and image correlation — including the conceptual development of Quantum Image Correlation (QuIC) as a future extension of digital volume correlation.</p>
+<section id="quantum-methods-for-imaging" class="level2">
+<h2 class="anchored" data-anchor-id="quantum-methods-for-imaging">Quantum methods for imaging</h2>
+<p>A smaller, exploratory line of work on whether quantum and hybrid quantum-classical methods can help with classifying, segmenting and correlating large 3D images.</p>
 <hr>
 </section>
-<section id="software-data-stack" class="level2">
-<h2 class="anchored" data-anchor-id="software-data-stack">Software &amp; Data Stack</h2>
-<p>Our code is open-source and developed for Tier-1 National Supercomputing facilities (e.g.&nbsp;Isambard-AI). All repositories are hosted under the <a href="https://github.com/BASE-Laboratory">BASE-Laboratory GitHub organisation</a>.</p>
+<section id="software-and-data" class="level2">
+<h2 class="anchored" data-anchor-id="software-and-data">Software and data</h2>
+<p>Our code is open source and lives in the <a href="https://github.com/BASE-Laboratory">BASE-Laboratory GitHub organisation</a>. The tools share a common data layer and pass calibrated volumes to each other as OME-Zarr.</p>
 <table class="caption-top table">
 <thead>
 <tr class="header">
 <th style="text-align: left;">Repository</th>
-<th style="text-align: left;">Domain</th>
+<th style="text-align: left;">Role</th>
 <th style="text-align: left;">Description</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;"><a href="https://github.com/BASE-Laboratory/OpenImpala"><strong>OpenImpala</strong></a></td>
-<td style="text-align: left;">Physics</td>
-<td style="text-align: left;">Massively parallel solver for transport physics (AMReX/C++). <a href="../publication/2021-07-01-openimpala-solver/"><em>SoftwareX</em>, 2021</a></td>
+<td style="text-align: left;"><a href="https://github.com/BASE-Laboratory/basecoat"><strong>basecoat</strong></a></td>
+<td style="text-align: left;">Core</td>
+<td style="text-align: left;">Calibrated volume containers, I/O for OME-Zarr, HDF5 and TIFF, 3D transforms and artefact filters.</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;"><a href="https://github.com/BASE-Laboratory/PorousDiff"><strong>PorousDiff</strong></a></td>
-<td style="text-align: left;">GenAI</td>
-<td style="text-align: left;">Conditional 3D diffusion for mechanical surrogate modelling.</td>
+<td style="text-align: left;"><a href="https://github.com/BASE-Laboratory/OpenImpala"><strong>OpenImpala</strong></a></td>
+<td style="text-align: left;">Solver</td>
+<td style="text-align: left;">Parallel solver for diffusive transport and tortuosity in 3D images (AMReX, HYPRE). <a href="../publication/2021-07-01-openimpala-solver/"><em>SoftwareX</em>, 2021</a></td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;"><a href="https://github.com/BASE-Laboratory/OperandoCellLibrary"><strong>OperandoCellLibrary</strong></a></td>
-<td style="text-align: left;">Hardware</td>
-<td style="text-align: left;">Streamlit library of operando sample environments for battery research.</td>
+<td style="text-align: left;"><a href="https://github.com/BASE-Laboratory/PorousDiff"><strong>PorousDiff</strong></a></td>
+<td style="text-align: left;">Tool</td>
+<td style="text-align: left;">Conditional 3D diffusion models for battery electrode microstructures.</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;"><a href="https://zenodo.org/records/5574514"><strong>LiionDB</strong></a></td>
-<td style="text-align: left;">Data</td>
-<td style="text-align: left;">Community standard database for Li-ion battery parameters. <a href="../publication/2022-05-30-liiondb-dfn-model/"><em>Progress in Energy</em>, 2022</a></td>
+<td style="text-align: left;"><a href="https://github.com/BASE-Laboratory/X-FUSE"><strong>X-FUSE</strong></a></td>
+<td style="text-align: left;">Tool</td>
+<td style="text-align: left;">Correlative fusion of XCT with XRD-CT or SEM-EDS, with uncertainty bounds on phase maps.</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><a href="https://github.com/BASE-Laboratory/OpenLSR-X"><strong>OpenLSR-X</strong></a></td>
-<td style="text-align: left;">Vision</td>
-<td style="text-align: left;">SRGAN implementation for synchrotron XCT super-resolution.</td>
+<td style="text-align: left;">Tool</td>
+<td style="text-align: left;">Super-resolution for synchrotron XCT, with an uncertainty estimate.</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;"><a href="https://github.com/BASE-Laboratory/BatteryExplorer"><strong>BatteryExplorer</strong></a></td>
-<td style="text-align: left;">Viz</td>
-<td style="text-align: left;">4D interactive dashboard for operando failure analysis.</td>
+<td style="text-align: left;"><a href="https://github.com/BASE-Laboratory/BraggTrack"><strong>BraggTrack</strong></a></td>
+<td style="text-align: left;">Tool</td>
+<td style="text-align: left;">Segmentation and tracking of Bragg reflections in 4D operando diffraction.</td>
 </tr>
 <tr class="odd">
 <td style="text-align: left;"><a href="https://github.com/BASE-Laboratory/MultimodalBenchmark"><strong>MultimodalBenchmark</strong></a></td>
 <td style="text-align: left;">Data</td>
-<td style="text-align: left;">Official code for the 3D multimodal synchrotron dataset. <a href="../publication/2025-02-24-multimodal-synchrotron-ml/"><em>Sci. Data</em>, 2025</a></td>
+<td style="text-align: left;">Code for our multimodal synchrotron benchmark. <a href="../publication/2025-02-24-multimodal-synchrotron-ml/"><em>Sci. Data</em>, 2025</a></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><a href="https://github.com/BASE-Laboratory/OperandoCellLibrary"><strong>OperandoCellLibrary</strong></a></td>
+<td style="text-align: left;">Resource</td>
+<td style="text-align: left;">Registry of operando sample environments for battery experiments.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><a href="https://zenodo.org/records/5574514"><strong>LiionDB</strong></a></td>
+<td style="text-align: left;">Data</td>
+<td style="text-align: left;">Parameter database for physics-based Li-ion battery models. <a href="../publication/2022-05-30-liiondb-dfn-model/"><em>Progress in Energy</em>, 2022</a></td>
 </tr>
 </tbody>
 </table>
@@ -419,15 +439,50 @@ ul.task-list li input[type="checkbox"] {
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
     if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
-      const a = window.document.createElement('a');
-      a.classList.add('top-right');
-      a.classList.add('quarto-color-scheme-toggle');
-      a.href = "";
-      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
       const i = window.document.createElement("i");
       i.classList.add('bi');
-      a.appendChild(i);
-      window.document.body.appendChild(a);
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
     }
     setColorSchemeToggle(hasAlternateSentinel())
     const icon = "";
@@ -506,7 +561,8 @@ ul.task-list li input[type="checkbox"] {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -515,8 +571,69 @@ ul.task-list li input[type="checkbox"] {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -530,6 +647,7 @@ ul.task-list li input[type="checkbox"] {
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -692,44 +810,54 @@ ul.task-list li input[type="checkbox"] {
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -828,14 +956,17 @@ ul.task-list li input[type="checkbox"] {
     }
   });
   </script>
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
 </div> <!-- /content -->
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>© 2025 BASE Lab · Made with <a href="https://quarto.org">Quarto</a></p>
+<p>© 2026 BASE Lab · Made with <a href="https://quarto.org">Quarto</a></p>
 </div>   
     <div class="nav-footer-center">
-<p><a class="link-dark me-1" href="https://bsky.app/profile/thebeamline.bsky.social" title="Bluesky" target="_blank" rel="noopener"><i class="fa-brands fa-bluesky" aria-label="bluesky"></i></a> <a class="link-dark me-1" href="https://linkedin.com/in/jameslehoux/" title="LinkedIn" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin" aria-label="linkedin"></i></a> <a class="link-dark me-1" href="https://github.com/jameslehoux" title="github" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-label="github"></i></a> <a class="link-dark me-1" href="https://orcid.org/0000-002-1576-0673" title="orcid" target="_blank" rel="noopener"><i class="ai  ai-orcid"></i></a> <a class="link-dark me-1" href="https://scholar.google.com/citations?user=m4oegGQAAAAJ&amp;hl=en" title="Google Scholar" target="_blank" rel="noopener"><i class="ai  ai-google-scholar"></i></a></p>
+<p><a class="link-dark me-1" href="https://bsky.app/profile/thebeamline.bsky.social" title="Bluesky" target="_blank" rel="noopener"><i class="fa-brands fa-bluesky" aria-label="bluesky"></i></a> <a class="link-dark me-1" href="https://linkedin.com/in/jameslehoux/" title="LinkedIn" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin" aria-label="linkedin"></i></a> <a class="link-dark me-1" href="https://github.com/BASE-Laboratory" title="github" target="_blank" rel="noopener"><i class="fa-brands fa-github" aria-label="github"></i></a> <a class="link-dark me-1" href="https://orcid.org/0000-0002-1576-0673" title="orcid" target="_blank" rel="noopener"><i class="ai  ai-orcid"></i></a> <a class="link-dark me-1" href="https://scholar.google.com/citations?user=m4oegGQAAAAJ&amp;hl=en" title="Google Scholar" target="_blank" rel="noopener"><i class="ai  ai-google-scholar"></i></a></p>
 </div>
     <div class="nav-footer-right">
       <ul class="footer-items list-unstyled">

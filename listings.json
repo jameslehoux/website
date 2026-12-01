@@ -1,20 +1,19 @@
 [
   {
-    "listing": "/articles/index.html",
-    "items": [
-      "/articles/2025-08-06-roots-drought/index.html",
-      "/articles/2020-05-26-modelling-electrodes/index.html",
-      "/articles/2020-01-05-green-ammonia/index.html"
-    ]
-  },
-  {
     "listing": "/publication/index.html",
     "items": [
       "/publication/2026-03-31-d2im-strain-bone/index.html",
+      "/publication/2026-11-20-cathode-stress-dendrites/index.html",
+      "/publication/2026-10-15-correlative-operando-assb/index.html",
       "/publication/2026-02-19-natron-fluid-inclusions-enceladus/index.html",
+      "/publication/2026-09-17-bonegraph/index.html",
+      "/publication/2026-08-15-operando-diffraction-standards/index.html",
+      "/publication/2026-06-15-bilayer-electrodes/index.html",
+      "/publication/2026-05-20-dfxm-high-nickel-cathodes/index.html",
+      "/publication/2026-05-04-quantum-kernel-bone/index.html",
+      "/publication/2025-08-14-operando-xct-assb/index.html",
       "/publication/2025-12-29-autonomous-battery-operando/index.html",
       "/publication/2025-12-29-base-scale-autonomous-facilities/index.html",
-      "/publication/2025-08-14-operando-xct-assb/index.html",
       "/publication/2025-07-03-xray-soil-mechanics/index.html",
       "/publication/2025-02-24-multimodal-synchrotron-ml/index.html",
       "/publication/2023-11-27-xct-xylella-resistance/index.html",
@@ -26,6 +25,14 @@
       "/publication/2020-05-01-porous-li-ion-electrode-review/index.html",
       "/publication/2020-01-01-tomography-resolution-microstructure/index.html",
       "/publication/2019-06-20-lto-cnt-supercapacitor/index.html"
+    ]
+  },
+  {
+    "listing": "/articles/index.html",
+    "items": [
+      "/articles/2025-08-06-roots-drought/index.html",
+      "/articles/2020-05-26-modelling-electrodes/index.html",
+      "/articles/2020-01-05-green-ammonia/index.html"
     ]
   }
 ]
